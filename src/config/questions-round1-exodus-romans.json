@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "question": "What were the names of Moses' sons?",
+    "options": {
+      "a": "Jacob and Esau",
+      "b": "Phinehas and Eleazar",
+      "c": "Nadab and Abihu",
+      "d": "Caleb and Joshua",
+      "e": "Gershom and Eliezer"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 2,
+    "question": "Who accompanied Moses when he first confronted Pharaoh?",
+    "options": {
+      "a": "Miriam",
+      "b": "Aaron",
+      "c": "Joshua",
+      "d": "Caleb",
+      "e": "Hur"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 3,
+    "question": "What sign convinced Pharaoh's magicians that the power of God was greater than theirs?",
+    "options": {
+      "a": "Frogs",
+      "b": "The Nile turning to blood",
+      "c": "Gnats",
+      "d": "Darkness",
+      "e": "Locusts"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 4,
+    "question": "What did the Israelites borrow from the Egyptians before leaving Egypt?",
+    "options": {
+      "a": "Clothing and jewelry",
+      "b": "Gold and silver",
+      "c": "Weapons",
+      "d": "Food and spices",
+      "e": "All of the above"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 5,
+    "question": "What was unique about the manna gathered on the sixth day?",
+    "options": {
+      "a": "It was twice as much",
+      "b": "It melted instantly",
+      "c": "It was sweeter",
+      "d": "It was bitter",
+      "e": "It turned red"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 6,
+    "question": "Who offered sacrifices with Moses on Mount Sinai?",
+    "options": {
+      "a": "The priests",
+      "b": "Aaron",
+      "c": "The elders of Israel",
+      "d": "Joshua",
+      "e": "Miriam"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 7,
+    "question": "What color thread was commanded to be used in making the priestly garments?",
+    "options": {
+      "a": "Yellow",
+      "b": "Scarlet",
+      "c": "Purple",
+      "d": "Blue",
+      "e": "All of the above"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 8,
+    "question": "Which son of Aaron succeeded him as high priest?",
+    "options": {
+      "a": "Ithamar",
+      "b": "Phinehas",
+      "c": "Nadab",
+      "d": "Eleazar",
+      "e": "Gershom"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 9,
+    "question": "What did God promise if Israel kept His covenant in Exodus 19?",
+    "options": {
+      "a": "Long life",
+      "b": "Land of milk and honey",
+      "c": "A king",
+      "d": "Victory over enemies",
+      "e": "They would be His treasured possession"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 10,
+    "question": "What was Bezalel specifically gifted to do?",
+    "options": {
+      "a": "Play music",
+      "b": "Prophesy",
+      "c": "Craft and design",
+      "d": "Offer sacrifices",
+      "e": "Teach the law"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 11,
+    "question": "What happened to the calf Aaron made when Moses returned?",
+    "options": {
+      "a": "It was burned",
+      "b": "It was smashed",
+      "c": "It was melted and ground to powder",
+      "d": "It was buried",
+      "e": "It was thrown into the river"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 12,
+    "question": "What did the cloud of God's presence cover once it was finished?",
+    "options": {
+      "a": "The Ark",
+      "b": "The altar",
+      "c": "The Tabernacle",
+      "d": "Mount Sinai",
+      "e": "The Holy of Holies"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 13,
+    "question": "How did Moses' face appear after speaking with the Lord?",
+    "options": {
+      "a": "It turned pale",
+      "b": "It looked older",
+      "c": "It shone with light",
+      "d": "It was veiled",
+      "e": "It became scarred"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 14,
+    "question": "Who did God say He would raise up as a prophet like Moses?",
+    "options": {
+      "a": "Joshua",
+      "b": "David",
+      "c": "Jeremiah",
+      "d": "Samuel",
+      "e": "Christ"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 15,
+    "question": "How many men did Jethro advise Moses to appoint as judges?",
+    "options": {
+      "a": "70",
+      "b": "100",
+      "c": "120",
+      "d": "200",
+      "e": "300"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 16,
+    "question": "According to Romans 1, what did people exchange the truth of God for?",
+    "options": {
+      "a": "The law",
+      "b": "Tradition",
+      "c": "A lie",
+      "d": "Wealth",
+      "e": "Foolishness"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 17,
+    "question": "What advantage does Paul say Jews had in Romans 3?",
+    "options": {
+      "a": "The law",
+      "b": "The prophets",
+      "c": "The covenants",
+      "d": "The temple",
+      "e": "The oracles of God"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 18,
+    "question": "Who was declared righteous before circumcision in Romans 4?",
+    "options": {
+      "a": "Moses",
+      "b": "David",
+      "c": "Abraham",
+      "d": "Isaac",
+      "e": "Jacob"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 19,
+    "question": "Romans 6 says those baptized into Christ are baptized into what?",
+    "options": {
+      "a": "Life",
+      "b": "Faith",
+      "c": "Hope",
+      "d": "His death",
+      "e": "His Spirit"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 20,
+    "question": "Romans 7 compares being released from the law to what earthly relationship?",
+    "options": {
+      "a": "Parent and child",
+      "b": "Slave and master",
+      "c": "Soldier and commander",
+      "d": "Husband and wife",
+      "e": "Teacher and student"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 21,
+    "question": "In Romans 8, Paul says creation waits eagerly for what?",
+    "options": {
+      "a": "The law",
+      "b": "The new covenant",
+      "c": "Redemption",
+      "d": "The revealing of the sons of God",
+      "e": "The resurrection"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 22,
+    "question": "Romans 9 describes God's sovereignty using which Old Testament figure as an example?",
+    "options": {
+      "a": "Joseph",
+      "b": "Saul",
+      "c": "Pharaoh",
+      "d": "Samuel",
+      "e": "David"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 23,
+    "question": "Romans 10:17 says faith comes by what?",
+    "options": {
+      "a": "Sacrifice",
+      "b": "Prayer",
+      "c": "Fasting",
+      "d": "Hearing the word of God",
+      "e": "Obedience"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 24,
+    "question": "What does Paul call the law in Romans 7:12?",
+    "options": {
+      "a": "Burden",
+      "b": "Weak",
+      "c": "Holy",
+      "d": "Temporary",
+      "e": "Incomplete"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 25,
+    "question": "Who does Paul say intercedes for us at the right hand of God in Romans 8?",
+    "options": {
+      "a": "Angels",
+      "b": "The Holy Spirit",
+      "c": "Moses",
+      "d": "Jesus Christ",
+      "e": "The apostles"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 26,
+    "question": "What does Paul say should not be overcome by evil but overcome with good?",
+    "options": {
+      "a": "Faith",
+      "b": "Hope",
+      "c": "Love",
+      "d": "Life",
+      "e": "Sin"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 27,
+    "question": "Romans 13 says rulers do not bear what in vain?",
+    "options": {
+      "a": "The sword",
+      "b": "The law",
+      "c": "The rod",
+      "d": "The scepter",
+      "e": "The shield"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 28,
+    "question": "In Romans 14, Paul says the kingdom of God is not eating and drinking, but what?",
+    "options": {
+      "a": "Faith, hope, and love",
+      "b": "Law and order",
+      "c": "Sacrifice",
+      "d": "Righteousness, peace, and joy in the Holy Spirit",
+      "e": "Justice and mercy"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 29,
+    "question": "Who does Paul commend in Romans 16 as fellow workers in Christ Jesus?",
+    "options": {
+      "a": "Timothy and Titus",
+      "b": "Barnabas and Silas",
+      "c": "Priscilla and Aquila",
+      "d": "Luke and Mark",
+      "e": "Chloe and Lydia"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 30,
+    "question": "How does Paul end Romans?",
+    "options": {
+      "a": "With a genealogy",
+      "b": "With a warning",
+      "c": "With a prayer request",
+      "d": "With a doxology",
+      "e": "With a parable"
+    },
+    "answer": "d"
+  }
+]
