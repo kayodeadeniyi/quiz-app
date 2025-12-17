@@ -56,7 +56,7 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
   }, [timeLeft, autoAdvance]);
 
   const handleNextQuestion = () => {
-    playSound('next');
+    playSound('next.mp3');
     if (currentQuestionIndex < questionsData.length - 1) {
       setCurrentQuestionIndex(currentQuestionIndex + 1);
       setTimeLeft(10);
@@ -67,7 +67,7 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
   };
 
   const handlePreviousQuestion = () => {
-    playSound('next');
+    playSound('next.mp3');
     if (currentQuestionIndex > 0) {
       setCurrentQuestionIndex(currentQuestionIndex - 1);
       setTimeLeft(10);

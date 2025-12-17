@@ -57,13 +57,11 @@ export default function Round2Screen({ onLogout, darkMode, onToggleDarkMode }: {
     setLockedAnswer(null);
     setSelectedAnswer(null);
     onOpen();
-    playSound('select');
   };
 
   const handleSelectAnswer = (key: string) => {
     if (!showAnswer) {
       setSelectedAnswer(key);
-      playSound('select');
     }
   };
 
@@ -73,15 +71,21 @@ export default function Round2Screen({ onLogout, darkMode, onToggleDarkMode }: {
     if (selectedQuestion !== null) {
       setAnsweredQuestions(prev => new Set([...prev, selectedQuestion]));
     }
+    
+    // Play correct or incorrect sound
     if (selectedAnswer && currentQuestion && selectedAnswer === currentQuestion.answer) {
+      playSound('correct.mp3');
       setConfettiRecycle(true);
       setConfetti(true);
       setTimeout(() => {
         setConfettiRecycle(false);
         setTimeout(() => setConfetti(false), 2000);
       }, 4000);
+    } else if (selectedAnswer) {
+      playSound('incorrect.mp3');
+    } else {
+      playSound('reveal.mp3');
     }
-    playSound('reveal');
   };
 
   const handleCloseModal = () => {

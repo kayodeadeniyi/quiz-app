@@ -1,7 +1,79 @@
 [
   {
     "id": 1,
-    "question": "What was Daniel's Babylonian name?",
+    "question": "Into whose hand did the Lord give Jehoiakim king of Judah?",
+    "options": {
+      "a": "Cyrus",
+      "b": "Nebuchadnezzar",
+      "c": "Belshazzar",
+      "d": "Darius",
+      "e": "Ahasuerus"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 2,
+    "question": "In Hebrews 1:2, God hath in these last days spoken unto us by whom?",
+    "options": {
+      "a": "The apostles",
+      "b": "The prophets",
+      "c": "His Son",
+      "d": "Angels",
+      "e": "The Spirit"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 3,
+    "question": "Of the children of Judah, which tribe were Daniel and his companions chosen from?",
+    "options": {
+      "a": "Levi",
+      "b": "Benjamin",
+      "c": "The children of the king's seed, and of the princes",
+      "d": "Judah",
+      "e": "The priestly line"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 4,
+    "question": "According to Hebrews 1:3, Jesus is the brightness of whose glory?",
+    "options": {
+      "a": "Heaven's",
+      "b": "His",
+      "c": "our",
+      "d": "The earth's",
+      "e": "The divine"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 5,
+    "question": "What was Hananiah's name changed to?",
+    "options": {
+      "a": "Meshach",
+      "b": "Abednego",
+      "c": "Shadrach",
+      "d": "Belteshazzar",
+      "e": "Melzar"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 6,
+    "question": "In Hebrews 1:3, by what is all things upheld?",
+    "options": {
+      "a": "His might",
+      "b": "The word of his power",
+      "c": "His strength",
+      "d": "His Spirit",
+      "e": "His wisdom"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 7,
+    "question": "What was Mishael's Babylonian name?",
     "options": {
       "a": "Belteshazzar",
       "b": "Shadrach",
@@ -9,1794 +81,1722 @@
       "d": "Abednego",
       "e": "Arioch"
     },
-    "answer": "a"
-  },
-  {
-    "id": 2,
-    "question": "According to Hebrews 1:1, how did God speak to the fathers in time past?",
-    "options": {
-      "a": "By signs",
-      "b": "By visions",
-      "c": "By angels",
-      "d": "By the prophets",
-      "e": "By dreams"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 3,
-    "question": "How many days did Daniel test the vegetables and water diet?",
-    "options": {
-      "a": "Thirty days",
-      "b": "Twenty-one days",
-      "c": "Fourteen days",
-      "d": "Seven days",
-      "e": "Ten days"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 4,
-    "question": "Hebrews 2:3 warns, 'How shall we escape if we neglect so great' what?",
-    "options": {
-      "a": "A promise",
-      "b": "A gift",
-      "c": "A salvation",
-      "d": "A covenant",
-      "e": "A calling"
-    },
     "answer": "c"
-  },
-  {
-    "id": 5,
-    "question": "What Babylonian name was given to Hananiah?",
-    "options": {
-      "a": "Abednego",
-      "b": "Melzar",
-      "c": "Meshach",
-      "d": "Shadrach",
-      "e": "Belteshazzar"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 6,
-    "question": "In Hebrews 3, who is Moses said to be faithful in?",
-    "options": {
-      "a": "All His house",
-      "b": "The temple",
-      "c": "The covenant",
-      "d": "The tabernacle",
-      "e": "The priesthood"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 7,
-    "question": "What were the chest and arms of silver in Nebuchadnezzar's dream?",
-    "options": {
-      "a": "Media-Persia",
-      "b": "Babylon",
-      "c": "Rome",
-      "d": "Assyria",
-      "e": "Greece"
-    },
-    "answer": "a"
   },
   {
     "id": 8,
-    "question": "According to Hebrews 4:15, Jesus was tempted in all points as we are, yet without what?",
+    "question": "Hebrews 1:4 says Christ obtained a more excellent name than whom?",
     "options": {
-      "a": "Sin",
-      "b": "Failure",
-      "c": "Weakness",
-      "d": "Fear",
-      "e": "Doubt"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 9,
-    "question": "What were the belly and thighs of bronze in the statue?",
-    "options": {
-      "a": "Rome",
-      "b": "Egypt",
-      "c": "Greece",
-      "d": "Babylon",
-      "e": "Media-Persia"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 10,
-    "question": "Hebrews 5:14 says solid food belongs to those who are what?",
-    "options": {
-      "a": "Trained",
-      "b": "Wise",
-      "c": "Of full age",
-      "d": "Experienced",
-      "e": "Mature"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 11,
-    "question": "What musical instruments signaled everyone to worship the golden image?",
-    "options": {
-      "a": "Horn, flute, harp, lyre, psaltery, and all kinds of music",
-      "b": "Drums, pipes, and strings",
-      "c": "Harp, lyre, and trumpet",
-      "d": "Trumpet, tambourine, and cymbal",
-      "e": "Bells, harps, and horns"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 12,
-    "question": "In Hebrews 6, those who fall away cannot be renewed again to what?",
-    "options": {
-      "a": "Grace",
-      "b": "Repentance",
-      "c": "Faith",
-      "d": "Salvation",
-      "e": "Holiness"
+      "a": "Moses",
+      "b": "The angels",
+      "c": "Abraham",
+      "d": "David",
+      "e": "The prophets"
     },
     "answer": "b"
   },
   {
-    "id": 13,
-    "question": "Where was the plain where Nebuchadnezzar set up the golden image?",
+    "id": 9,
+    "question": "What was Azariah called in Babylon?",
     "options": {
-      "a": "Plain of Shinar",
-      "b": "Plain of Sharon",
-      "c": "Plain of Jezreel",
-      "d": "Plain of Moab",
-      "e": "Plain of Dura"
+      "a": "Meshach",
+      "b": "Shadrach",
+      "c": "Belteshazzar",
+      "d": "Abednego",
+      "e": "Melzar"
     },
-    "answer": "e"
+    "answer": "d"
+  },
+  {
+    "id": 10,
+    "question": "According to Hebrews 1:6, when God bringeth the firstbegotten into the world, what does He say?",
+    "options": {
+      "a": "Let all the angels of God worship him",
+      "b": "This is my beloved Son",
+      "c": "Bow before him",
+      "d": "Let all creation praise him",
+      "e": "All shall honor him"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 11,
+    "question": "Who had the prince of the eunuchs bring certain children of Israel before?",
+    "options": {
+      "a": "Darius",
+      "b": "Nebuchadnezzar",
+      "c": "Ashpenaz",
+      "d": "Arioch",
+      "e": "Belshazzar"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 12,
+    "question": "In Hebrews 1:7, what does God make his angels?",
+    "options": {
+      "a": "Mighty warriors",
+      "b": "Spirits and flames",
+      "c": "His messengers",
+      "d": "Spirits, and his ministers a flame of fire",
+      "e": "Servants of fire"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 13,
+    "question": "What portion of the king's meat did Daniel request instead?",
+    "options": {
+      "a": "Bread and water",
+      "b": "Pulse and water",
+      "c": "Fruits and milk",
+      "d": "Grain and honey",
+      "e": "Vegetables only"
+    },
+    "answer": "b"
   },
   {
     "id": 14,
-    "question": "According to Hebrews 7:3, Melchizedek was made like the Son of God and remains a priest how long?",
+    "question": "Hebrews 1:8 addresses the Son saying 'Thy throne, O God, is for ever and ever: a sceptre of' what 'is the sceptre of thy kingdom'?",
     "options": {
-      "a": "Without end",
-      "b": "Continually",
-      "c": "Forever",
-      "d": "Perpetually",
-      "e": "Eternally"
+      "a": "Power",
+      "b": "Righteousness",
+      "c": "Justice",
+      "d": "Truth",
+      "e": "Glory"
     },
     "answer": "b"
   },
   {
     "id": 15,
-    "question": "How many times hotter was the furnace heated for the three Hebrew men?",
+    "question": "After ten days on pulse and water, how did Daniel and his companions' countenances appear?",
     "options": {
-      "a": "Twelve times",
-      "b": "Seven times",
-      "c": "Five times",
-      "d": "Ten times",
-      "e": "Three times"
+      "a": "Stronger than all",
+      "b": "Healthier and wiser",
+      "c": "Fairer and fatter than all the children",
+      "d": "More vigorous",
+      "e": "Better than the others"
     },
-    "answer": "b"
+    "answer": "c"
   },
   {
     "id": 16,
-    "question": "Hebrews 8:1 says Christ sat down at the right hand of what?",
+    "question": "According to Hebrews 1:9, God hath anointed thee with the oil of what?",
     "options": {
-      "a": "The Father",
-      "b": "Power and glory",
-      "c": "The throne of the Majesty in the heavens",
-      "d": "The throne of God",
-      "e": "The Majesty on high"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 17,
-    "question": "What happened to the soldiers who threw the three men into the furnace?",
-    "options": {
-      "a": "They ran away",
-      "b": "They fell into the furnace",
-      "c": "They were blinded",
-      "d": "They were struck down",
-      "e": "They were killed by the flame"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 18,
-    "question": "According to Hebrews 9:14, Christ offered Himself without what?",
-    "options": {
-      "a": "Blemish",
-      "b": "Stain",
-      "c": "Fault",
-      "d": "Sin",
-      "e": "Spot"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 19,
-    "question": "What did Nebuchadnezzar do after seeing the four men in the furnace?",
-    "options": {
-      "a": "He offered sacrifices",
-      "b": "He built an altar",
-      "c": "He praised the God of Shadrach, Meshach, and Abednego",
-      "d": "He tore his clothes",
-      "e": "He fell on his face"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 20,
-    "question": "Hebrews 10:4 says it is not possible that the blood of what should take away sins?",
-    "options": {
-      "a": "Animals",
-      "b": "Sacrifices",
-      "c": "Bulls and goats",
-      "d": "Beasts",
-      "e": "Lambs"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 21,
-    "question": "In Nebuchadnezzar's tree dream, who gave the command to cut down the tree?",
-    "options": {
-      "a": "The Ancient of Days",
-      "b": "Michael",
-      "c": "A watcher, a holy one",
-      "d": "God Himself",
-      "e": "An angel"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 22,
-    "question": "Hebrews 11:4 says Abel's blood speaks better things than what?",
-    "options": {
-      "a": "The covenant",
-      "b": "The blood of Cain",
-      "c": "The offerings",
-      "d": "The blood of animals",
-      "e": "The sacrifices"
+      "a": "Joy",
+      "b": "Gladness",
+      "c": "Rejoicing",
+      "d": "Happiness",
+      "e": "Blessing"
     },
     "answer": "b"
   },
   {
-    "id": 23,
-    "question": "How long was Nebuchadnezzar told his judgment would last?",
+    "id": 17,
+    "question": "In what matters did the king find Daniel and his companions ten times better?",
     "options": {
-      "a": "Three times",
-      "b": "Twelve times",
-      "c": "Five times",
-      "d": "Seven times",
-      "e": "Ten times"
+      "a": "All questions of wisdom",
+      "b": "Wisdom and understanding",
+      "c": "All matters of wisdom and understanding",
+      "d": "Knowledge and skill",
+      "e": "Learning and wisdom"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 18,
+    "question": "Hebrews 1:14 says angels are ministering spirits sent forth to minister for whom?",
+    "options": {
+      "a": "All believers",
+      "b": "Them who shall be heirs of salvation",
+      "c": "The righteous",
+      "d": "God's children",
+      "e": "The faithful"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 19,
+    "question": "In what year of Nebuchadnezzar did he dream dreams that troubled his spirit?",
+    "options": {
+      "a": "First year",
+      "b": "Third year",
+      "c": "Fifth year",
+      "d": "Second year",
+      "e": "Seventh year"
     },
     "answer": "d"
+  },
+  {
+    "id": 20,
+    "question": "According to Hebrews 2:1, therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should do what?",
+    "options": {
+      "a": "Fall away",
+      "b": "Let them slip",
+      "c": "Forget them",
+      "d": "Be deceived",
+      "e": "Lose faith"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 21,
+    "question": "What did Nebuchadnezzar command to be done to the magicians, astrologers, sorcerers, and Chaldeans if they did not show him his dream?",
+    "options": {
+      "a": "They would be imprisoned",
+      "b": "They would be cut in pieces, and their houses made a dunghill",
+      "c": "They would be executed",
+      "d": "They would be exiled",
+      "e": "They would lose all possessions"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 22,
+    "question": "In Hebrews 2:3, how shall we escape if we do what to so great salvation?",
+    "options": {
+      "a": "Reject",
+      "b": "Despise",
+      "c": "Neglect",
+      "d": "Ignore",
+      "e": "Refuse"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 23,
+    "question": "Who was the captain of the king's guard that went forth to slay the wise men?",
+    "options": {
+      "a": "Ashpenaz",
+      "b": "Arioch",
+      "c": "Melzar",
+      "d": "Nebuzaradan",
+      "e": "Belshazzar"
+    },
+    "answer": "b"
   },
   {
     "id": 24,
-    "question": "According to Hebrews 11:5, Enoch was translated that he should not see what?",
+    "question": "Hebrews 2:4 says God bore witness with signs, wonders, miracles, and gifts of what?",
     "options": {
-      "a": "Death",
-      "b": "Evil",
-      "c": "The grave",
-      "d": "Judgment",
-      "e": "Corruption"
+      "a": "The Spirit",
+      "b": "The Holy Ghost",
+      "c": "Power",
+      "d": "Heaven",
+      "e": "Grace"
     },
-    "answer": "a"
+    "answer": "b"
   },
   {
     "id": 25,
-    "question": "What advice did Daniel give to Nebuchadnezzar after interpreting the tree dream?",
+    "question": "What time did Daniel request from the king concerning the dream?",
     "options": {
-      "a": "To humble himself",
-      "b": "To build a temple",
-      "c": "To repent and fast",
-      "d": "To break off his sins by righteousness",
-      "e": "To offer sacrifices"
+      "a": "Three days",
+      "b": "Seven days",
+      "c": "Time",
+      "d": "One day",
+      "e": "A week"
     },
-    "answer": "d"
+    "answer": "c"
   },
   {
     "id": 26,
-    "question": "Hebrews 11:7 says Noah was moved with what when warned about things not yet seen?",
+    "question": "According to Hebrews 2:9, Jesus was made a little lower than the angels for what?",
     "options": {
-      "a": "Godly fear",
-      "b": "Faith",
-      "c": "Fear",
-      "d": "Reverence",
-      "e": "Obedience"
+      "a": "The suffering of death",
+      "b": "Our salvation",
+      "c": "To bear our sins",
+      "d": "To redeem mankind",
+      "e": "To fulfill prophecy"
     },
     "answer": "a"
   },
   {
     "id": 27,
-    "question": "How long after the dream did Nebuchadnezzar's judgment begin?",
+    "question": "To whom was the secret revealed in a night vision?",
     "options": {
-      "a": "Seven days",
-      "b": "Twelve months",
-      "c": "One month",
-      "d": "Two years",
-      "e": "Six months"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 28,
-    "question": "In Hebrews 11:8, where did Abraham go when he obeyed the call?",
-    "options": {
-      "a": "To a land flowing with milk and honey",
-      "b": "To Canaan",
-      "c": "To the promised land",
-      "d": "To a place he would receive",
-      "e": "To a place he would receive as an inheritance"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 29,
-    "question": "What was Nebuchadnezzar doing when his judgment came upon him?",
-    "options": {
-      "a": "Inspecting his army",
-      "b": "Meeting with his officials",
-      "c": "In his throne room",
-      "d": "Walking in his palace",
-      "e": "Offering sacrifices"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 30,
-    "question": "According to Hebrews 11:10, Abraham looked for a city whose builder and maker is who?",
-    "options": {
-      "a": "The Most High",
-      "b": "The Ancient of Days",
-      "c": "God",
-      "d": "The Lord",
-      "e": "The Almighty"
+      "a": "Hananiah",
+      "b": "Arioch",
+      "c": "Daniel",
+      "d": "Mishael",
+      "e": "Azariah"
     },
     "answer": "c"
   },
   {
-    "id": 31,
-    "question": "What did Nebuchadnezzar eat during his time of judgment?",
+    "id": 28,
+    "question": "Hebrews 2:10 says it became him, for whom are all things, to make the captain of salvation perfect through what?",
     "options": {
-      "a": "Nothing",
-      "b": "Grass like oxen",
-      "c": "Roots and herbs",
-      "d": "Leaves and bark",
-      "e": "Wild plants"
+      "a": "Trial",
+      "b": "Obedience",
+      "c": "Sufferings",
+      "d": "Sacrifice",
+      "e": "Testing"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 29,
+    "question": "Daniel blessed the God of heaven saying 'he revealeth the deep and' what 'things'?",
+    "options": {
+      "a": "Hidden",
+      "b": "Secret",
+      "c": "Mysterious",
+      "d": "Unknown",
+      "e": "Concealed"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 30,
+    "question": "According to Hebrews 2:14, forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, whom?",
+    "options": {
+      "a": "Satan",
+      "b": "The devil",
+      "c": "The dragon",
+      "d": "The enemy",
+      "e": "The adversary"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 31,
+    "question": "What were the feet and toes of the image in Nebuchadnezzar's dream made of?",
+    "options": {
+      "a": "Iron and bronze",
+      "b": "Part of potters' clay, and part of iron",
+      "c": "Clay and stone",
+      "d": "Iron and brass",
+      "e": "Mixed metals"
     },
     "answer": "b"
   },
   {
     "id": 32,
-    "question": "Hebrews 11:13 says the faithful died not having received what?",
+    "question": "Hebrews 2:16 says Christ took not on him the nature of angels; but he took on him the seed of whom?",
     "options": {
-      "a": "The inheritance",
-      "b": "The promises",
-      "c": "The reward",
-      "d": "The blessing",
-      "e": "The kingdom"
+      "a": "David",
+      "b": "Adam",
+      "c": "Abraham",
+      "d": "Jacob",
+      "e": "Israel"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 33,
+    "question": "The stone that smote the image became what?",
+    "options": {
+      "a": "A great kingdom",
+      "b": "A great mountain, and filled the whole earth",
+      "c": "A mighty fortress",
+      "d": "An everlasting rock",
+      "e": "A holy city"
     },
     "answer": "b"
   },
   {
-    "id": 33,
-    "question": "Who was Belshazzar's father according to Daniel 5?",
-    "options": {
-      "a": "Darius",
-      "b": "Evil-Merodach",
-      "c": "Cyrus",
-      "d": "Nebuchadnezzar",
-      "e": "Nabonidus"
-    },
-    "answer": "d"
-  },
-  {
     "id": 34,
-    "question": "In Hebrews 11:17, what did Abraham offer up when he was tested?",
+    "question": "According to Hebrews 2:17, wherefore in all things it behoved him to be made like unto his brethren, that he might be a merciful and faithful high priest in things pertaining to God, to do what?",
     "options": {
-      "a": "The son of promise",
-      "b": "His only begotten son",
-      "c": "Isaac",
-      "d": "His son",
-      "e": "His beloved son"
+      "a": "Reconcile us to God",
+      "b": "Make intercession for the sins of the people",
+      "c": "Save the people",
+      "d": "Redeem mankind",
+      "e": "Bring salvation"
     },
-    "answer": "c"
+    "answer": "b"
   },
   {
     "id": 35,
-    "question": "What sacred vessels did Belshazzar use at his feast?",
+    "question": "What did Nebuchadnezzar command to give Daniel for revealing the dream?",
     "options": {
-      "a": "The golden vessels from Jerusalem",
-      "b": "The temple treasures",
-      "c": "The vessels from the house of God",
-      "d": "The vessels from Solomon's temple",
-      "e": "The holy implements"
+      "a": "Gold and silver",
+      "b": "Gifts and rewards and great honour",
+      "c": "A high position",
+      "d": "Great riches",
+      "e": "Half the kingdom"
     },
-    "answer": "c"
+    "answer": "b"
   },
   {
     "id": 36,
-    "question": "According to Hebrews 11:19, Abraham accounted that God was able to do what?",
+    "question": "Hebrews 2:18 says in that he himself hath suffered being tempted, he is able to do what?",
     "options": {
-      "a": "Provide another sacrifice",
-      "b": "Save Isaac",
-      "c": "Raise Isaac from the dead",
-      "d": "Change His mind",
-      "e": "Fulfill His promise another way"
+      "a": "Save them that are tempted",
+      "b": "Succour them that are tempted",
+      "c": "Deliver them from temptation",
+      "d": "Help those in trials",
+      "e": "Strengthen the weak"
     },
-    "answer": "c"
+    "answer": "b"
   },
   {
     "id": 37,
-    "question": "Who did the queen recommend to interpret the writing on the wall?",
+    "question": "Where did Nebuchadnezzar set up the golden image?",
     "options": {
-      "a": "The Chaldeans",
-      "b": "The astrologers",
-      "c": "Daniel",
-      "d": "The soothsayers",
-      "e": "The wise men"
+      "a": "In the plain of Shinar",
+      "b": "In the palace courtyard",
+      "c": "In the plain of Dura, in the province of Babylon",
+      "d": "On the mount of assembly",
+      "e": "In the temple square"
     },
     "answer": "c"
   },
   {
     "id": 38,
-    "question": "Hebrews 11:21 says Jacob blessed whom when he was dying?",
+    "question": "According to Hebrews 3:1, what two titles does the passage give Jesus?",
     "options": {
-      "a": "Joseph and his sons",
-      "b": "All his children",
-      "c": "The tribes of Israel",
-      "d": "His twelve sons",
-      "e": "Each of the sons of Joseph"
+      "a": "Lord and Saviour",
+      "b": "King and Priest",
+      "c": "The Apostle and High Priest of our profession",
+      "d": "Master and Teacher",
+      "e": "Prophet and Priest"
     },
-    "answer": "e"
+    "answer": "c"
   },
   {
     "id": 39,
-    "question": "What reward did Belshazzar promise to whoever could read the writing?",
+    "question": "How many cubits was the breadth of the golden image?",
     "options": {
-      "a": "Gold and silver",
-      "b": "Great riches",
-      "c": "Half the kingdom",
-      "d": "A position at court",
-      "e": "Clothed in scarlet, a gold chain, and third ruler"
+      "a": "Ten cubits",
+      "b": "Six cubits",
+      "c": "Twelve cubits",
+      "d": "Eight cubits",
+      "e": "Seven cubits"
     },
-    "answer": "e"
+    "answer": "b"
   },
   {
     "id": 40,
-    "question": "In Hebrews 11:23, Moses' parents hid him because they saw he was what?",
+    "question": "Hebrews 3:3 says this man was counted worthy of more glory than Moses, as he who hath builded the house hath more honour than what?",
     "options": {
-      "a": "Beautiful",
-      "b": "Blessed",
-      "c": "A proper child",
-      "d": "Chosen",
-      "e": "Special"
+      "a": "The foundation",
+      "b": "The dwelling",
+      "c": "The house",
+      "d": "The builder",
+      "e": "The structure"
     },
     "answer": "c"
   },
   {
     "id": 41,
-    "question": "What did 'MENE' mean in the interpretation?",
+    "question": "What instruments of musick were named that would signal worship of the golden image?",
     "options": {
-      "a": "Divided",
-      "b": "Weighed",
-      "c": "Judged",
-      "d": "Finished",
-      "e": "Numbered"
+      "a": "Horn, flute, harp, sackbut, psaltery, dulcimer",
+      "b": "Trumpet, lyre, drum, flute",
+      "c": "Harp, lyre, horn, trumpet",
+      "d": "Pipes, strings, horns",
+      "e": "All musical instruments"
     },
-    "answer": "e"
+    "answer": "a"
   },
   {
     "id": 42,
-    "question": "According to Hebrews 11:24, Moses refused to be called what?",
+    "question": "According to Hebrews 3:5, Moses verily was faithful in all his house, as what?",
     "options": {
-      "a": "Heir to the throne",
-      "b": "Prince of Egypt",
-      "c": "Son of Pharaoh's daughter",
-      "d": "Egyptian royalty",
-      "e": "A ruler in Egypt"
+      "a": "A prophet",
+      "b": "A servant",
+      "c": "A leader",
+      "d": "A minister",
+      "e": "A shepherd"
     },
-    "answer": "c"
+    "answer": "b"
   },
   {
     "id": 43,
-    "question": "What did 'TEKEL' mean?",
+    "question": "Into what would those who refused to worship the golden image be cast?",
     "options": {
-      "a": "Fallen",
-      "b": "Numbered",
-      "c": "Divided",
-      "d": "Judged",
-      "e": "Weighed and found wanting"
+      "a": "A burning fiery furnace",
+      "b": "The fire of judgment",
+      "c": "A pit of fire",
+      "d": "The flames",
+      "e": "A furnace of fire"
     },
-    "answer": "e"
+    "answer": "a"
   },
   {
     "id": 44,
-    "question": "Hebrews 11:25 says Moses chose rather to suffer affliction with whom?",
+    "question": "Hebrews 3:6 says Christ as a son is over his own house; whose house are we?",
     "options": {
-      "a": "The people of God",
-      "b": "His brethren",
-      "c": "The Israelites",
-      "d": "The righteous",
-      "e": "The faithful"
+      "a": "His",
+      "b": "God's",
+      "c": "The Father's",
+      "d": "The Lord's",
+      "e": "Christ's"
     },
     "answer": "a"
   },
   {
     "id": 45,
-    "question": "What did 'UPHARSIN' mean?",
+    "question": "What nationality were the certain men who accused the Jews of not worshipping the image?",
     "options": {
-      "a": "You have been weighed",
-      "b": "Given to the Medes and Persians",
-      "c": "Your days are numbered",
-      "d": "Judgment has come",
-      "e": "Your kingdom is divided"
+      "a": "Babylonians",
+      "b": "Chaldeans",
+      "c": "Persians",
+      "d": "Medes",
+      "e": "Assyrians"
     },
     "answer": "b"
   },
   {
     "id": 46,
-    "question": "According to Hebrews 11:26, what did Moses esteem greater than the treasures in Egypt?",
+    "question": "In Hebrews 3:7, wherefore (as the Holy Ghost saith, To day if ye will hear his voice), what should you not do?",
     "options": {
-      "a": "The reproach of Christ",
-      "b": "God's promises",
-      "c": "Eternal life",
-      "d": "Righteousness",
-      "e": "The reward"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 47,
-    "question": "What happened to Belshazzar that very night?",
-    "options": {
-      "a": "He went mad",
-      "b": "He abdicated",
-      "c": "He fled the city",
-      "d": "He was slain",
-      "e": "He was imprisoned"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 48,
-    "question": "Hebrews 11:27 says Moses forsook Egypt, not fearing what?",
-    "options": {
-      "a": "The army",
-      "b": "Punishment",
-      "c": "The wrath of the king",
-      "d": "Pharaoh",
-      "e": "Death"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 49,
-    "question": "How many presidents did Darius set over the kingdom?",
-    "options": {
-      "a": "Two",
-      "b": "Three",
-      "c": "One",
-      "d": "Twelve",
-      "e": "Seven"
+      "a": "Doubt",
+      "b": "Harden your hearts",
+      "c": "Turn away",
+      "d": "Disbelieve",
+      "e": "Rebel"
     },
     "answer": "b"
   },
   {
-    "id": 50,
-    "question": "According to Hebrews 11:28, what did Moses keep through faith?",
+    "id": 47,
+    "question": "What were the three Jews said to have been set over?",
     "options": {
-      "a": "The feasts",
-      "b": "The commandments",
-      "c": "The law",
-      "d": "The covenant",
-      "e": "The passover"
+      "a": "The palace affairs",
+      "b": "The affairs of the province of Babylon",
+      "c": "The king's treasures",
+      "d": "The wise men",
+      "e": "The temple"
     },
-    "answer": "e"
+    "answer": "b"
+  },
+  {
+    "id": 48,
+    "question": "Hebrews 3:8 warns 'Harden not your hearts, as in the provocation, in the day of' what 'in the wilderness'?",
+    "options": {
+      "a": "Trial",
+      "b": "Temptation",
+      "c": "Testing",
+      "d": "Rebellion",
+      "e": "Wandering"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 49,
+    "question": "How many times hotter than usual did Nebuchadnezzar command the furnace to be heated?",
+    "options": {
+      "a": "Three times",
+      "b": "Ten times",
+      "c": "Seven times more than it was wont to be heated",
+      "d": "Twelve times",
+      "e": "Five times"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 50,
+    "question": "According to Hebrews 3:10, God said of Israel 'they do alway err' where?",
+    "options": {
+      "a": "In their ways",
+      "b": "In their understanding",
+      "c": "In their heart",
+      "d": "In their faith",
+      "e": "In their spirit"
+    },
+    "answer": "c"
   },
   {
     "id": 51,
-    "question": "How many satraps were under the three presidents?",
+    "question": "What happened to the mighty men who bound and threw the three Jews into the furnace?",
     "options": {
-      "a": "120",
-      "b": "200",
-      "c": "100",
-      "d": "150",
-      "e": "127"
+      "a": "They were burned",
+      "b": "The flame of the fire slew them",
+      "c": "They died instantly",
+      "d": "They were consumed",
+      "e": "They fell into the fire"
     },
-    "answer": "a"
+    "answer": "b"
   },
   {
     "id": 52,
-    "question": "Hebrews 11:29 says Israel passed through what by faith?",
+    "question": "Hebrews 3:12 warns 'Take heed, brethren, lest there be in any of you an evil heart of' what?",
     "options": {
-      "a": "The trials",
-      "b": "The desert",
-      "c": "The Red Sea",
-      "d": "The wilderness",
-      "e": "The Jordan River"
+      "a": "Rebellion",
+      "b": "Disbelief",
+      "c": "Unbelief",
+      "d": "Doubt",
+      "e": "Wickedness"
     },
     "answer": "c"
   },
   {
     "id": 53,
-    "question": "Why did the other officials seek to find fault with Daniel?",
+    "question": "What did the three men in the furnace wear that was not burned?",
     "options": {
-      "a": "Daniel had an excellent spirit",
-      "b": "The king preferred Daniel",
-      "c": "They feared him",
-      "d": "All of the above",
-      "e": "They were jealous"
+      "a": "Only their shoes",
+      "b": "Nothing, all was burned",
+      "c": "Their inner garments",
+      "d": "Not an hair of their head singed, neither were their coats changed",
+      "e": "Only their outer robes"
     },
     "answer": "d"
   },
   {
     "id": 54,
-    "question": "In Hebrews 11:30, what fell down after being encircled for seven days?",
+    "question": "According to Hebrews 3:13, exhort one another daily, while it is called To day; lest any of you be hardened through what?",
     "options": {
-      "a": "The stronghold",
-      "b": "Jericho's gates",
-      "c": "The walls of Jericho",
-      "d": "The city of Jericho",
-      "e": "The fortress"
+      "a": "The world",
+      "b": "Temptation",
+      "c": "The deceitfulness of sin",
+      "d": "Evil desires",
+      "e": "Unbelief"
     },
     "answer": "c"
   },
   {
     "id": 55,
-    "question": "What decree did the officials trick Darius into making?",
+    "question": "The form of the fourth in the fire was like what?",
     "options": {
-      "a": "No one could worship any god",
-      "b": "All must bow to the king",
-      "c": "Everyone must worship the king",
-      "d": "No petition to any god or man except the king for 30 days",
-      "e": "Prayer was forbidden"
+      "a": "An angel",
+      "b": "The Son of God",
+      "c": "A mighty one",
+      "d": "A messenger from heaven",
+      "e": "The Ancient of Days"
     },
-    "answer": "d"
+    "answer": "b"
   },
   {
     "id": 56,
-    "question": "According to Hebrews 11:31, who perished not with those who believed not?",
+    "question": "In Hebrews 3:14, we are made partakers of Christ, if we hold the beginning of our confidence stedfast unto what?",
     "options": {
-      "a": "The harlot Rahab",
-      "b": "The prostitute",
-      "c": "Rahab the faithful",
-      "d": "The woman of Jericho",
-      "e": "Rahab the believer"
+      "a": "The last",
+      "b": "The end",
+      "c": "Forever",
+      "d": "Death",
+      "e": "Eternity"
     },
-    "answer": "a"
+    "answer": "b"
   },
   {
     "id": 57,
-    "question": "What did Daniel do when he knew the decree was signed?",
+    "question": "What did Nebuchadnezzar decree should happen to any people that speak any thing amiss against the God of Shadrach, Meshach, and Abednego?",
     "options": {
-      "a": "He stopped praying",
-      "b": "He protested",
-      "c": "He prayed as usual",
-      "d": "He hid",
-      "e": "He fled"
+      "a": "They shall be imprisoned",
+      "b": "They shall be cut in pieces, and their houses shall be made a dunghill",
+      "c": "They shall be executed",
+      "d": "They shall be exiled",
+      "e": "They shall lose all possessions"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 58,
+    "question": "Hebrews 3:19 says they could not enter in because of what?",
+    "options": {
+      "a": "Disobedience",
+      "b": "Their sin",
+      "c": "Unbelief",
+      "d": "Rebellion",
+      "e": "Hardness of heart"
     },
     "answer": "c"
   },
   {
-    "id": 58,
-    "question": "Hebrews 11:32 mentions all these judges EXCEPT:",
-    "options": {
-      "a": "Jephthah",
-      "b": "Gideon",
-      "c": "Samson",
-      "d": "Eli",
-      "e": "Barak"
-    },
-    "answer": "d"
-  },
-  {
     "id": 59,
-    "question": "Toward which city did Daniel's windows open when he prayed?",
+    "question": "In Nebuchadnezzar's second dream, what was in the midst of the earth?",
     "options": {
-      "a": "Jerusalem",
-      "b": "Ur",
-      "c": "Susa",
-      "d": "Damascus",
-      "e": "Babylon"
+      "a": "A great mountain",
+      "b": "A tree",
+      "c": "A throne",
+      "d": "A city",
+      "e": "A statue"
     },
-    "answer": "a"
+    "answer": "b"
   },
   {
     "id": 60,
-    "question": "According to Hebrews 11:33, what did the faithful subdue through faith?",
+    "question": "According to Hebrews 4:1, let us therefore fear, lest, a promise being left us of entering into his rest, any of you should seem to do what?",
     "options": {
-      "a": "The world",
-      "b": "Powers",
-      "c": "Nations",
-      "d": "Enemies",
-      "e": "Kingdoms"
+      "a": "Fall short",
+      "b": "Miss it",
+      "c": "Come short of it",
+      "d": "Lose it",
+      "e": "Fail"
     },
-    "answer": "e"
+    "answer": "c"
   },
   {
     "id": 61,
-    "question": "When was Daniel thrown into the lions' den?",
+    "question": "The height of the tree in Nebuchadnezzar's dream reached unto where?",
     "options": {
-      "a": "That evening",
-      "b": "At sunset",
-      "c": "The next morning",
-      "d": "Immediately",
-      "e": "At midnight"
+      "a": "The clouds",
+      "b": "The heavens",
+      "c": "Heaven",
+      "d": "The sky",
+      "e": "Above all"
     },
-    "answer": "a"
+    "answer": "c"
   },
   {
     "id": 62,
-    "question": "Hebrews 11:34 says some escaped the edge of what?",
+    "question": "Hebrews 4:2 says the word preached did not profit them, not being mixed with what?",
     "options": {
-      "a": "Destruction",
-      "b": "Death",
-      "c": "Judgment",
-      "d": "The sword",
-      "e": "The knife"
+      "a": "Understanding",
+      "b": "Faith in them that heard it",
+      "c": "Belief",
+      "d": "Obedience",
+      "e": "Love"
     },
-    "answer": "d"
+    "answer": "b"
   },
   {
     "id": 63,
-    "question": "What was sealed over the den?",
+    "question": "What did a watcher and an holy one from heaven command be done to the tree?",
     "options": {
-      "a": "A locked gate",
-      "b": "A stone with the king's signet",
-      "c": "A heavy boulder",
-      "d": "Multiple seals",
-      "e": "Iron bars"
+      "a": "Uproot it",
+      "b": "Hew down the tree, and cut off his branches",
+      "c": "Destroy it completely",
+      "d": "Burn it with fire",
+      "e": "Strip it bare"
     },
     "answer": "b"
   },
   {
     "id": 64,
-    "question": "According to Hebrews 11:35, women received their dead raised to life again by what?",
+    "question": "According to Hebrews 4:3, who shall enter into rest?",
     "options": {
-      "a": "Prayer",
-      "b": "Resurrection",
-      "c": "God's power",
-      "d": "Miracles",
-      "e": "Faith"
+      "a": "The faithful",
+      "b": "The righteous",
+      "c": "We which have believed",
+      "d": "Those who obey",
+      "e": "The pure in heart"
     },
-    "answer": "b"
+    "answer": "c"
   },
   {
     "id": 65,
-    "question": "When did Darius go to check on Daniel?",
+    "question": "What was to be left in the earth in Nebuchadnezzar's tree dream?",
     "options": {
-      "a": "Very early in the morning",
-      "b": "As soon as day broke",
-      "c": "At first light",
-      "d": "At dawn",
-      "e": "Before sunrise"
+      "a": "The roots",
+      "b": "A stump",
+      "c": "The stump of his roots",
+      "d": "The trunk",
+      "e": "The base"
     },
     "answer": "c"
   },
   {
     "id": 66,
-    "question": "Hebrews 11:37 says some were sawn asunder, others were tempted, and slain with what?",
+    "question": "Hebrews 4:7 says again, he limiteth a certain day, saying in David, what day?",
     "options": {
-      "a": "Spears",
-      "b": "The sword",
-      "c": "Arrows",
-      "d": "Stones",
-      "e": "Fire"
+      "a": "The day of salvation",
+      "b": "To day",
+      "c": "This day",
+      "d": "The Lord's day",
+      "e": "The day of grace"
     },
     "answer": "b"
   },
   {
     "id": 67,
-    "question": "What was Daniel's response when the king called to him?",
+    "question": "How long was the tree's stump to be wet with the dew of heaven?",
     "options": {
-      "a": "'Praise be to God'",
-      "b": "'God has delivered me'",
-      "c": "'The lions did not harm me'",
-      "d": "'I am alive, O king'",
-      "e": "'O king, live forever! My God sent His angel'"
+      "a": "Seven years",
+      "b": "A season and time",
+      "c": "Seven times",
+      "d": "Forever",
+      "e": "Many days"
     },
-    "answer": "e"
+    "answer": "c"
   },
   {
     "id": 68,
-    "question": "According to Hebrews 11:38, of whom was the world not worthy?",
+    "question": "According to Hebrews 4:9, there remaineth therefore a what to the people of God?",
     "options": {
-      "a": "God's servants",
-      "b": "These people",
-      "c": "The faithful",
-      "d": "The righteous",
-      "e": "The saints"
+      "a": "Promise",
+      "b": "Rest",
+      "c": "Hope",
+      "d": "Sabbath rest",
+      "e": "Reward"
     },
     "answer": "b"
   },
   {
     "id": 69,
-    "question": "What happened to Daniel's accusers?",
+    "question": "For how long was Daniel astonied after hearing Nebuchadnezzar's dream?",
     "options": {
-      "a": "They were exiled",
-      "b": "They were punished",
-      "c": "They were imprisoned",
-      "d": "They were executed",
-      "e": "They were thrown into the lions' den"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 70,
-    "question": "Hebrews 11:39 says these all obtained a good report through faith but did not receive what?",
-    "options": {
-      "a": "The blessing",
-      "b": "The reward",
-      "c": "The inheritance",
-      "d": "The promise",
-      "e": "The kingdom"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 71,
-    "question": "In Daniel's vision of the four beasts, what was the first beast like?",
-    "options": {
-      "a": "A dragon",
-      "b": "An eagle",
-      "c": "A leopard",
-      "d": "A bear",
-      "e": "A lion"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 72,
-    "question": "According to Hebrews 11:40, God provided something better for us so they should not be made perfect without whom?",
-    "options": {
-      "a": "Faith",
-      "b": "The gospel",
-      "c": "The church",
-      "d": "Christ",
-      "e": "Us"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 73,
-    "question": "What did the first beast have that were plucked?",
-    "options": {
-      "a": "Bear's claws",
-      "b": "Eagle's wings",
-      "c": "Leopard's spots",
-      "d": "Dragon's scales",
-      "e": "Lion's teeth"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 74,
-    "question": "Hebrews 12:2 says Jesus endured the cross, despising what?",
-    "options": {
-      "a": "The suffering",
-      "b": "The humiliation",
-      "c": "The pain",
-      "d": "The shame",
-      "e": "The mockery"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 75,
-    "question": "What was the second beast like?",
-    "options": {
-      "a": "A bear",
-      "b": "A ram",
-      "c": "A leopard",
-      "d": "A goat",
-      "e": "A lion"
+      "a": "One hour",
+      "b": "Many hours",
+      "c": "A day",
+      "d": "One moment",
+      "e": "One season"
     },
     "answer": "a"
   },
   {
-    "id": 76,
-    "question": "According to Hebrews 12:5, what should we not despise?",
+    "id": 70,
+    "question": "Hebrews 4:12 says the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of what?",
     "options": {
-      "a": "God's correction",
-      "b": "The chastening of the Lord",
-      "c": "Training",
-      "d": "Discipline",
-      "e": "Rebuke"
+      "a": "Body and soul",
+      "b": "The joints and marrow",
+      "c": "Heart and mind",
+      "d": "Flesh and bone",
+      "e": "Thought and intent"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 71,
+    "question": "What counsel did Daniel give to Nebuchadnezzar after interpreting the tree dream?",
+    "options": {
+      "a": "To repent and pray",
+      "b": "Break off thy sins by righteousness, and thine iniquities by shewing mercy to the poor",
+      "c": "To build a temple",
+      "d": "To fast and seek God",
+      "e": "To humble himself before God"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 72,
+    "question": "According to Hebrews 4:13, neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of whom?",
+    "options": {
+      "a": "God",
+      "b": "The Lord",
+      "c": "Him with whom we have to do",
+      "d": "The Almighty",
+      "e": "The Father"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 73,
+    "question": "How many months after the dream did it come to pass?",
+    "options": {
+      "a": "Six months",
+      "b": "One year",
+      "c": "Three months",
+      "d": "Twelve months",
+      "e": "Seven months"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 74,
+    "question": "Hebrews 4:14 says seeing then that we have a great high priest, that is passed into the heavens, Jesus the Son of God, let us do what?",
+    "options": {
+      "a": "Praise him",
+      "b": "Hold fast our profession",
+      "c": "Follow him",
+      "d": "Trust him",
+      "e": "Believe in him"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 75,
+    "question": "Where was Nebuchadnezzar walking when the dream was fulfilled?",
+    "options": {
+      "a": "In his garden",
+      "b": "In the palace of the kingdom of Babylon",
+      "c": "On the city walls",
+      "d": "In the throne room",
+      "e": "On the roof of his house"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 76,
+    "question": "According to Hebrews 4:15, we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without what?",
+    "options": {
+      "a": "Failure",
+      "b": "Sin",
+      "c": "Weakness",
+      "d": "Fault",
+      "e": "Error"
     },
     "answer": "b"
   },
   {
     "id": 77,
-    "question": "What did the second beast have in its mouth?",
+    "question": "What did Nebuchadnezzar say concerning Babylon while walking in his palace?",
     "options": {
-      "a": "Prey",
-      "b": "Three ribs",
-      "c": "Bones",
-      "d": "A sword",
-      "e": "Sharp teeth"
+      "a": "Is not this Babylon the great?",
+      "b": "Is not this great Babylon, that I have built?",
+      "c": "This is my mighty kingdom",
+      "d": "Behold the glory of Babylon",
+      "e": "See what I have accomplished"
     },
     "answer": "b"
   },
   {
     "id": 78,
-    "question": "Hebrews 12:6 says the Lord chastens whom?",
+    "question": "Hebrews 4:16 says let us therefore come boldly unto what?",
     "options": {
-      "a": "Everyone",
-      "b": "The faithful",
-      "c": "The disobedient",
-      "d": "Those He loves",
-      "e": "His children"
+      "a": "God",
+      "b": "The throne of grace",
+      "c": "Christ",
+      "d": "The Father",
+      "e": "The mercy seat"
     },
-    "answer": "d"
+    "answer": "b"
   },
   {
     "id": 79,
-    "question": "What was the third beast like?",
+    "question": "What did Nebuchadnezzar eat during his time of judgment?",
     "options": {
-      "a": "A lion",
-      "b": "A leopard",
-      "c": "A bear",
-      "d": "A dragon",
-      "e": "A goat"
+      "a": "Nothing",
+      "b": "Grass as oxen",
+      "c": "Wild plants",
+      "d": "Roots and herbs",
+      "e": "Leaves"
     },
     "answer": "b"
   },
   {
     "id": 80,
-    "question": "According to Hebrews 12:11, what does chastening seem to be for the present?",
+    "question": "According to Hebrews 5:1, every high priest taken from among men is ordained for men in things pertaining to God, that he may offer both what?",
     "options": {
-      "a": "Difficult, not pleasant",
-      "b": "Not joyous, but grievous",
-      "c": "Harsh, not kind",
-      "d": "Hard, not easy",
-      "e": "Painful, not joyous"
+      "a": "Prayers and praises",
+      "b": "Gifts and sacrifices for sins",
+      "c": "Offerings and incense",
+      "d": "Bulls and goats",
+      "e": "Worship and service"
     },
     "answer": "b"
   },
   {
     "id": 81,
-    "question": "How many wings did the third beast have?",
+    "question": "What grew like eagles' feathers on Nebuchadnezzar?",
     "options": {
-      "a": "Two",
-      "b": "Eight",
-      "c": "Ten",
-      "d": "Six",
-      "e": "Four"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 82,
-    "question": "Hebrews 12:14 says to follow peace with all people, and what else?",
-    "options": {
-      "a": "Righteousness",
-      "b": "Holiness",
-      "c": "Truth",
-      "d": "Love",
-      "e": "Faith"
+      "a": "His beard",
+      "b": "His hair",
+      "c": "His nails",
+      "d": "His fingers",
+      "e": "His eyebrows"
     },
     "answer": "b"
   },
   {
-    "id": 83,
-    "question": "How many heads did the third beast have?",
+    "id": 82,
+    "question": "Hebrews 5:4 says no man taketh this honour unto himself, but he that is called of God, as was whom?",
     "options": {
-      "a": "Two",
-      "b": "Four",
-      "c": "Seven",
-      "d": "Three",
-      "e": "One"
+      "a": "Moses",
+      "b": "Abraham",
+      "c": "Aaron",
+      "d": "Levi",
+      "e": "Samuel"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 83,
+    "question": "What grew like birds' claws on Nebuchadnezzar?",
+    "options": {
+      "a": "His toenails",
+      "b": "His nails",
+      "c": "His fingernails",
+      "d": "His hands",
+      "e": "His feet"
     },
     "answer": "b"
   },
   {
     "id": 84,
-    "question": "According to Hebrews 12:16, who sold his birthright for one meal?",
+    "question": "According to Hebrews 5:5, Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee, said this in what psalm?",
     "options": {
-      "a": "Jacob",
-      "b": "Esau",
-      "c": "Reuben",
-      "d": "Ishmael",
-      "e": "Simeon"
+      "a": "Psalm 110",
+      "b": "Psalm 2",
+      "c": "Psalm 22",
+      "d": "Psalm 45",
+      "e": "Psalm 118"
     },
     "answer": "b"
   },
   {
     "id": 85,
-    "question": "What was different about the fourth beast?",
+    "question": "After his understanding returned, who did Nebuchadnezzar praise and extol?",
     "options": {
-      "a": "It was terrifying and dreadful",
-      "b": "It had iron teeth",
-      "c": "It devoured and crushed",
-      "d": "All of the above",
-      "e": "It was exceedingly strong"
+      "a": "The Lord God",
+      "b": "The God of heaven",
+      "c": "The most High",
+      "d": "The Almighty",
+      "e": "The King of heaven"
     },
-    "answer": "d"
+    "answer": "c"
   },
   {
     "id": 86,
-    "question": "Hebrews 12:22 says you have come to Mount Zion and to the city of what?",
+    "question": "Hebrews 5:6 says 'Thou art a priest for ever after the order of' whom?",
     "options": {
-      "a": "The living God",
-      "b": "Heaven",
-      "c": "God",
-      "d": "The Almighty",
-      "e": "The Most High"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 87,
-    "question": "How many horns did the fourth beast have?",
-    "options": {
-      "a": "Seven",
-      "b": "Ten",
-      "c": "Twelve",
-      "d": "Fourteen",
-      "e": "Eight"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 88,
-    "question": "According to Hebrews 12:29, our God is what?",
-    "options": {
-      "a": "A strong tower",
-      "b": "A mighty fortress",
-      "c": "A shield",
-      "d": "A consuming fire",
-      "e": "A rock"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 89,
-    "question": "What came up among the ten horns?",
-    "options": {
-      "a": "A little horn",
-      "b": "A different horn",
-      "c": "Another small horn",
-      "d": "A strange horn",
-      "e": "An eleventh horn"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 90,
-    "question": "Hebrews 13:2 says by showing hospitality, some have entertained what?",
-    "options": {
-      "a": "Messengers of God",
-      "b": "Heavenly visitors",
-      "c": "Strangers who were angels",
-      "d": "Angels unawares",
-      "e": "Divine beings"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 91,
-    "question": "What did the little horn have?",
-    "options": {
-      "a": "Eyes like a man and a mouth speaking great things",
-      "b": "A crown",
-      "c": "Sharp teeth",
-      "d": "Great power",
-      "e": "Iron claws"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 92,
-    "question": "According to Hebrews 13:5, what has God said He will never do?",
-    "options": {
-      "a": "Reject you",
-      "b": "Abandon His people",
-      "c": "Leave you nor forsake you",
-      "d": "Turn away",
-      "e": "Forget us"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 93,
-    "question": "Who sat on the thrones in Daniel's vision?",
-    "options": {
-      "a": "The Ancient of Days",
-      "b": "The holy ones",
-      "c": "The angels",
-      "d": "The judges",
-      "e": "The elders"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 94,
-    "question": "Hebrews 13:7 tells us to remember those who rule over us and imitate what?",
-    "options": {
-      "a": "Their teaching",
-      "b": "Their faith",
-      "c": "Their leadership",
-      "d": "Their conduct",
-      "e": "Their example"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 95,
-    "question": "What was the Ancient of Days' garment like?",
-    "options": {
-      "a": "Glowing",
-      "b": "Pure white",
-      "c": "Bright as light",
-      "d": "Radiant",
-      "e": "White as snow"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 96,
-    "question": "According to Hebrews 13:14, what do we seek here?",
-    "options": {
-      "a": "A heavenly home",
-      "b": "The kingdom",
-      "c": "No continuing city",
-      "d": "A better place",
-      "e": "Eternal life"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 97,
-    "question": "What was the hair of the Ancient of Days like?",
-    "options": {
-      "a": "White wool",
-      "b": "Like wool",
-      "c": "Clean wool",
-      "d": "Shining wool",
-      "e": "Pure wool"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 98,
-    "question": "Hebrews 13:15 says let us offer the sacrifice of what continually?",
-    "options": {
-      "a": "Praise",
-      "b": "Offerings",
-      "c": "Worship",
-      "d": "Prayer",
-      "e": "Thanksgiving"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 99,
-    "question": "Who came with the clouds of heaven to the Ancient of Days?",
-    "options": {
-      "a": "The Anointed One",
-      "b": "The Messiah",
-      "c": "The Prince",
-      "d": "The King",
-      "e": "One like the Son of Man"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 100,
-    "question": "According to Hebrews 13:17, what should we do for those who watch over our souls?",
-    "options": {
-      "a": "Respect them",
-      "b": "Follow them",
-      "c": "Honor them",
-      "d": "Support them",
-      "e": "Obey them and submit"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 101,
-    "question": "What was given to the Son of Man?",
-    "options": {
-      "a": "The world",
-      "b": "The throne",
-      "c": "Dominion, glory, and a kingdom",
-      "d": "Power and authority",
-      "e": "All nations"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 102,
-    "question": "Who brought this letter according to Hebrews 13:23?",
-    "options": {
-      "a": "Barnabas",
-      "b": "Timothy",
-      "c": "Titus",
-      "d": "Silas",
-      "e": "Paul"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 103,
-    "question": "What did the four beasts represent?",
-    "options": {
-      "a": "Four kings",
-      "b": "Four kingdoms",
-      "c": "Four nations",
-      "d": "Four rulers",
-      "e": "Four empires"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 104,
-    "question": "According to Hebrews 1:2, by whom did God make the worlds?",
-    "options": {
-      "a": "His word",
-      "b": "His power",
-      "c": "His Spirit",
-      "d": "His Son",
-      "e": "His wisdom"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 105,
-    "question": "Who were the saints of the Most High?",
-    "options": {
-      "a": "The faithful",
-      "b": "The chosen ones",
-      "c": "Those who receive the kingdom",
-      "d": "The righteous",
-      "e": "The angels"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 106,
-    "question": "Hebrews 1:4 says Christ obtained a more excellent name than whom?",
-    "options": {
-      "a": "David",
-      "b": "The prophets",
-      "c": "The angels",
+      "a": "Aaron",
+      "b": "Levi",
+      "c": "Melchisedec",
       "d": "Abraham",
       "e": "Moses"
     },
     "answer": "c"
   },
   {
-    "id": 107,
-    "question": "How long would the little horn make war with the saints?",
+    "id": 87,
+    "question": "Who was king when Belshazzar made a great feast?",
     "options": {
-      "a": "Until the end",
-      "b": "Until the Ancient of Days came",
-      "c": "Until judgment was given",
-      "d": "Until a time, times, and half a time",
-      "e": "Until he was destroyed"
+      "a": "Nebuchadnezzar was dead",
+      "b": "Belshazzar was king",
+      "c": "Darius was king",
+      "d": "Cyrus was king",
+      "e": "No one else, Belshazzar reigned"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 88,
+    "question": "According to Hebrews 5:8, though he were a Son, yet learned he what by the things which he suffered?",
+    "options": {
+      "a": "Humility",
+      "b": "Obedience",
+      "c": "Compassion",
+      "d": "Mercy",
+      "e": "Patience"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 89,
+    "question": "What vessels did Belshazzar command to be brought to his feast?",
+    "options": {
+      "a": "The royal treasures",
+      "b": "The golden and silver vessels from Jerusalem",
+      "c": "The temple implements",
+      "d": "The sacred vessels",
+      "e": "The holy cups"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 90,
+    "question": "Hebrews 5:9 says being made perfect, he became the author of eternal salvation unto all them that do what?",
+    "options": {
+      "a": "Believe him",
+      "b": "Follow him",
+      "c": "Obey him",
+      "d": "Trust him",
+      "e": "Love him"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 91,
+    "question": "Whose father had taken the vessels from Jerusalem?",
+    "options": {
+      "a": "Belshazzar's grandfather",
+      "b": "Belshazzar's father",
+      "c": "Darius' father",
+      "d": "The previous king",
+      "e": "Evil-merodach"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 92,
+    "question": "According to Hebrews 5:12, for when for the time ye ought to be teachers, ye have need that one teach you again which be the first principles of what?",
+    "options": {
+      "a": "The faith",
+      "b": "The gospel",
+      "c": "The oracles of God",
+      "d": "The scriptures",
+      "e": "The doctrine"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 93,
+    "question": "What appeared and wrote upon the plaister of the wall during Belshazzar's feast?",
+    "options": {
+      "a": "A hand from heaven",
+      "b": "The fingers of a man's hand",
+      "c": "An angel's finger",
+      "d": "A divine hand",
+      "e": "The hand of God"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 94,
+    "question": "Hebrews 5:13 says every one that useth milk is unskilful in what?",
+    "options": {
+      "a": "The faith",
+      "b": "The word of righteousness",
+      "c": "The scriptures",
+      "d": "Doctrine",
+      "e": "Teaching"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 95,
+    "question": "What part of the wall did the hand write upon?",
+    "options": {
+      "a": "Near the door",
+      "b": "Over against the candlestick upon the plaister of the wall",
+      "c": "On the main wall",
+      "d": "By the throne",
+      "e": "Near the window"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 96,
+    "question": "According to Hebrews 5:14, strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both what?",
+    "options": {
+      "a": "Truth and error",
+      "b": "Good and evil",
+      "c": "Right and wrong",
+      "d": "Light and darkness",
+      "e": "Righteousness and sin"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 97,
+    "question": "What reward did Belshazzar promise to whosoever should read the writing?",
+    "options": {
+      "a": "Gold and a high position",
+      "b": "Clothed with scarlet, and have a chain of gold about his neck, and shall be the third ruler",
+      "c": "Half the kingdom",
+      "d": "Great riches and honor",
+      "e": "A seat at the royal table"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 98,
+    "question": "Hebrews 6:1 says leaving the principles of the doctrine of Christ, let us go on unto what?",
+    "options": {
+      "a": "Maturity",
+      "b": "Greater knowledge",
+      "c": "Perfection",
+      "d": "Full understanding",
+      "e": "Deeper truths"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 99,
+    "question": "Who told Belshazzar about Daniel?",
+    "options": {
+      "a": "His mother",
+      "b": "The queen",
+      "c": "His wife",
+      "d": "His counselor",
+      "e": "The wise men"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 100,
+    "question": "According to Hebrews 6:4-6, it is impossible for those who were once enlightened and have tasted of the heavenly gift, if they shall fall away, to renew them again unto what?",
+    "options": {
+      "a": "Salvation",
+      "b": "Grace",
+      "c": "Repentance",
+      "d": "Faith",
+      "e": "Redemption"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 101,
+    "question": "What did Daniel say the writing 'MENE' meant?",
+    "options": {
+      "a": "Weighed",
+      "b": "Divided",
+      "c": "God hath numbered thy kingdom, and finished it",
+      "d": "Judgment",
+      "e": "Fallen"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 102,
+    "question": "Hebrews 6:10 says God is not unrighteous to forget your work and labour of what?",
+    "options": {
+      "a": "Faith",
+      "b": "Love",
+      "c": "Service",
+      "d": "Ministry",
+      "e": "Devotion"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 103,
+    "question": "What did 'TEKEL' mean according to Daniel?",
+    "options": {
+      "a": "Numbered",
+      "b": "Divided",
+      "c": "Thou art weighed in the balances, and art found wanting",
+      "d": "Fallen",
+      "e": "Finished"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 104,
+    "question": "According to Hebrews 6:13, when God made promise to Abraham, because he could swear by no greater, he sware by whom?",
+    "options": {
+      "a": "His word",
+      "b": "His name",
+      "c": "His power",
+      "d": "Himself",
+      "e": "His throne"
     },
     "answer": "d"
+  },
+  {
+    "id": 105,
+    "question": "What did 'PERES' (UPHARSIN) mean?",
+    "options": {
+      "a": "Thy kingdom is ended",
+      "b": "Thy kingdom is divided, and given to the Medes and Persians",
+      "c": "Judgment has come",
+      "d": "Thou art weighed",
+      "e": "Fallen to the enemy"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 106,
+    "question": "Hebrews 6:17 says wherein God, willing more abundantly to shew unto the heirs of promise the immutability of his counsel, confirmed it by what?",
+    "options": {
+      "a": "His word",
+      "b": "His power",
+      "c": "An oath",
+      "d": "His promise",
+      "e": "A covenant"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 107,
+    "question": "What happened to Belshazzar that very night?",
+    "options": {
+      "a": "He fled",
+      "b": "He was slain",
+      "c": "He went mad",
+      "d": "He abdicated",
+      "e": "He was imprisoned"
+    },
+    "answer": "b"
   },
   {
     "id": 108,
-    "question": "According to Hebrews 1:6, what should all the angels of God do to the Son?",
-    "options": {
-      "a": "Honor Him",
-      "b": "Praise Him",
-      "c": "Glorify Him",
-      "d": "Worship Him",
-      "e": "Serve Him"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 109,
-    "question": "In Daniel 8, what animal represented Media-Persia?",
-    "options": {
-      "a": "A lion",
-      "b": "A goat",
-      "c": "A ram",
-      "d": "A bear",
-      "e": "A leopard"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 110,
-    "question": "Hebrews 1:14 says angels are ministering spirits sent forth to minister for whom?",
-    "options": {
-      "a": "Believers",
-      "b": "Those who will inherit salvation",
-      "c": "The faithful",
-      "d": "God's people",
-      "e": "The righteous"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 111,
-    "question": "How many horns did the ram have?",
-    "options": {
-      "a": "One",
-      "b": "Two",
-      "c": "Four",
-      "d": "Three",
-      "e": "Seven"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 112,
-    "question": "According to Hebrews 2:1, what should we give the more earnest heed to?",
-    "options": {
-      "a": "The things we have heard",
-      "b": "The word",
-      "c": "The gospel",
-      "d": "The teaching",
-      "e": "The truth"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 113,
-    "question": "What animal represented Greece?",
-    "options": {
-      "a": "A leopard",
-      "b": "A goat",
-      "c": "A bear",
-      "d": "A ram",
-      "e": "A lion"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 114,
-    "question": "Hebrews 2:9 says Jesus was made a little lower than whom?",
-    "options": {
-      "a": "Heaven",
-      "b": "Man",
-      "c": "God",
-      "d": "The Father",
-      "e": "The angels"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 115,
-    "question": "What was notable about the goat's horn?",
-    "options": {
-      "a": "It shone like bronze",
-      "b": "It was made of iron",
-      "c": "It was prominent between its eyes",
-      "d": "It was very large",
-      "e": "It had many points"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 116,
-    "question": "According to Hebrews 2:10, it was fitting for God to make the captain of our salvation perfect through what?",
-    "options": {
-      "a": "Trial",
-      "b": "Faith",
-      "c": "Obedience",
-      "d": "Suffering",
-      "e": "Testing"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 117,
-    "question": "What happened to the great horn when the goat was strong?",
-    "options": {
-      "a": "It fell off",
-      "b": "It grew larger",
-      "c": "It split",
-      "d": "It was broken",
-      "e": "It multiplied"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 118,
-    "question": "Hebrews 2:17 says Christ was made like His brethren so He might be what?",
-    "options": {
-      "a": "A compassionate Lord",
-      "b": "A merciful Savior",
-      "c": "An understanding mediator",
-      "d": "A loving redeemer",
-      "e": "A faithful high priest"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 119,
-    "question": "How many notable horns came up in place of the great horn?",
-    "options": {
-      "a": "Ten",
-      "b": "Three",
-      "c": "Two",
-      "d": "Seven",
-      "e": "Four"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 120,
-    "question": "According to Hebrews 3:1, what two titles are given to Jesus?",
-    "options": {
-      "a": "Lord and Savior",
-      "b": "Apostle and High Priest",
-      "c": "King and Priest",
-      "d": "Master and Teacher",
-      "e": "Prophet and Priest"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 121,
-    "question": "In Daniel 9, who did Daniel understand from Jeremiah's prophecy?",
-    "options": {
-      "a": "The desolations would last seventy years",
-      "b": "The temple would be restored",
-      "c": "Israel would return",
-      "d": "The Messiah would come",
-      "e": "Jerusalem would be rebuilt"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 122,
-    "question": "Hebrews 3:6 says Christ is faithful as a Son over what?",
-    "options": {
-      "a": "God's people",
-      "b": "His kingdom",
-      "c": "The church",
-      "d": "His house",
-      "e": "All things"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 123,
-    "question": "Who came to Daniel while he was praying?",
-    "options": {
-      "a": "A holy one",
-      "b": "Michael",
-      "c": "A messenger",
-      "d": "An angel",
-      "e": "Gabriel"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 124,
-    "question": "According to Hebrews 3:13, we should exhort one another how often?",
-    "options": {
-      "a": "Regularly",
-      "b": "Always",
-      "c": "Continually",
-      "d": "Often",
-      "e": "Daily"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 125,
-    "question": "When did Gabriel come to Daniel?",
-    "options": {
-      "a": "At dawn",
-      "b": "At sunset",
-      "c": "At the time of the evening sacrifice",
-      "d": "At midnight",
-      "e": "At noon"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 126,
-    "question": "Hebrews 4:2 says the word preached did not profit them because it was not mixed with what?",
-    "options": {
-      "a": "Obedience",
-      "b": "Love",
-      "c": "Faith",
-      "d": "Belief",
-      "e": "Understanding"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 127,
-    "question": "How many weeks were decreed for Daniel's people?",
-    "options": {
-      "a": "Seventy-seven weeks",
-      "b": "Eighty weeks",
-      "c": "Seventy weeks",
-      "d": "Sixty-two weeks",
-      "e": "Sixty-nine weeks"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 128,
-    "question": "According to Hebrews 4:9, what remains for the people of God?",
-    "options": {
-      "a": "Peace",
-      "b": "A rest",
-      "c": "A promise",
-      "d": "A Sabbath rest",
-      "e": "An inheritance"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 129,
-    "question": "In Daniel 10, how long did Daniel mourn?",
-    "options": {
-      "a": "Ten days",
-      "b": "One month",
-      "c": "Three weeks",
-      "d": "Forty days",
-      "e": "Seven days"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 130,
-    "question": "Hebrews 4:16 says let us come boldly to what?",
-    "options": {
-      "a": "The mercy seat",
-      "b": "God",
-      "c": "Christ",
-      "d": "The Father",
-      "e": "The throne of grace"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 131,
-    "question": "By which river did Daniel see the vision?",
-    "options": {
-      "a": "Hiddekel",
-      "b": "Nile",
-      "c": "Tigris",
-      "d": "Jordan",
-      "e": "Euphrates"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 132,
-    "question": "According to Hebrews 5:4, no man takes the honor of high priest to himself except he who is called by whom?",
-    "options": {
-      "a": "The elders",
-      "b": "The prophets",
-      "c": "Aaron",
-      "d": "The people",
-      "e": "God"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 133,
-    "question": "What was the man Daniel saw clothed in?",
-    "options": {
-      "a": "Purple robes",
-      "b": "White garments",
-      "c": "Priestly garments",
-      "d": "Linen",
-      "e": "Shining clothes"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 134,
-    "question": "Hebrews 5:6 quotes what psalm saying Christ is a priest forever after the order of Melchizedek?",
-    "options": {
-      "a": "Psalm 110",
-      "b": "Psalm 45",
-      "c": "Psalm 22",
-      "d": "Psalm 2",
-      "e": "Psalm 118"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 135,
-    "question": "What was the man's waist girded with?",
-    "options": {
-      "a": "Royal purple",
-      "b": "Silver cord",
-      "c": "Precious stones",
-      "d": "Fine leather",
-      "e": "Pure gold of Uphaz"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 136,
-    "question": "According to Hebrews 5:9, Christ became the author of eternal salvation to all who do what?",
-    "options": {
-      "a": "Believe in Him",
-      "b": "Obey Him",
-      "c": "Trust Him",
-      "d": "Love Him",
-      "e": "Follow Him"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 137,
-    "question": "What happened to Daniel when he saw this vision?",
-    "options": {
-      "a": "His strength left him",
-      "b": "All of the above",
-      "c": "He went into a deep sleep",
-      "d": "He fell on his face",
-      "e": "He trembled"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 138,
-    "question": "Hebrews 6:1 says let us go on to what?",
-    "options": {
-      "a": "Full knowledge",
-      "b": "Maturity",
-      "c": "Perfection",
-      "d": "Greater things",
-      "e": "The deeper truths"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 139,
-    "question": "Who touched Daniel and set him on his hands and knees?",
-    "options": {
-      "a": "A hand",
-      "b": "An angel",
-      "c": "Gabriel",
-      "d": "A messenger",
-      "e": "Michael"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 140,
-    "question": "According to Hebrews 6:18, what two immutable things is it impossible for God to do?",
-    "options": {
-      "a": "Break His promise or lie",
-      "b": "Lie",
-      "c": "Change or fail",
-      "d": "Fail or forsake",
-      "e": "Deny or reject"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 141,
-    "question": "What did the messenger call Daniel?",
-    "options": {
-      "a": "Man greatly beloved",
-      "b": "Holy one",
-      "c": "Chosen one",
-      "d": "Prophet of God",
-      "e": "Faithful servant"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 142,
-    "question": "Hebrews 6:19 says hope is an anchor of the soul, both sure and what?",
+    "question": "According to Hebrews 6:19, which hope we have as an anchor of the soul, both sure and what?",
     "options": {
       "a": "Strong",
       "b": "Steadfast",
       "c": "Secure",
       "d": "Firm",
-      "e": "Reliable"
+      "e": "Unmovable"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 109,
+    "question": "How old was Darius when he received the kingdom?",
+    "options": {
+      "a": "Fifty years old",
+      "b": "Threescore and two years old",
+      "c": "Seventy years old",
+      "d": "Sixty years old",
+      "e": "Sixty-five years old"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 110,
+    "question": "Hebrews 6:20 says whither the forerunner is for us entered, even Jesus, made an high priest for ever after the order of whom?",
+    "options": {
+      "a": "Aaron",
+      "b": "Levi",
+      "c": "Melchisedec",
+      "d": "Abraham",
+      "e": "Moses"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 111,
+    "question": "How many presidents did Darius set over the kingdom?",
+    "options": {
+      "a": "Two",
+      "b": "Seven",
+      "c": "Three",
+      "d": "Twelve",
+      "e": "Five"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 112,
+    "question": "According to Hebrews 7:1, this Melchisedec was king of Salem, priest of what?",
+    "options": {
+      "a": "The Lord",
+      "b": "The most high God",
+      "c": "God",
+      "d": "The Almighty",
+      "e": "Heaven"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 113,
+    "question": "How many princes were under the three presidents?",
+    "options": {
+      "a": "One hundred",
+      "b": "An hundred and twenty",
+      "c": "One hundred and fifty",
+      "d": "Two hundred",
+      "e": "Seventy"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 114,
+    "question": "Hebrews 7:2 says Melchisedec is 'by interpretation King of righteousness, and after that also King of' what?",
+    "options": {
+      "a": "Peace",
+      "b": "Glory",
+      "c": "Heaven",
+      "d": "Justice",
+      "e": "Truth"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 115,
+    "question": "Why did Daniel have an excellent spirit according to the text?",
+    "options": {
+      "a": "He was wise",
+      "b": "He prayed often",
+      "c": "It was found in him",
+      "d": "God gave it to him",
+      "e": "He was faithful"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 116,
+    "question": "According to Hebrews 7:3, Melchisedec was without father, without mother, without descent, having neither beginning of days, nor end of life; but made like unto whom?",
+    "options": {
+      "a": "God",
+      "b": "The Son of God",
+      "c": "The Most High",
+      "d": "The Eternal One",
+      "e": "The Lord"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 117,
+    "question": "What did the presidents and princes seek against Daniel?",
+    "options": {
+      "a": "Evidence",
+      "b": "To find occasion against Daniel",
+      "c": "Fault",
+      "d": "Accusations",
+      "e": "Reason to condemn him"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 118,
+    "question": "Hebrews 7:16 says Christ is made a priest not after the law of a carnal commandment, but after the power of what?",
+    "options": {
+      "a": "God",
+      "b": "An endless life",
+      "c": "The Spirit",
+      "d": "Eternity",
+      "e": "Divinity"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 119,
+    "question": "How many days was the decree that no one could petition any God or man except the king?",
+    "options": {
+      "a": "Seven days",
+      "b": "Forty days",
+      "c": "Ten days",
+      "d": "Thirty days",
+      "e": "Twenty-one days"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 120,
+    "question": "According to Hebrews 7:24, because Christ continueth ever, he hath what priesthood?",
+    "options": {
+      "a": "An eternal priesthood",
+      "b": "An unchangeable priesthood",
+      "c": "A holy priesthood",
+      "d": "A perfect priesthood",
+      "e": "A divine priesthood"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 121,
+    "question": "Toward which city did Daniel open his windows when he prayed?",
+    "options": {
+      "a": "Babylon",
+      "b": "Jerusalem",
+      "c": "Susa",
+      "d": "Damascus",
+      "e": "Bethlehem"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 122,
+    "question": "Hebrews 7:25 says Christ is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to do what?",
+    "options": {
+      "a": "Intercede",
+      "b": "Make intercession for them",
+      "c": "Plead for them",
+      "d": "Advocate for them",
+      "e": "Pray for them"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 123,
+    "question": "When was Daniel cast into the den of lions?",
+    "options": {
+      "a": "Immediately",
+      "b": "That night",
+      "c": "The next morning",
+      "d": "At sunset",
+      "e": "After three days"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 124,
+    "question": "According to Hebrews 7:27, Christ needeth not daily, as those high priests, to offer up sacrifice, first for his own sins, and then for the people's: for this he did when?",
+    "options": {
+      "a": "Upon the cross",
+      "b": "Once for all, when he offered up himself",
+      "c": "At Calvary",
+      "d": "In his death",
+      "e": "Through his sacrifice"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 125,
+    "question": "What was laid upon the stone that sealed the den?",
+    "options": {
+      "a": "The king's seal",
+      "b": "The signet of the king, and with the signet of his lords",
+      "c": "Multiple seals",
+      "d": "A royal mark",
+      "e": "The mark of authority"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 126,
+    "question": "Hebrews 8:1 says we have such an high priest, who is set on the right hand of the throne of what?",
+    "options": {
+      "a": "God",
+      "b": "The Majesty in the heavens",
+      "c": "The Father",
+      "d": "Power",
+      "e": "Glory"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 127,
+    "question": "What did the king do all night after Daniel was cast into the den?",
+    "options": {
+      "a": "Prayed",
+      "b": "Passed the night fasting: neither were instruments of musick brought before him",
+      "c": "Wept",
+      "d": "Could not sleep",
+      "e": "Walked the palace"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 128,
+    "question": "According to Hebrews 8:6, Christ hath obtained a more excellent ministry, by how much also he is the mediator of a better what?",
+    "options": {
+      "a": "Promise",
+      "b": "Covenant",
+      "c": "Testament",
+      "d": "Agreement",
+      "e": "Way"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 129,
+    "question": "What time of day did the king go to the den of lions?",
+    "options": {
+      "a": "At dawn",
+      "b": "Very early in the morning",
+      "c": "At sunrise",
+      "d": "At first light",
+      "e": "Before the sun rose"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 130,
+    "question": "Hebrews 8:10 says in the new covenant, 'I will put my laws into their mind, and write them' where?",
+    "options": {
+      "a": "On their souls",
+      "b": "On their spirits",
+      "c": "In their hearts",
+      "d": "On their conscience",
+      "e": "In their understanding"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 131,
+    "question": "Who did Daniel say had sent his angel to shut the lions' mouths?",
+    "options": {
+      "a": "The Lord God",
+      "b": "My God",
+      "c": "The God of heaven",
+      "d": "The Almighty",
+      "e": "The Most High"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 132,
+    "question": "According to Hebrews 8:13, in that he saith, A new covenant, he hath made the first what?",
+    "options": {
+      "a": "Invalid",
+      "b": "Old",
+      "c": "Void",
+      "d": "Finished",
+      "e": "Gone"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 133,
+    "question": "What did the king command be done to those who had accused Daniel?",
+    "options": {
+      "a": "They were executed",
+      "b": "They were cast into the den of lions",
+      "c": "They were imprisoned",
+      "d": "They were exiled",
+      "e": "They lost all possessions"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 134,
+    "question": "Hebrews 9:7 says into the second (tabernacle) went the high priest alone once every year, not without what?",
+    "options": {
+      "a": "An offering",
+      "b": "Blood",
+      "c": "A sacrifice",
+      "d": "Incense",
+      "e": "A gift"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 135,
+    "question": "Who were cast into the den with Daniel's accusers?",
+    "options": {
+      "a": "Only the men",
+      "b": "The men and their families",
+      "c": "Their wives, their children, and their wives",
+      "d": "Their children, and their wives",
+      "e": "All their household"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 136,
+    "question": "According to Hebrews 9:12, neither by the blood of goats and calves, but by his own blood he entered in once into the holy place, having obtained what?",
+    "options": {
+      "a": "Our salvation",
+      "b": "Eternal redemption for us",
+      "c": "Forgiveness",
+      "d": "Victory over death",
+      "e": "Reconciliation"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 137,
+    "question": "In what year of Belshazzar did Daniel have a dream?",
+    "options": {
+      "a": "Second year",
+      "b": "Third year",
+      "c": "First year",
+      "d": "Fifth year",
+      "e": "Seventh year"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 138,
+    "question": "Hebrews 9:14 says Christ through the eternal Spirit offered himself without what?",
+    "options": {
+      "a": "Blemish",
+      "b": "Sin",
+      "c": "Spot to God",
+      "d": "Fault",
+      "e": "Stain"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 139,
+    "question": "What was the first beast in Daniel's vision like?",
+    "options": {
+      "a": "A bear",
+      "b": "A lion",
+      "c": "A leopard",
+      "d": "A dragon",
+      "e": "An eagle"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 140,
+    "question": "According to Hebrews 9:22, almost all things are by the law purged with blood; and without what is no remission?",
+    "options": {
+      "a": "A sacrifice",
+      "b": "An offering",
+      "c": "Shedding of blood",
+      "d": "Death",
+      "e": "Blood"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 141,
+    "question": "What did the first beast have that were plucked by the roots?",
+    "options": {
+      "a": "Four wings",
+      "b": "Eagle's wings",
+      "c": "Two great wings",
+      "d": "Wings like a bird",
+      "e": "Wings of brass"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 142,
+    "question": "Hebrews 9:24 says Christ is not entered into the holy places made with hands, which are the figures of the true; but into where?",
+    "options": {
+      "a": "The true tabernacle",
+      "b": "Heaven itself",
+      "c": "The Most Holy Place",
+      "d": "The presence of God",
+      "e": "Glory"
     },
     "answer": "b"
   },
   {
     "id": 143,
-    "question": "Who was fighting against the messenger for twenty-one days?",
+    "question": "What was given to the first beast after it stood upright?",
     "options": {
-      "a": "The enemy",
-      "b": "Satan",
-      "c": "The prince of Persia",
-      "d": "A demon",
-      "e": "The prince of Babylon"
+      "a": "A crown",
+      "b": "A man's heart",
+      "c": "Great power",
+      "d": "Authority",
+      "e": "A kingdom"
     },
-    "answer": "c"
+    "answer": "b"
   },
   {
     "id": 144,
-    "question": "According to Hebrews 7:1, Melchizedek was king of Salem and priest of what?",
+    "question": "According to Hebrews 9:27, as it is appointed unto men once to die, but after this what?",
     "options": {
-      "a": "Heaven",
-      "b": "The Lord",
-      "c": "God",
-      "d": "The Most High God",
-      "e": "The Almighty"
+      "a": "Resurrection",
+      "b": "The judgment",
+      "c": "Eternal life",
+      "d": "Heaven or hell",
+      "e": "Judgment day"
     },
-    "answer": "d"
+    "answer": "b"
   },
   {
     "id": 145,
-    "question": "Who came to help the messenger?",
+    "question": "What was raised up on one side of the second beast?",
     "options": {
-      "a": "Gabriel",
-      "b": "Another angel",
-      "c": "The Angel of the Lord",
-      "d": "A holy messenger",
-      "e": "Michael, one of the chief princes"
+      "a": "Its head",
+      "b": "Itself",
+      "c": "Its body",
+      "d": "One shoulder",
+      "e": "Its paw"
     },
-    "answer": "e"
+    "answer": "b"
   },
   {
     "id": 146,
-    "question": "Hebrews 7:25 says Christ is able to save to the uttermost those who come to God through Him because He always lives to do what?",
+    "question": "Hebrews 9:28 says Christ was once offered to bear the sins of many; and unto them that look for him shall he appear the second time without sin unto what?",
     "options": {
-      "a": "Plead for them",
-      "b": "Intercede",
-      "c": "Advocate for them",
-      "d": "Pray for them",
-      "e": "Make intercession"
+      "a": "Glory",
+      "b": "Salvation",
+      "c": "Redemption",
+      "d": "Deliverance",
+      "e": "Judgment"
     },
-    "answer": "e"
+    "answer": "b"
   },
   {
     "id": 147,
-    "question": "In Daniel 12, Michael is called what?",
+    "question": "What did the second beast have in his mouth between his teeth?",
     "options": {
-      "a": "The chief prince",
-      "b": "The great prince",
-      "c": "The archangel",
-      "d": "The great angel",
-      "e": "The mighty one"
+      "a": "Bones",
+      "b": "Three ribs",
+      "c": "Prey",
+      "d": "Flesh",
+      "e": "A sword"
     },
     "answer": "b"
   },
   {
     "id": 148,
-    "question": "According to Hebrews 8:6, Christ has obtained a more excellent ministry by how much as He is also Mediator of a better what?",
+    "question": "According to Hebrews 10:4, it is not possible that the blood of what should take away sins?",
     "options": {
-      "a": "Agreement",
-      "b": "Testament",
-      "c": "Contract",
-      "d": "Promise",
-      "e": "Covenant"
+      "a": "Animals",
+      "b": "Sacrifices",
+      "c": "Bulls and of goats",
+      "d": "Beasts",
+      "e": "Offerings"
     },
-    "answer": "e"
+    "answer": "c"
   },
   {
     "id": 149,
-    "question": "What will happen to those who sleep in the dust according to Daniel 12?",
+    "question": "What animal was the third beast like?",
     "options": {
-      "a": "They will be resurrected",
-      "b": "They will be raised",
-      "c": "They will rise",
-      "d": "They will live again",
-      "e": "They will awake"
+      "a": "A lion",
+      "b": "A leopard",
+      "c": "A bear",
+      "d": "A panther",
+      "e": "A dragon"
     },
-    "answer": "e"
+    "answer": "b"
   },
   {
     "id": 150,
-    "question": "Hebrews 9:28 says Christ was offered once to bear the sins of many, and to those who eagerly wait for Him He will appear a second time, apart from sin, for what?",
+    "question": "Hebrews 10:10 says by which will we are sanctified through the offering of the body of Jesus Christ how often?",
     "options": {
-      "a": "Deliverance",
-      "b": "Judgment",
-      "c": "Glory",
-      "d": "Salvation",
-      "e": "Redemption"
+      "a": "Forever",
+      "b": "Once for all",
+      "c": "Eternally",
+      "d": "One time",
+      "e": "Once and for all time"
     },
-    "answer": "d"
+    "answer": "b"
   }
 ]

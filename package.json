@@ -13,7 +13,9 @@
     "make:linux": "electron-forge make --platform linux",
     "make:all": "electron-forge make --platform all",
     "publish": "electron-forge publish",
-    "lint": "echo \"No linting configured\""
+    "lint": "echo \"No linting configured\"",
+    "check-sounds": "node setup-sounds.js",
+    "setup-sounds": "node create-test-sounds.js"
   },
   "keywords": [],
   "author": {
