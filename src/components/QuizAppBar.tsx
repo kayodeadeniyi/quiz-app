@@ -9,16 +9,20 @@ import {
   Tooltip,
   Text,
 } from '@chakra-ui/react';
-import { FiHome, FiMoon, FiSun } from 'react-icons/fi';
+import { FiHome, FiLogOut, FiMoon, FiSun } from 'react-icons/fi';
 import { useBranding } from '../utils/useBranding';
 
 export default function QuizAppBar({
   showHome = true,
+  showLogout = true,
   onHome,
+  onLogout,
   title = '',
 }: {
   showHome?: boolean;
+  showLogout?: boolean;
   onHome?: () => void;
+  onLogout?: () => void;
   title?: string;
 }) {
   const { colorMode, toggleColorMode } = useColorMode();
@@ -45,7 +49,7 @@ export default function QuizAppBar({
       boxShadow="sm"
       backdropFilter="blur(8px)"
     >
-      <Flex align="center" minW={{ base: '48px', md: '80px' }}>
+      <Flex align="center" minW={{ base: '48px', md: '96px' }}>
         {showHome && (
           <Tooltip label="Home" hasArrow>
             <IconButton
@@ -74,7 +78,7 @@ export default function QuizAppBar({
           {title ? `${books} • ${title}` : books}
         </Text>
       </Box>
-      <Flex align="center" minW={{ base: '48px', md: '80px' }} justify="flex-end">
+      <Flex align="center" minW={{ base: '48px', md: '96px' }} justify="flex-end" gap={1}>
         <Tooltip label={colorMode === 'light' ? 'Dark mode' : 'Light mode'} hasArrow>
           <IconButton
             aria-label={colorMode === 'light' ? 'Switch to dark mode' : 'Switch to light mode'}
@@ -85,6 +89,18 @@ export default function QuizAppBar({
             fontSize="xl"
           />
         </Tooltip>
+        {showLogout && onLogout && (
+          <Tooltip label="Logout" hasArrow>
+            <IconButton
+              aria-label="Logout"
+              icon={<FiLogOut />}
+              onClick={onLogout}
+              variant="ghost"
+              size="lg"
+              fontSize="xl"
+            />
+          </Tooltip>
+        )}
       </Flex>
     </Flex>
   );

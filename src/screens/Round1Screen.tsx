@@ -25,7 +25,7 @@ import QuizAppBar from '../components/QuizAppBar';
 const MotionBox = motion(Box);
 const MotionButton = motion(Button);
 
-export default function Round1Screen() {
+export default function Round1Screen({ onLogout }: { onLogout: () => void }) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [showSummary, setShowSummary] = useState(false);
   const [autoAdvance, setAutoAdvance] = useState(false);
@@ -120,7 +120,7 @@ export default function Round1Screen() {
   if (showSummary) {
     return (
       <Box minH="100vh" bgGradient={bgGradient} py={20} px={4} position="relative">
-        <QuizAppBar showHome={true} onHome={() => navigate('/')} title="Round 1 Summary" />
+        <QuizAppBar showHome={true} showLogout={true} onHome={() => navigate('/')} onLogout={onLogout} title="Round 1 Summary" />
         {confetti && (
           <Confetti
             width={window.innerWidth}
@@ -256,7 +256,9 @@ export default function Round1Screen() {
     <Box minH="100vh" bgGradient={bgGradient} py={20} px={4} position="relative">
       <QuizAppBar
         showHome={true}
+        showLogout={true}
         onHome={() => navigate('/')}
+        onLogout={onLogout}
         title={`Round 1 — Question ${currentQuestionIndex + 1}`}
       />
       <Container maxW="container.xl" pt={10}>

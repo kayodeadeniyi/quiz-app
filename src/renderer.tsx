@@ -1,7 +1,8 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Navigate, useNavigate } from 'react-router-dom';
 import { ChakraProvider, ColorModeScript, extendTheme } from '@chakra-ui/react';
+import LoginScreen from './screens/LoginScreen';
 import HomeScreen from './screens/HomeScreen';
 import InstructionsScreen from './screens/InstructionsScreen';
 import Round1Screen from './screens/Round1Screen';
@@ -45,15 +46,52 @@ const theme = extendTheme({
 });
 
 function App() {
+  const [loggedIn, setLoggedIn] = React.useState(false);
+  const navigate = useNavigate();
+
+  const handleLogout = React.useCallback(() => {
+    setLoggedIn(false);
+    navigate('/login');
+  }, [navigate]);
+
   return (
     <ChakraProvider theme={theme}>
       <ColorModeScript initialColorMode={theme.config.initialColorMode} />
       <Routes>
-        <Route path="/" element={<HomeScreen />} />
-        <Route path="/instructions/:round" element={<InstructionsScreen />} />
-        <Route path="/round1" element={<Round1Screen />} />
-        <Route path="/round2" element={<Round2Screen />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route
+          path="/login"
+          element={
+            <LoginScreen
+              onLogin={() => {
+                setLoggedIn(true);
+                navigate('/');
+              }}
+            />
+          }
+        />
+        <Route
+          path="/"
+          element={loggedIn ? <HomeScreen onLogout={handleLogout} /> : <Navigate to="/login" replace />}
+        />
+        <Route
+          path="/instructions/:round"
+          element={
+            loggedIn ? (
+              <InstructionsScreen onLogout={handleLogout} />
+            ) : (
+              <Navigate to="/login" replace />
+            )
+          }
+        />
+        <Route
+          path="/round1"
+          element={loggedIn ? <Round1Screen onLogout={handleLogout} /> : <Navigate to="/login" replace />}
+        />
+        <Route
+          path="/round2"
+          element={loggedIn ? <Round2Screen onLogout={handleLogout} /> : <Navigate to="/login" replace />}
+        />
+        <Route path="*" element={<Navigate to={loggedIn ? '/' : '/login'} replace />} />
       </Routes>
     </ChakraProvider>
   );

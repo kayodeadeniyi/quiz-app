@@ -19,7 +19,7 @@ import round2Questions from '../config/questions-round2.json';
 const MotionBox = motion(Box);
 const MotionButton = motion(Button);
 
-export default function HomeScreen() {
+export default function HomeScreen({ onLogout }: { onLogout: () => void }) {
   const navigate = useNavigate();
   const { conventionName, books } = useBranding();
   const bgGradient = useColorModeValue(
@@ -58,7 +58,7 @@ export default function HomeScreen() {
       >
         {conventionName}
       </Box>
-      <QuizAppBar showHome={false} title="Quiz Home" />
+      <QuizAppBar showHome={false} showLogout={true} onLogout={onLogout} title="Quiz Home" />
       <Container maxW="container.md" pt={24} pb={12}>
         <MotionBox
           initial={{ opacity: 0, y: 20 }}
@@ -141,6 +141,21 @@ export default function HomeScreen() {
                 onClick={() => navigate('/instructions/round2')}
               >
                 Start Round 2 ({round2Questions.length}-Question Board)
+              </MotionButton>
+
+              <MotionButton
+                size="lg"
+                variant="outline"
+                colorScheme="gray"
+                w="full"
+                h="14"
+                fontSize="lg"
+                borderRadius="xl"
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
+                onClick={onLogout}
+              >
+                Logout
               </MotionButton>
             </VStack>
           </VStack>

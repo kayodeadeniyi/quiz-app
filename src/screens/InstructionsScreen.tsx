@@ -23,7 +23,7 @@ const roundToContent: Record<string, string> = {
   round2: instructionsRound2,
 };
 
-export default function InstructionsScreen() {
+export default function InstructionsScreen({ onLogout }: { onLogout: () => void }) {
   const { round } = useParams();
   const navigate = useNavigate();
   const isRound1 = round !== 'round2';
@@ -40,7 +40,9 @@ export default function InstructionsScreen() {
     <Box minH="100vh" bgGradient={bgGradient} py={20} px={4} position="relative">
       <QuizAppBar
         showHome={true}
+        showLogout={true}
         onHome={() => navigate('/')}
+        onLogout={onLogout}
         title={isRound1 ? 'Round 1 Instructions' : 'Round 2 Instructions'}
       />
       <Container maxW="container.xl" pt={16} pb={12}>

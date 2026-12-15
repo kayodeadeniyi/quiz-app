@@ -28,7 +28,7 @@ import Confetti from 'react-confetti';
 const MotionBox = motion(Box);
 const MotionButton = motion(Button);
 
-export default function Round2Screen() {
+export default function Round2Screen({ onLogout }: { onLogout: () => void }) {
   const [selectedQuestion, setSelectedQuestion] = useState<number | null>(null);
   const [showAnswer, setShowAnswer] = useState(false);
   const [answeredQuestions, setAnsweredQuestions] = useState<Set<number>>(new Set());
@@ -122,7 +122,7 @@ export default function Round2Screen() {
 
   return (
     <Box minH="100vh" bgGradient={bgGradient} py={20} px={4} position="relative">
-      <QuizAppBar showHome={true} onHome={() => navigate('/')} title="Round 2 — Question Board" />
+      <QuizAppBar showHome={true} showLogout={true} onHome={() => navigate('/')} onLogout={onLogout} title="Round 2 — Question Board" />
       <Container maxW="container.xl" pt={14}>
         <MotionBox
           initial={{ opacity: 0, y: 20 }}
