@@ -5,6 +5,9 @@
   "description": "My Electron application description",
   "main": ".webpack/main",
   "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 43123",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 43123",
     "start": "electron-forge start",
     "package": "electron-forge package",
     "make": "electron-forge make",
@@ -13,7 +16,7 @@
     "make:linux": "electron-forge make --platform linux",
     "make:all": "electron-forge make --platform all",
     "publish": "electron-forge publish",
-    "lint": "echo \"No linting configured\"",
+    "lint": "tsc --noEmit",
     "check-sounds": "node setup-sounds.js",
     "setup-sounds": "node create-test-sounds.js"
   },
@@ -33,9 +36,10 @@
     "@electron-forge/plugin-fuses": "^7.8.1",
     "@electron-forge/plugin-webpack": "^7.8.1",
     "@electron/fuses": "^1.8.0",
+    "@types/howler": "^2.2.12",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
-    "@types/react-router-dom": "^5.3.3",
+    "@vitejs/plugin-react": "^4.7.0",
     "@vercel/webpack-asset-relocator-loader": "^1.7.3",
     "css-loader": "^6.11.0",
     "electron": "^37.2.4",
@@ -43,15 +47,14 @@
     "raw-loader": "^4.0.2",
     "style-loader": "^3.3.4",
     "ts-loader": "^9.5.2",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
   },
   "dependencies": {
     "@chakra-ui/icons": "^2.2.4",
     "@chakra-ui/react": "^2.10.9",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@mui/icons-material": "^7.2.0",
-    "@mui/material": "^7.2.0",
     "electron-squirrel-startup": "^1.0.1",
     "framer-motion": "^12.23.9",
     "howler": "^2.2.4",

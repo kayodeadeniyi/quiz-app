@@ -1,361 +1,361 @@
 [
   {
     "id": 1,
-    "question": "In what year of Jehoiakim king of Judah did Nebuchadnezzar come unto Jerusalem?",
+    "question": "After the death of Joshua, which tribe did the LORD appoint to go up first against the Canaanites?",
     "options": {
-      "a": "Second year",
-      "b": "First year",
-      "c": "Fourth year",
-      "d": "Third year",
-      "e": "Fifth year"
+      "a": "Benjamin",
+      "b": "Ephraim",
+      "c": "Judah",
+      "d": "Simeon",
+      "e": "Dan"
     },
-    "answer": "d"
+    "answer": "c"
   },
   {
     "id": 2,
-    "question": "According to Hebrews 1:1, God spake in time past unto the fathers by whom?",
+    "question": "According to Galatians 1:1, Paul declares himself an apostle not of men, neither by man, but by whom?",
     "options": {
-      "a": "Angels",
-      "b": "The prophets",
-      "c": "Visions",
-      "d": "Dreams",
-      "e": "The priests"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 3,
-    "question": "What did Daniel purpose in his heart that he would not do?",
-    "options": {
-      "a": "Defile himself with the king's meat",
-      "b": "Worship false gods",
-      "c": "Bow to the king",
-      "d": "Forsake prayer",
-      "e": "Eat unclean food"
+      "a": "Jesus Christ, and God the Father",
+      "b": "The elders at Jerusalem",
+      "c": "Peter and James",
+      "d": "The church at Antioch",
+      "e": "The prophets of Israel"
     },
     "answer": "a"
   },
   {
-    "id": 4,
-    "question": "In Hebrews 11:3, through what do we understand that the worlds were framed?",
+    "id": 3,
+    "question": "Who was the first judge the LORD raised up to deliver the children of Israel in the book of Judges?",
     "options": {
-      "a": "God's power",
-      "b": "Faith",
-      "c": "God's wisdom",
-      "d": "The Spirit",
-      "e": "God's word"
+      "a": "Ehud",
+      "b": "Shamgar",
+      "c": "Gideon",
+      "d": "Othniel",
+      "e": "Barak"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 4,
+    "question": "In Galatians 1:8, what does Paul say should happen to anyone—even an angel from heaven—who preaches any other gospel?",
+    "options": {
+      "a": "Let him be silenced",
+      "b": "Let him be accursed",
+      "c": "Let him be rebuked",
+      "d": "Let him be cast out",
+      "e": "Let him be forgotten"
     },
     "answer": "b"
   },
   {
     "id": 5,
-    "question": "What was Daniel's name changed to?",
+    "question": "Which judge of Israel was a left-handed man of the tribe of Benjamin?",
     "options": {
-      "a": "Meshach",
-      "b": "Shadrach",
-      "c": "Belteshazzar",
-      "d": "Abednego",
-      "e": "Melzar"
+      "a": "Othniel",
+      "b": "Shamgar",
+      "c": "Jephthah",
+      "d": "Tola",
+      "e": "Ehud"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 6,
+    "question": "In Galatians 2:11, where did Paul withstand Peter to the face because he was to be blamed?",
+    "options": {
+      "a": "Jerusalem",
+      "b": "Damascus",
+      "c": "Antioch",
+      "d": "Tarsus",
+      "e": "Corinth"
     },
     "answer": "c"
   },
   {
-    "id": 6,
-    "question": "According to Hebrews 4:12, the word of God is quick, and powerful, and sharper than what?",
-    "options": {
-      "a": "A warrior's blade",
-      "b": "Any twoedged sword",
-      "c": "A flaming arrow",
-      "d": "Iron and steel",
-      "e": "A piercing spear"
-    },
-    "answer": "b"
-  },
-  {
     "id": 7,
-    "question": "How many days did Daniel desire to prove the vegetable and water diet?",
+    "question": "Who was the prophetess, the wife of Lapidoth, who judged Israel under a palm tree?",
     "options": {
-      "a": "Seven days",
-      "b": "Fourteen days",
-      "c": "Twenty days",
-      "d": "Ten days",
-      "e": "Thirty days"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 8,
-    "question": "Hebrews 9:27 states it is appointed unto men once to do what?",
-    "options": {
-      "a": "Live",
-      "b": "Choose",
-      "c": "Repent",
-      "d": "Die",
-      "e": "Be judged"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 9,
-    "question": "What was the head of gold in Nebuchadnezzar's dream?",
-    "options": {
-      "a": "Babylon",
-      "b": "Persia",
-      "c": "Greece",
-      "d": "Media",
-      "e": "Rome"
+      "a": "Deborah",
+      "b": "Jael",
+      "c": "Miriam",
+      "d": "Huldah",
+      "e": "Achsah"
     },
     "answer": "a"
   },
   {
-    "id": 10,
-    "question": "Who is Jesus called in Hebrews 12:2?",
+    "id": 8,
+    "question": "According to Galatians 2:20, Paul says, 'I am crucified with Christ: nevertheless I live; yet not I, but' who liveth in him?",
     "options": {
-      "a": "The mediator",
-      "b": "The author and finisher of our faith",
-      "c": "The high priest",
-      "d": "The shepherd",
-      "e": "The advocate"
+      "a": "The Father",
+      "b": "Grace",
+      "c": "Righteousness",
+      "d": "The Word",
+      "e": "Christ"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 9,
+    "question": "Who drove a nail of the tent into Sisera's temples while he slept?",
+    "options": {
+      "a": "Deborah",
+      "b": "Jael",
+      "c": "Delilah",
+      "d": "Achsah",
+      "e": "Rahab"
     },
     "answer": "b"
   },
   {
-    "id": 11,
-    "question": "What smote the image upon his feet in Nebuchadnezzar's dream?",
+    "id": 10,
+    "question": "How does Paul open Galatians 3:1 when addressing the believers in Galatia?",
     "options": {
-      "a": "A great wind",
-      "b": "Lightning from heaven",
-      "c": "A stone cut out without hands",
-      "d": "Fire from God",
-      "e": "An angel's sword"
+      "a": "O beloved brethren",
+      "b": "O faithful saints",
+      "c": "O wavering churches",
+      "d": "O foolish Galatians",
+      "e": "O children of promise"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 11,
+    "question": "What was Gideon doing by the winepress when the angel of the LORD appeared to him?",
+    "options": {
+      "a": "Tending sheep",
+      "b": "Pressing grapes",
+      "c": "Threshing wheat",
+      "d": "Building an altar",
+      "e": "Drawing water"
     },
     "answer": "c"
   },
   {
     "id": 12,
-    "question": "Hebrews 11:1 defines faith as the substance of things hoped for, and what?",
+    "question": "Galatians 3:11 quotes Scripture stating that 'The just shall live by' what?",
     "options": {
-      "a": "The evidence of things not seen",
-      "b": "The foundation of belief",
-      "c": "The power of God",
-      "d": "The reality of promises",
-      "e": "The assurance of salvation"
+      "a": "Faith",
+      "b": "The law",
+      "c": "Works",
+      "d": "Obedience",
+      "e": "Circumcision"
     },
     "answer": "a"
   },
   {
     "id": 13,
-    "question": "How many cubits high was the golden image Nebuchadnezzar set up?",
+    "question": "How many men did the LORD choose to go with Gideon to defeat the Midianites?",
     "options": {
-      "a": "Thirty cubits",
-      "b": "Fifty cubits",
-      "c": "Forty cubits",
-      "d": "Seventy cubits",
-      "e": "Threescore cubits"
+      "a": "One thousand",
+      "b": "Five hundred",
+      "c": "Ten thousand",
+      "d": "Three hundred",
+      "e": "Six hundred"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 14,
+    "question": "According to Galatians 3:24, the law was our what to bring us unto Christ?",
+    "options": {
+      "a": "Foundation",
+      "b": "Schoolmaster",
+      "c": "Shield",
+      "d": "Shepherd",
+      "e": "Counselor"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 15,
+    "question": "In Jotham's parable on Mount Gerizim, which plant agreed to reign over the trees?",
+    "options": {
+      "a": "The olive tree",
+      "b": "The fig tree",
+      "c": "The vine",
+      "d": "The cedar",
+      "e": "The bramble"
     },
     "answer": "e"
   },
   {
-    "id": 14,
-    "question": "According to Hebrews 7:3, who was without father, without mother, without descent?",
+    "id": 16,
+    "question": "According to Galatians 3:28, there is neither Jew nor Greek, bond nor free, male nor female, for ye are all what in Christ Jesus?",
     "options": {
-      "a": "Enoch",
-      "b": "Abraham",
-      "c": "Melchisedec",
-      "d": "Aaron",
-      "e": "Moses"
+      "a": "Equal",
+      "b": "Saved",
+      "c": "One",
+      "d": "Free",
+      "e": "Blessed"
     },
     "answer": "c"
-  },
-  {
-    "id": 15,
-    "question": "How many men did Nebuchadnezzar see walking in the midst of the fire?",
-    "options": {
-      "a": "Two",
-      "b": "Five",
-      "c": "Three",
-      "d": "Four",
-      "e": "Six"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 16,
-    "question": "In Hebrews 6:18, God confirms His counsel by what two immutable things?",
-    "options": {
-      "a": "His word and His Spirit",
-      "b": "His promise and His oath",
-      "c": "His love and His truth",
-      "d": "His mercy and His grace",
-      "e": "His power and His wisdom"
-    },
-    "answer": "b"
   },
   {
     "id": 17,
-    "question": "What did Nebuchadnezzar's heart become like during his seven times of judgment?",
+    "question": "Which judge made a rash vow to the LORD that resulted in his only daughter coming out to meet him?",
     "options": {
-      "a": "A lion's heart",
-      "b": "Stone",
-      "c": "The beasts",
-      "d": "A fool's heart",
-      "e": "Empty"
+      "a": "Jephthah",
+      "b": "Gideon",
+      "c": "Abimelech",
+      "d": "Ibzan",
+      "e": "Jair"
     },
-    "answer": "c"
+    "answer": "a"
   },
   {
     "id": 18,
-    "question": "According to Hebrews 10:25, what should we not forsake?",
+    "question": "According to Galatians 4:4, when did God send forth his Son, made of a woman, made under the law?",
     "options": {
-      "a": "Prayer",
-      "b": "The assembling of ourselves together",
-      "c": "Reading Scripture",
-      "d": "Fasting",
-      "e": "Witnessing"
+      "a": "At the appointed feast",
+      "b": "At the end of the prophets",
+      "c": "After forty generations",
+      "d": "In the days of Caesar",
+      "e": "When the fulness of the time was come"
     },
-    "answer": "b"
+    "answer": "e"
   },
   {
     "id": 19,
-    "question": "What did the fingers of a man's hand write on in Belshazzar's palace?",
+    "question": "What word were the Ephraimites unable to pronounce correctly at the passages of Jordan?",
     "options": {
-      "a": "The floor",
-      "b": "A scroll",
-      "c": "The plaster of the wall",
-      "d": "Stone tablets",
-      "e": "The door"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 20,
-    "question": "Hebrews 13:8 declares Jesus Christ is the same yesterday, and to day, and when?",
-    "options": {
-      "a": "Evermore",
-      "b": "Always",
-      "c": "For ever",
-      "d": "Eternally",
-      "e": "Without end"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 21,
-    "question": "Who took the kingdom after Belshazzar was slain?",
-    "options": {
-      "a": "Cyrus the Persian",
-      "b": "Nebuchadnezzar",
-      "c": "Darius the Median",
-      "d": "Artaxerxes",
-      "e": "Ahasuerus"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 22,
-    "question": "In Hebrews 11:4, Abel offered unto God a more excellent what than Cain?",
-    "options": {
-      "a": "Worship",
-      "b": "Prayer",
-      "c": "Praise",
-      "d": "Sacrifice",
-      "e": "Gift"
+      "a": "Bethel",
+      "b": "Gilead",
+      "c": "Mizpeh",
+      "d": "Shibboleth",
+      "e": "Jerubbaal"
     },
     "answer": "d"
   },
   {
-    "id": 23,
-    "question": "How many times a day did Daniel kneel and pray?",
+    "id": 20,
+    "question": "In Galatians 4:6, God hath sent forth the Spirit of his Son into your hearts, crying what?",
     "options": {
-      "a": "Once",
-      "b": "Twice",
-      "c": "Five times",
-      "d": "Seven times",
-      "e": "Three times"
+      "a": "Holy, Holy",
+      "b": "Abba, Father",
+      "c": "Lord of all",
+      "d": "Praise the Lord",
+      "e": "Peace be unto you"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 21,
+    "question": "Who was Samson's father, of the family of the Danites?",
+    "options": {
+      "a": "Joash",
+      "b": "Manoah",
+      "c": "Abinoam",
+      "d": "Kenaz",
+      "e": "Gilead"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 22,
+    "question": "According to Galatians 5:1, 'Stand fast therefore in the' what 'wherewith Christ hath made us free'?",
+    "options": {
+      "a": "Liberty",
+      "b": "Grace",
+      "c": "Promise",
+      "d": "Truth",
+      "e": "Gospel"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 23,
+    "question": "What was the answer to Samson's riddle, 'Out of the eater came forth meat, and out of the strong came forth sweetness'?",
+    "options": {
+      "a": "Grapes and a bear",
+      "b": "Bread and a wolf",
+      "c": "Milk and a bull",
+      "d": "Figs and a leopard",
+      "e": "Honey and a lion"
     },
     "answer": "e"
   },
   {
     "id": 24,
-    "question": "According to Hebrews 2:14, Christ took part of flesh and blood to destroy him that had the power of death, who is that?",
+    "question": "Galatians 5:9 states, 'A little leaven leaveneth' what?",
     "options": {
-      "a": "Sin",
-      "b": "The devil",
-      "c": "Death itself",
-      "d": "The powers of darkness",
-      "e": "The world"
+      "a": "The whole house",
+      "b": "The bread of life",
+      "c": "The whole lump",
+      "d": "The entire church",
+      "e": "The whole measure"
     },
-    "answer": "b"
+    "answer": "c"
   },
   {
     "id": 25,
-    "question": "Who shut the lions' mouths in the den?",
+    "question": "With what weapon did Samson slay a thousand Philistines at Lehi?",
     "options": {
-      "a": "Daniel",
-      "b": "Michael the archangel",
-      "c": "The king",
-      "d": "God's angel",
-      "e": "The Holy Spirit"
+      "a": "An ox goad",
+      "b": "A bronze spear",
+      "c": "A new jawbone of an ass",
+      "d": "A double-edged dagger",
+      "e": "A sling and stone"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 26,
+    "question": "According to Galatians 5:16, 'Walk in the Spirit, and ye shall not fulfil' what?",
+    "options": {
+      "a": "The curse of the law",
+      "b": "The deeds of darkness",
+      "c": "The desires of men",
+      "d": "The lust of the flesh",
+      "e": "The bondage of sin"
     },
     "answer": "d"
   },
   {
-    "id": 26,
-    "question": "In Hebrews 5:8, though Jesus were a Son, yet learned he what by the things which he suffered?",
-    "options": {
-      "a": "Mercy",
-      "b": "Compassion",
-      "c": "Obedience",
-      "d": "Humility",
-      "e": "Patience"
-    },
-    "answer": "c"
-  },
-  {
     "id": 27,
-    "question": "What did the fourth beast in Daniel's vision have that was exceeding dreadful?",
+    "question": "What was the name of the woman in the valley of Sorek whom Samson loved and who betrayed the secret of his strength?",
     "options": {
-      "a": "Wings of brass",
-      "b": "Teeth of iron",
-      "c": "Scales of bronze",
-      "d": "Claws of steel",
-      "e": "Eyes of fire"
+      "a": "Delilah",
+      "b": "Jael",
+      "c": "Michal",
+      "d": "Jezebel",
+      "e": "Achsah"
     },
-    "answer": "b"
+    "answer": "a"
   },
   {
     "id": 28,
-    "question": "Hebrews 12:1 speaks of being compassed about with what?",
+    "question": "How many qualities are listed as the fruit of the Spirit in Galatians 5:22-23?",
     "options": {
-      "a": "Angels",
-      "b": "So great a cloud of witnesses",
-      "c": "God's mercy",
-      "d": "The armor of God",
-      "e": "His presence"
+      "a": "Seven",
+      "b": "Eight",
+      "c": "Ten",
+      "d": "Twelve",
+      "e": "Nine"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 29,
+    "question": "How many years did Samson judge Israel?",
+    "options": {
+      "a": "Forty years",
+      "b": "Twenty years",
+      "c": "Ten years",
+      "d": "Thirty years",
+      "e": "Seven years"
     },
     "answer": "b"
   },
   {
-    "id": 29,
-    "question": "How many weeks were determined upon Daniel's people in the prophecy?",
-    "options": {
-      "a": "Sixty-two weeks",
-      "b": "Seven weeks",
-      "c": "Seventy weeks",
-      "d": "Forty-nine weeks",
-      "e": "Sixty-nine weeks"
-    },
-    "answer": "c"
-  },
-  {
     "id": 30,
-    "question": "According to Hebrews 9:12, by his own blood he entered in once into the holy place, having obtained what?",
+    "question": "According to Galatians 6:7, 'Be not deceived; God is not mocked: for whatsoever a man soweth,' what shall he also do?",
     "options": {
-      "a": "Our salvation",
-      "b": "Forgiveness",
-      "c": "Victory",
-      "d": "Eternal redemption",
-      "e": "Reconciliation"
+      "a": "He shall also lose",
+      "b": "He shall also answer for",
+      "c": "He shall also remember",
+      "d": "He shall also reap",
+      "e": "He shall also receive twofold"
     },
     "answer": "d"
   }

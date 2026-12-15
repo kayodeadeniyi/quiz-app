@@ -1,4 +1,4 @@
-- Participants will select questions from the board.
-- After a question is selected, the quiz master will reveal the question.
-- Once answered, the quiz master can reveal the correct answer.
-- Return to the board to select the next question.
+- This round features a **150-question board** covering **Judges** (odd numbers) and **Galatians** (even numbers).
+- Participants will select an available question number from the board.
+- Once the question opens, select the participant's chosen option and click **Reveal Answer** to check the result.
+- Answered questions are marked complete on the board. Return to the board to select the next question.
