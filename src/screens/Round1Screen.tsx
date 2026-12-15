@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import {
   Box,
   Button,
@@ -11,9 +11,11 @@ import {
   Progress,
   Badge,
   Divider,
-  SimpleGrid
+  SimpleGrid,
+  Wrap,
+  WrapItem,
 } from '@chakra-ui/react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import questionsData from '../config/questions-round1.json';
 import { useSound } from '../utils/useSound';
@@ -23,11 +25,7 @@ import QuizAppBar from '../components/QuizAppBar';
 const MotionBox = motion(Box);
 const MotionButton = motion(Button);
 
-export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
-  onLogout: () => void,
-  darkMode: boolean,
-  onToggleDarkMode: () => void
-}) {
+export default function Round1Screen({ onLogout }: { onLogout: () => void }) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [showSummary, setShowSummary] = useState(false);
   const [autoAdvance, setAutoAdvance] = useState(false);
@@ -43,174 +41,210 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
   );
   const cardBg = useColorModeValue('white', 'gray.800');
   const textColor = useColorModeValue('gray.800', 'white');
+  const optionBg = useColorModeValue('gray.50', 'gray.700');
+  const optionHoverBg = useColorModeValue('blue.50', 'blue.900');
+  const summaryCardBg = useColorModeValue('gray.50', 'gray.700');
+  const correctBg = useColorModeValue('green.100', 'green.900');
+  const optionBorder = useColorModeValue('gray.200', 'gray.600');
 
   const currentQuestion = questionsData[currentQuestionIndex];
+  const bookLabel = currentQuestion.id % 2 === 1 ? 'Judges' : 'Galatians';
 
-  useEffect(() => {
-    if (autoAdvance && timeLeft > 0) {
-      const timer = setTimeout(() => setTimeLeft(timeLeft - 1), 1000);
-      return () => clearTimeout(timer);
-    } else if (autoAdvance && timeLeft === 0) {
-      handleNextQuestion();
-    }
-  }, [timeLeft, autoAdvance]);
-
-  const handleNextQuestion = () => {
+  const handleNextQuestion = useCallback(() => {
     playSound('next.mp3');
     if (currentQuestionIndex < questionsData.length - 1) {
-      setCurrentQuestionIndex(currentQuestionIndex + 1);
+      setCurrentQuestionIndex((i) => i + 1);
       setTimeLeft(10);
     } else {
+      setAutoAdvance(false);
       setShowSummary(true);
       setConfetti(true);
     }
-  };
+  }, [currentQuestionIndex, playSound]);
 
-  const handlePreviousQuestion = () => {
-    playSound('next.mp3');
+  const handlePreviousQuestion = useCallback(() => {
     if (currentQuestionIndex > 0) {
-      setCurrentQuestionIndex(currentQuestionIndex - 1);
+      playSound('next.mp3');
+      setCurrentQuestionIndex((i) => i - 1);
       setTimeLeft(10);
     }
-  };
+  }, [currentQuestionIndex, playSound]);
 
-  const handleKeyPress = (e: KeyboardEvent) => {
-    if (e.key === 'ArrowRight') {
-      handleNextQuestion();
-    } else if (e.key === 'ArrowLeft') {
-      handlePreviousQuestion();
-    } else if (e.key === ' ') {
-      e.preventDefault();
-      setAutoAdvance(!autoAdvance);
-    }
+  const handleRestart = () => {
+    setCurrentQuestionIndex(0);
+    setShowSummary(false);
+    setAutoAdvance(false);
+    setTimeLeft(10);
+    setConfetti(false);
   };
 
   useEffect(() => {
-    window.addEventListener('keydown', handleKeyPress);
-    return () => window.removeEventListener('keydown', handleKeyPress);
-  }, [currentQuestionIndex, autoAdvance]);
-
-  // Confetti should stop after a few seconds
-  useEffect(() => {
-    if (confetti) {
-      setConfettiRecycle(true);
-      const t = setTimeout(() => {
-        setConfettiRecycle(false);
-        setTimeout(() => setConfetti(false), 2000); // allow last pieces to finish falling
-      }, 4000);
-      return () => clearTimeout(t);
+    if (!autoAdvance || showSummary) return;
+    if (timeLeft > 0) {
+      const timer = setTimeout(() => setTimeLeft((t) => t - 1), 1000);
+      return () => clearTimeout(timer);
     }
+    handleNextQuestion();
+  }, [timeLeft, autoAdvance, showSummary, handleNextQuestion]);
+
+  useEffect(() => {
+    if (showSummary) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'ArrowRight') {
+        handleNextQuestion();
+      } else if (e.key === 'ArrowLeft') {
+        handlePreviousQuestion();
+      } else if (e.key === ' ') {
+        e.preventDefault();
+        setAutoAdvance((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [showSummary, handleNextQuestion, handlePreviousQuestion]);
+
+  useEffect(() => {
+    if (!confetti) return;
+    setConfettiRecycle(true);
+    let innerTimer: ReturnType<typeof setTimeout> | undefined;
+    const t = setTimeout(() => {
+      setConfettiRecycle(false);
+      innerTimer = setTimeout(() => setConfetti(false), 2000);
+    }, 4000);
+    return () => {
+      clearTimeout(t);
+      if (innerTimer) clearTimeout(innerTimer);
+    };
   }, [confetti]);
 
   if (showSummary) {
     return (
-      <Box
-        minH="100vh"
-        bgGradient={bgGradient}
-        py={20}
-        px={4}
-        position="relative"
-      >
+      <Box minH="100vh" bgGradient={bgGradient} py={20} px={4} position="relative">
         <QuizAppBar showHome={true} showLogout={true} onHome={() => navigate('/')} onLogout={onLogout} title="Round 1 Summary" />
-        {confetti && <Confetti width={window.innerWidth} height={window.innerHeight} numberOfPieces={400} recycle={confettiRecycle} />}
-        <Container maxW="container.2xl" pt={16} pb={10} px={0} minH="80vh" display="flex" alignItems="center" justifyContent="center">
+        {confetti && (
+          <Confetti
+            width={window.innerWidth}
+            height={window.innerHeight}
+            numberOfPieces={300}
+            recycle={confettiRecycle}
+          />
+        )}
+        <Container maxW="container.2xl" pt={12} pb={10}>
           <MotionBox
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.5 }}
             bg={cardBg}
             borderRadius="2xl"
-            p={{ base: 8, md: 16 }}
+            p={{ base: 6, md: 12 }}
             boxShadow="2xl"
             w="full"
-            minH="80vh"
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
           >
-            <VStack spacing={8}>
+            <VStack spacing={8} w="full">
               <Heading
-                size="2xl"
+                size={{ base: 'xl', md: '2xl' }}
                 bgGradient="linear(to-r, blue.500, purple.500)"
                 bgClip="text"
                 fontWeight="extrabold"
                 textAlign="center"
               >
-                Round 1 Complete! 🎉
+                Round 1 Complete!
               </Heading>
 
               <Text fontSize="xl" color={textColor} textAlign="center">
-                Here are the correct answers:
+                Review all {questionsData.length} correct answers below:
               </Text>
 
-              <SimpleGrid columns={{ base: 1, md: 2, xl: 3 }} spacing={16} w="full">
+              <SimpleGrid columns={{ base: 1, md: 2, xl: 3 }} spacing={6} w="full">
                 {questionsData.map((q, index) => (
-                  <MotionBox
-                    key={index}
-                    initial={{ opacity: 0, x: -20 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 0.3, delay: index * 0.05 }}
+                  <Box
+                    key={q.id}
                     w="full"
-                    p={12}
-                    bg={useColorModeValue('gray.50', 'gray.700')}
+                    p={6}
+                    bg={summaryCardBg}
                     borderRadius="xl"
                     borderWidth="1px"
-                    minH="72"
+                    borderColor={optionBorder}
                     display="flex"
                     flexDirection="column"
                     justifyContent="flex-start"
                   >
-                    <VStack align="start" spacing={3}>
-                      <HStack>
-                        <Badge colorScheme="blue" fontSize="md" px={3} py={1}>
+                    <VStack align="stretch" spacing={4}>
+                      <HStack justify="space-between" align="start">
+                        <Badge colorScheme="blue" fontSize="sm" px={2.5} py={1}>
                           Q{index + 1}
                         </Badge>
-                        <Text fontWeight="bold" fontSize="lg" color={textColor}>
-                          {q.question}
-                        </Text>
+                        <Badge
+                          colorScheme={q.id % 2 === 1 ? 'teal' : 'purple'}
+                          fontSize="xs"
+                          px={2.5}
+                          py={1}
+                        >
+                          {q.id % 2 === 1 ? 'Judges' : 'Galatians'}
+                        </Badge>
                       </HStack>
-                      <VStack align="stretch" spacing={6} mt={6}>
-                        {Object.entries(q.options).map(([key, value]) => (
-                          <Box
-                            key={key}
-                            p={8}
-                            borderRadius="md"
-                            bg={q.answer === key ? 'green.100' : 'transparent'}
-                            borderWidth={q.answer === key ? '2px' : '1px'}
-                            borderColor={q.answer === key ? 'green.400' : 'gray.200'}
-                            fontWeight={q.answer === key ? 'bold' : 'normal'}
-                            fontSize="2xl"
-                            display="flex"
-                            alignItems="center"
-                            minH="20"
-                          >
-                            <Box as="span" fontWeight="bold" mr={6} fontSize="2xl">
-                              {key.toUpperCase()}
-                            </Box>
-                            <Box flex="1">{value}</Box>
-                            {q.answer === key && (
-                              <Box as="span" color="green.600" fontWeight="bold" ml={6} fontSize="2xl">
-                                ✓ Correct
+                      <Text fontWeight="bold" fontSize="md" color={textColor}>
+                        {q.question}
+                      </Text>
+                      <VStack align="stretch" spacing={2}>
+                        {Object.entries(q.options).map(([key, value]) => {
+                          const isCorrect = q.answer === key;
+                          return (
+                            <Box
+                              key={key}
+                              px={3}
+                              py={2}
+                              borderRadius="md"
+                              bg={isCorrect ? correctBg : 'transparent'}
+                              borderWidth={isCorrect ? '2px' : '1px'}
+                              borderColor={isCorrect ? 'green.400' : optionBorder}
+                              fontWeight={isCorrect ? 'bold' : 'normal'}
+                              fontSize="sm"
+                              display="flex"
+                              alignItems="center"
+                              gap={2}
+                            >
+                              <Box as="span" fontWeight="bold">
+                                {key.toUpperCase()}.
                               </Box>
-                            )}
-                          </Box>
-                        ))}
+                              <Box flex="1" color={textColor}>
+                                {value}
+                              </Box>
+                              {isCorrect && (
+                                <Badge colorScheme="green" fontSize="xs">
+                                  Correct
+                                </Badge>
+                              )}
+                            </Box>
+                          );
+                        })}
                       </VStack>
                     </VStack>
-                  </MotionBox>
+                  </Box>
                 ))}
               </SimpleGrid>
 
-              <MotionButton
-                size="lg"
-                colorScheme="blue"
-                onClick={() => navigate('/')}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                🏠 Back to Home
-              </MotionButton>
+              <HStack spacing={4} pt={4}>
+                <MotionButton
+                  size="lg"
+                  colorScheme="purple"
+                  variant="outline"
+                  onClick={handleRestart}
+                  whileHover={{ scale: 1.04 }}
+                  whileTap={{ scale: 0.96 }}
+                >
+                  Restart Round 1
+                </MotionButton>
+                <MotionButton
+                  size="lg"
+                  colorScheme="blue"
+                  onClick={() => navigate('/')}
+                  whileHover={{ scale: 1.04 }}
+                  whileTap={{ scale: 0.96 }}
+                >
+                  Back to Home
+                </MotionButton>
+              </HStack>
             </VStack>
           </MotionBox>
         </Container>
@@ -219,46 +253,57 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
   }
 
   return (
-    <Box
-      minH="100vh"
-      bgGradient={bgGradient}
-      py={20}
-      px={4}
-      position="relative"
-    >
-      <QuizAppBar showHome={true} showLogout={true} onHome={() => navigate('/')} onLogout={onLogout} title={`Round 1 - Question ${currentQuestionIndex + 1}`} />
+    <Box minH="100vh" bgGradient={bgGradient} py={20} px={4} position="relative">
+      <QuizAppBar
+        showHome={true}
+        showLogout={true}
+        onHome={() => navigate('/')}
+        onLogout={onLogout}
+        title={`Round 1 — Question ${currentQuestionIndex + 1}`}
+      />
       <Container maxW="container.xl" pt={10}>
         <MotionBox
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.5 }}
           bg={cardBg}
           borderRadius="2xl"
-          p={12}
+          p={{ base: 6, md: 12 }}
           boxShadow="2xl"
         >
-          <VStack spacing={8}>
-            <HStack justify="space-between" w="full">
-              <Heading
-                size="xl"
-                bgGradient="linear(to-r, blue.500, purple.500)"
-                bgClip="text"
-                fontWeight="extrabold"
-              >
-                Round 1 - Question {currentQuestionIndex + 1} of {questionsData.length}
-              </Heading>
+          <VStack spacing={7}>
+            <HStack justify="space-between" w="full" flexWrap="wrap" gap={3}>
+              <HStack spacing={3} flexWrap="wrap">
+                <Heading
+                  size={{ base: 'md', md: 'xl' }}
+                  bgGradient="linear(to-r, blue.500, purple.500)"
+                  bgClip="text"
+                  fontWeight="extrabold"
+                >
+                  Round 1 — Question {currentQuestionIndex + 1} of {questionsData.length}
+                </Heading>
+                <Badge
+                  colorScheme={bookLabel === 'Judges' ? 'teal' : 'purple'}
+                  fontSize="md"
+                  px={3}
+                  py={1}
+                  borderRadius="full"
+                >
+                  {bookLabel}
+                </Badge>
+              </HStack>
 
-              <HStack spacing={4}>
+              <HStack spacing={3}>
                 <Badge
                   colorScheme={autoAdvance ? 'green' : 'gray'}
-                  fontSize="md"
+                  fontSize="sm"
                   px={3}
                   py={1}
                 >
                   {autoAdvance ? 'Auto Advance ON' : 'Auto Advance OFF'}
                 </Badge>
                 {autoAdvance && (
-                  <Badge colorScheme="blue" fontSize="md" px={3} py={1}>
+                  <Badge colorScheme="blue" fontSize="sm" px={3} py={1}>
                     {timeLeft}s
                   </Badge>
                 )}
@@ -266,9 +311,13 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
             </HStack>
 
             <Progress
-              value={(timeLeft / 10) * 100}
+              value={
+                autoAdvance
+                  ? (timeLeft / 10) * 100
+                  : ((currentQuestionIndex + 1) / questionsData.length) * 100
+              }
               colorScheme="blue"
-              size="lg"
+              size="md"
               borderRadius="full"
               w="full"
             />
@@ -276,7 +325,13 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
             <Divider />
 
             <Box w="full">
-              <Text fontSize="3xl" fontWeight="bold" color={textColor} mb={8} textAlign="center">
+              <Text
+                fontSize={{ base: 'xl', md: '3xl' }}
+                fontWeight="bold"
+                color={textColor}
+                mb={8}
+                textAlign="center"
+              >
                 {currentQuestion.question}
               </Text>
 
@@ -284,24 +339,24 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
                 {Object.entries(currentQuestion.options).map(([key, value]) => (
                   <MotionBox
                     key={key}
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
-                    p={6}
-                    bg={useColorModeValue('gray.50', 'gray.700')}
+                    whileHover={{ scale: 1.01 }}
+                    whileTap={{ scale: 0.99 }}
+                    p={{ base: 4, md: 5 }}
+                    bg={optionBg}
                     borderRadius="xl"
                     borderWidth="2px"
                     borderColor="transparent"
                     cursor="pointer"
                     _hover={{
                       borderColor: 'blue.300',
-                      bg: useColorModeValue('blue.50', 'blue.900')
+                      bg: optionHoverBg,
                     }}
                   >
-                    <HStack>
-                      <Badge colorScheme="blue" fontSize="lg" px={4} py={2}>
+                    <HStack spacing={4}>
+                      <Badge colorScheme="blue" fontSize="lg" px={4} py={1.5} borderRadius="md">
                         {key.toUpperCase()}
                       </Badge>
-                      <Text fontSize="xl" color={textColor} fontWeight="medium">
+                      <Text fontSize={{ base: 'md', md: 'xl' }} color={textColor} fontWeight="medium">
                         {value}
                       </Text>
                     </HStack>
@@ -310,41 +365,47 @@ export default function Round1Screen({ onLogout, darkMode, onToggleDarkMode }: {
               </SimpleGrid>
             </Box>
 
-            <HStack spacing={6} pt={4}>
-              <MotionButton
-                size="lg"
-                colorScheme="gray"
-                onClick={handlePreviousQuestion}
-                disabled={currentQuestionIndex === 0}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                ← Previous
-              </MotionButton>
+            <Wrap spacing={4} pt={4} justify="center">
+              <WrapItem>
+                <MotionButton
+                  size="lg"
+                  colorScheme="gray"
+                  onClick={handlePreviousQuestion}
+                  isDisabled={currentQuestionIndex === 0}
+                  whileHover={{ scale: 1.04 }}
+                  whileTap={{ scale: 0.96 }}
+                >
+                  Previous
+                </MotionButton>
+              </WrapItem>
 
-              <MotionButton
-                size="lg"
-                colorScheme="blue"
-                onClick={() => setAutoAdvance(!autoAdvance)}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                {autoAdvance ? '⏸️ Pause' : '▶️ Auto Advance'}
-              </MotionButton>
+              <WrapItem>
+                <MotionButton
+                  size="lg"
+                  colorScheme="blue"
+                  onClick={() => setAutoAdvance((prev) => !prev)}
+                  whileHover={{ scale: 1.04 }}
+                  whileTap={{ scale: 0.96 }}
+                >
+                  {autoAdvance ? 'Pause Timer' : 'Auto Advance'}
+                </MotionButton>
+              </WrapItem>
 
-              <MotionButton
-                size="lg"
-                colorScheme="green"
-                onClick={handleNextQuestion}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                Next →
-              </MotionButton>
-            </HStack>
+              <WrapItem>
+                <MotionButton
+                  size="lg"
+                  colorScheme="green"
+                  onClick={handleNextQuestion}
+                  whileHover={{ scale: 1.04 }}
+                  whileTap={{ scale: 0.96 }}
+                >
+                  {currentQuestionIndex === questionsData.length - 1 ? 'Finish & Review' : 'Next'}
+                </MotionButton>
+              </WrapItem>
+            </Wrap>
 
             <Text fontSize="sm" color={textColor} opacity={0.7} textAlign="center">
-              Use arrow keys to navigate • Space to toggle auto advance
+              Use Left / Right arrow keys to navigate • Space to toggle auto advance
             </Text>
           </VStack>
         </MotionBox>

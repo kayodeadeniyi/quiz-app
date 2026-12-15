@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import {
+  Badge,
   Box,
   Button,
   Input,
@@ -12,7 +13,7 @@ import {
   InputRightElement,
   IconButton,
   FormControl,
-  FormErrorMessage
+  FormErrorMessage,
 } from '@chakra-ui/react';
 import { motion } from 'framer-motion';
 import { ViewIcon, ViewOffIcon } from '@chakra-ui/icons';
@@ -23,15 +24,11 @@ const MotionButton = motion(Button);
 
 const PASSCODE = 'Majesty2025'; // Easy to customize
 
-export default function LoginScreen({ onLogin, darkMode, onToggleDarkMode }: {
-  onLogin: () => void,
-  darkMode: boolean,
-  onToggleDarkMode: () => void
-}) {
+export default function LoginScreen({ onLogin }: { onLogin: () => void }) {
   const [input, setInput] = useState('');
   const [error, setError] = useState('');
   const [showPassword, setShowPassword] = useState(false);
-  const { conventionName } = useBranding();
+  const { conventionName, books } = useBranding();
 
   const bgGradient = useColorModeValue(
     'linear(to-br, blue.50, purple.50)',
@@ -49,7 +46,7 @@ export default function LoginScreen({ onLogin, darkMode, onToggleDarkMode }: {
     }
   };
 
-  const handleKeyPress = (e: React.KeyboardEvent) => {
+  const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter') {
       handleLogin();
     }
@@ -71,18 +68,28 @@ export default function LoginScreen({ onLogin, darkMode, onToggleDarkMode }: {
           transition={{ duration: 0.6 }}
           bg={cardBg}
           borderRadius="2xl"
-          p={12}
+          p={{ base: 8, md: 12 }}
           boxShadow="2xl"
           textAlign="center"
         >
-          <VStack spacing={10}>
+          <VStack spacing={8}>
             <MotionBox
-              initial={{ scale: 0.8 }}
+              initial={{ scale: 0.85 }}
               animate={{ scale: 1 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
+              transition={{ duration: 0.5, delay: 0.15 }}
             >
+              <Badge
+                colorScheme="purple"
+                fontSize="md"
+                px={4}
+                py={1.5}
+                borderRadius="full"
+                mb={4}
+              >
+                Books: {books}
+              </Badge>
               <Heading
-                size="2xl"
+                size={{ base: 'xl', md: '2xl' }}
                 bgGradient="linear(to-r, blue.500, purple.500)"
                 bgClip="text"
                 fontWeight="extrabold"
@@ -94,8 +101,14 @@ export default function LoginScreen({ onLogin, darkMode, onToggleDarkMode }: {
               <Text fontSize="2xl" color={textColor} fontWeight="bold" mb={2}>
                 Welcome
               </Text>
-              <Box h={2} />
-              <Box w="60px" h="3px" bgGradient="linear(to-r, blue.400, purple.400)" borderRadius="full" mx="auto" mb={2} />
+              <Box
+                w="60px"
+                h="3px"
+                bgGradient="linear(to-r, blue.400, purple.400)"
+                borderRadius="full"
+                mx="auto"
+                mb={2}
+              />
             </MotionBox>
 
             <Text fontSize="xl" color={textColor} opacity={0.8}>
@@ -110,7 +123,7 @@ export default function LoginScreen({ onLogin, darkMode, onToggleDarkMode }: {
                     placeholder="Enter passcode"
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
-                    onKeyPress={handleKeyPress}
+                    onKeyDown={handleKeyDown}
                     fontSize="xl"
                     textAlign="center"
                     borderRadius="xl"
@@ -144,13 +157,14 @@ export default function LoginScreen({ onLogin, darkMode, onToggleDarkMode }: {
                 borderRadius="xl"
                 boxShadow="lg"
                 whileHover={{
-                  scale: 1.05,
-                  boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)"
+                  scale: 1.04,
+                  boxShadow:
+                    '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
                 }}
-                whileTap={{ scale: 0.95 }}
+                whileTap={{ scale: 0.96 }}
                 onClick={handleLogin}
               >
-                🔐 Login
+                Login
               </MotionButton>
             </VStack>
           </VStack>

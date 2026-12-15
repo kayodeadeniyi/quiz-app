@@ -1,4 +1,5 @@
+- This round features **30 questions** alternating between the books of **Judges** and **Galatians**.
 - Each participant will answer questions in sequence.
-- You have a limited time to answer each question.
-- Use the arrow keys to navigate between questions.
-- Answers will be reviewed at the end of the round.
+- You have a limited time to answer each question (10 seconds per question when Auto Advance is enabled).
+- Use the **Left / Right arrow keys** to navigate between questions and **Space** to toggle Auto Advance.
+- All correct answers will be reviewed together at the end of the round.
