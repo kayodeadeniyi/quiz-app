@@ -1,7 +1,9 @@
 [
   {
     "id": 1,
-    "question": "In Judges 1:3, which tribe did Judah invite to come up with them into their lot to fight against the Canaanites?",
+    "book": "Judges",
+    "reference": "Judges 1:3",
+    "question": "Which tribe did Judah invite to come up with them into their lot to fight against the Canaanites?",
     "options": {
       "a": "Ephraim",
       "b": "Reuben",
@@ -13,103 +15,9 @@
   },
   {
     "id": 2,
-    "question": "According to Galatians 1:4, Christ gave himself for our sins that he might deliver us from what?",
-    "options": {
-      "a": "The fear of death",
-      "b": "The bondage of Egypt",
-      "c": "This present evil world",
-      "d": "The power of darkness",
-      "e": "The wrath of men"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 3,
-    "question": "What did the men of Judah cut off from Adoni-bezek after capturing him in Judges 1:6?",
-    "options": {
-      "a": "His thumbs and his great toes",
-      "b": "His ears and his nose",
-      "c": "His hair and his beard",
-      "d": "His right hand",
-      "e": "His right eye"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 4,
-    "question": "In Galatians 1:6, Paul marvelled that the Galatians were so soon removed from him that called them into the grace of Christ unto what?",
-    "options": {
-      "a": "Another gospel",
-      "b": "Vain philosophy",
-      "c": "The traditions of the elders",
-      "d": "Old fables",
-      "e": "The rudiments of Rome"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 5,
-    "question": "How many kings did Adoni-bezek confess had gathered their meat under his table with their thumbs and great toes cut off?",
-    "options": {
-      "a": "Twelve",
-      "b": "Forty",
-      "c": "Fifty",
-      "d": "Threescore and ten",
-      "e": "Thirty"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 6,
-    "question": "According to Galatians 1:10, Paul writes, 'for if I yet pleased men, I should not be' what?",
-    "options": {
-      "a": "An apostle of truth",
-      "b": "A witness of the resurrection",
-      "c": "A faithful steward",
-      "d": "The servant of Christ",
-      "e": "A preacher to the Gentiles"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 7,
-    "question": "In Judges 1:12-13, to whom did Caleb give his daughter Achsah to wife for smiting Kirjath-sepher?",
-    "options": {
-      "a": "Shamgar",
-      "b": "Othniel",
-      "c": "Barak",
-      "d": "Gideon",
-      "e": "Ehud"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 8,
-    "question": "In Galatians 1:12, Paul states that he neither received the gospel of man, neither was he taught it, but by what?",
-    "options": {
-      "a": "The preaching of Peter",
-      "b": "The writings of Moses",
-      "c": "The revelation of Jesus Christ",
-      "d": "The counsel of Barnabas",
-      "e": "The elders at Damascus"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 9,
-    "question": "What blessing did Achsah ask of her father Caleb in Judges 1:15 after he had given her a south land?",
-    "options": {
-      "a": "Springs of water",
-      "b": "Flocks and herds",
-      "c": "Servants and handmaids",
-      "d": "A walled city",
-      "e": "Vineyards and oliveyards"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 10,
-    "question": "According to Galatians 1:13, what did Paul do beyond measure in his former conversation in the Jews' religion?",
+    "book": "Galatians",
+    "reference": "Galatians 1:13",
+    "question": "What did Paul do beyond measure in his former conversation in the Jews' religion?",
     "options": {
       "a": "Collected tithes in Judaea",
       "b": "Persecuted the church of God, and wasted it",
@@ -120,32 +28,150 @@
     "answer": "b"
   },
   {
-    "id": 11,
-    "question": "In Judges 2:1-5, to what place did the angel of the LORD come up from Gilgal, where the people lifted up their voice and wept?",
+    "id": 3,
+    "book": "Judges",
+    "reference": "Judges 18:27-29",
+    "question": "What was the former name of the quiet and secure city that six hundred men of Dan captured and renamed Dan?",
     "options": {
-      "a": "Hebron",
-      "b": "Bochim",
-      "c": "Shiloh",
-      "d": "Ophrah",
-      "e": "Mizpeh"
+      "a": "Jebus",
+      "b": "Luz",
+      "c": "Laish",
+      "d": "Kirjath-arba",
+      "e": "Hazor"
     },
-    "answer": "b"
+    "answer": "c"
   },
   {
-    "id": 12,
-    "question": "In Galatians 1:15, Paul writes that God separated him from when, and called him by his grace?",
+    "id": 4,
+    "book": "Galatians",
+    "reference": "Galatians 3:10",
+    "question": "It is written, 'Cursed is every one that continueth not in all things which are written in' what?",
     "options": {
-      "a": "From his youth in Tarsus",
-      "b": "From the stoning of Stephen",
-      "c": "From the day of Pentecost",
-      "d": "From his mother's womb",
-      "e": "From his journey to Antioch"
+      "a": "The book of the law to do them",
+      "b": "The prophets",
+      "c": "The psalms of David",
+      "d": "The covenant of Sinai",
+      "e": "The tables of stone"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 5,
+    "book": "Judges",
+    "reference": "Judges 9:4",
+    "question": "From what temple did the men of Shechem give Abimelech threescore and ten pieces of silver to hire vain and light persons?",
+    "options": {
+      "a": "The house of Baal-berith",
+      "b": "The house of Dagon",
+      "c": "The house of Chemosh",
+      "d": "The house of Ashtaroth",
+      "e": "The house of Molech"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 6,
+    "book": "Galatians",
+    "reference": "Galatians 5:21",
+    "question": "What will happen to them which do the works of the flesh (such as idolatry, witchcraft, hatred, strife, envyings, and drunkenness)?",
+    "options": {
+      "a": "They shall not inherit the kingdom of God",
+      "b": "They shall be bound under the law",
+      "c": "They shall lose their earthly goods",
+      "d": "They shall wander in darkness",
+      "e": "They shall be sent out of the city"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 7,
+    "book": "Judges",
+    "reference": "Judges 4:3, 13",
+    "question": "How many chariots of iron did Jabin king of Canaan have, which Sisera gathered against Israel?",
+    "options": {
+      "a": "One thousand",
+      "b": "Six hundred",
+      "c": "Four hundred",
+      "d": "Three hundred",
+      "e": "Nine hundred"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 8,
+    "book": "Galatians",
+    "reference": "Galatians 2:7",
+    "question": "The gospel of the uncircumcision was committed unto Paul, as the gospel of the circumcision was unto whom?",
+    "options": {
+      "a": "Barnabas",
+      "b": "James",
+      "c": "Peter",
+      "d": "John",
+      "e": "Philip"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 9,
+    "book": "Judges",
+    "reference": "Judges 9:5",
+    "question": "Which youngest son of Jerubbaal hid himself and escaped when Abimelech slew his brethren upon one stone?",
+    "options": {
+      "a": "Jether",
+      "b": "Phurah",
+      "c": "Gaal",
+      "d": "Zebul",
+      "e": "Jotham"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 10,
+    "book": "Galatians",
+    "reference": "Galatians 2:19",
+    "question": "Paul writes, 'For I through the law am dead to the law, that I might' do what?",
+    "options": {
+      "a": "Teach the nations",
+      "b": "Walk in wisdom",
+      "c": "Preach in Jerusalem",
+      "d": "Live unto God",
+      "e": "Keep the commandments"
     },
     "answer": "d"
   },
   {
+    "id": 11,
+    "book": "Judges",
+    "reference": "Judges 5:21",
+    "question": "Which ancient river swept away the host of Sisera?",
+    "options": {
+      "a": "The river Euphrates",
+      "b": "The river Arnon",
+      "c": "The river Jabbok",
+      "d": "The river Jordan",
+      "e": "The river of Kishon"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 12,
+    "book": "Galatians",
+    "reference": "Galatians 4:25",
+    "question": "Agar (Hagar) is said to be which mountain in Arabia, answering to Jerusalem which now is and is in bondage?",
+    "options": {
+      "a": "Mount Moriah",
+      "b": "Mount Sinai",
+      "c": "Mount Carmel",
+      "d": "Mount Zion",
+      "e": "Mount Nebo"
+    },
+    "answer": "b"
+  },
+  {
     "id": 13,
-    "question": "How old was Joshua the son of Nun, the servant of the LORD, when he died according to Judges 2:8?",
+    "book": "Judges",
+    "reference": "Judges 2:8",
+    "question": "How old was Joshua the son of Nun, the servant of the LORD, when he died?",
     "options": {
       "a": "An hundred and twenty years old",
       "b": "An hundred and thirty years old",
@@ -157,247 +183,9 @@
   },
   {
     "id": 14,
-    "question": "According to Galatians 1:16, when it pleased God to reveal his Son in Paul, with whom did Paul immediately confer not?",
-    "options": {
-      "a": "The rulers of the synagogue",
-      "b": "The scribes and Pharisees",
-      "c": "The elders of Syria",
-      "d": "The chief priests",
-      "e": "Flesh and blood"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 15,
-    "question": "Where was Joshua buried according to Judges 2:9?",
-    "options": {
-      "a": "In the plains of Moab",
-      "b": "In Timnath-heres, in the mount of Ephraim",
-      "c": "In the cave of Machpelah",
-      "d": "In Shiloh by the tabernacle",
-      "e": "In Bethlehem-judah"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 16,
-    "question": "In Galatians 1:17, instead of going up to Jerusalem to them which were apostles before him, where did Paul go before returning to Damascus?",
-    "options": {
-      "a": "Crete",
-      "b": "Macedonia",
-      "c": "Cyprus",
-      "d": "Arabia",
-      "e": "Egypt"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 17,
-    "question": "Into the hand of which king of Mesopotamia did the LORD sell Israel for eight years in Judges 3:8?",
-    "options": {
-      "a": "Jabin",
-      "b": "Chushan-rishathaim",
-      "c": "Eglon",
-      "d": "Sihon",
-      "e": "Balak"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 18,
-    "question": "According to Galatians 1:18, after three years Paul went up to Jerusalem to see Peter and abode with him how many days?",
-    "options": {
-      "a": "Seven days",
-      "b": "Thirty days",
-      "c": "Forty days",
-      "d": "Ten days",
-      "e": "Fifteen days"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 19,
-    "question": "Who was the father of Othniel, the younger brother of Caleb, in Judges 3:9?",
-    "options": {
-      "a": "Kenaz",
-      "b": "Gera",
-      "c": "Anath",
-      "d": "Jephunneh",
-      "e": "Joash"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 20,
-    "question": "In Galatians 1:19, other than Peter, which apostle alone did Paul see during his first visit to Jerusalem?",
-    "options": {
-      "a": "Matthew",
-      "b": "Andrew",
-      "c": "Barnabas",
-      "d": "James the Lord's brother",
-      "e": "John the son of Zebedee"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 21,
-    "question": "How many years did the children of Israel serve Eglon the king of Moab in Judges 3:14?",
-    "options": {
-      "a": "Twenty years",
-      "b": "Seven years",
-      "c": "Eighteen years",
-      "d": "Twelve years",
-      "e": "Eight years"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 22,
-    "question": "According to Galatians 1:21, into what two regions did Paul come after leaving Jerusalem?",
-    "options": {
-      "a": "Macedonia and Achaia",
-      "b": "Asia and Bithynia",
-      "c": "Syria and Cilicia",
-      "d": "Samaria and Galilee",
-      "e": "Pamphylia and Lycia"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 23,
-    "question": "In Judges 3:16, how long was the two-edged dagger that Ehud made and girded under his raiment upon his right thigh?",
-    "options": {
-      "a": "Two cubits",
-      "b": "A span",
-      "c": "Half a cubit",
-      "d": "Three cubits",
-      "e": "A cubit length"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 24,
-    "question": "In Galatians 1:23, what had the churches of Judaea heard concerning Paul?",
-    "options": {
-      "a": "That he which persecuted us in times past now preacheth the faith which once he destroyed",
-      "b": "That he had been imprisoned in Damascus",
-      "c": "That he had written letters to Rome",
-      "d": "That he had been ordained by James at Jerusalem",
-      "e": "That he had sailed to Spain"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 25,
-    "question": "Where was Eglon sitting by himself when Ehud said, 'I have a message from God unto thee' in Judges 3:20?",
-    "options": {
-      "a": "In his chariot",
-      "b": "In a summer parlour",
-      "c": "In the city gate",
-      "d": "In the courtyard",
-      "e": "Upon the roof"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 26,
-    "question": "According to Galatians 2:1, how many years later did Paul go up again to Jerusalem with Barnabas and take Titus with him?",
-    "options": {
-      "a": "Ten years",
-      "b": "Fourteen years",
-      "c": "Three years",
-      "d": "Twelve years",
-      "e": "Seven years"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 27,
-    "question": "How many lusty men of valour of Moab did Israel slay at the fords of Jordan under Ehud in Judges 3:29?",
-    "options": {
-      "a": "Three thousand",
-      "b": "Forty thousand",
-      "c": "Twenty thousand",
-      "d": "About ten thousand",
-      "e": "Five thousand"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 28,
-    "question": "In Galatians 2:3, which companion of Paul, being a Greek, was not compelled to be circumcised?",
-    "options": {
-      "a": "Apollos",
-      "b": "Titus",
-      "c": "Timothy",
-      "d": "Luke",
-      "e": "Silas"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 29,
-    "question": "In Judges 3:31, who slew six hundred Philistines with an ox goad and delivered Israel?",
-    "options": {
-      "a": "Jair",
-      "b": "Shamgar the son of Anath",
-      "c": "Othniel",
-      "d": "Tola",
-      "e": "Elon the Zebulonite"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 30,
-    "question": "According to Galatians 2:4, why did false brethren unawares brought in come in privily?",
-    "options": {
-      "a": "To accuse Barnabas before the governor",
-      "b": "To divide the elders at Antioch",
-      "c": "To dispute about the resurrection",
-      "d": "To collect money from the churches",
-      "e": "To spy out our liberty which we have in Christ Jesus, that they might bring us into bondage"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 31,
-    "question": "In Judges 4:2, in what city did Jabin king of Canaan reign?",
-    "options": {
-      "a": "Gaza",
-      "b": "Megiddo",
-      "c": "Shechem",
-      "d": "Jericho",
-      "e": "Hazor"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 32,
-    "question": "In Galatians 2:7, the gospel of the uncircumcision was committed unto Paul, as the gospel of the circumcision was unto whom?",
-    "options": {
-      "a": "Barnabas",
-      "b": "James",
-      "c": "Peter",
-      "d": "John",
-      "e": "Philip"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 33,
-    "question": "How many chariots of iron did Sisera, captain of Jabin's host, have in Judges 4:3?",
-    "options": {
-      "a": "One thousand",
-      "b": "Six hundred",
-      "c": "Four hundred",
-      "d": "Three hundred",
-      "e": "Nine hundred"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 34,
-    "question": "According to Galatians 2:9, which three men seemed to be pillars of the church at Jerusalem?",
+    "book": "Galatians",
+    "reference": "Galatians 2:9",
+    "question": "Which three men seemed to be pillars of the church at Jerusalem?",
     "options": {
       "a": "Paul, Barnabas, and Titus",
       "b": "Cephas, Mark, and Silas",
@@ -408,344 +196,10 @@
     "answer": "d"
   },
   {
-    "id": 35,
-    "question": "In Judges 4:6, from what city did Deborah send and call Barak the son of Abinoam?",
-    "options": {
-      "a": "Zorah",
-      "b": "Kedesh-naphtali",
-      "c": "Bethel",
-      "d": "Ophrah",
-      "e": "Ramah"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 36,
-    "question": "In Galatians 2:9, when James, Cephas, and John perceived the grace given unto Paul, what did they give to Paul and Barnabas?",
-    "options": {
-      "a": "A solemn charge",
-      "b": "The right hands of fellowship",
-      "c": "The kiss of peace",
-      "d": "Silver and gold for the journey",
-      "e": "Letters of commendation"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 37,
-    "question": "To what mountain did Deborah instruct Barak to draw ten thousand men of Naphtali and Zebulun in Judges 4:6?",
-    "options": {
-      "a": "Mount Tabor",
-      "b": "Mount Carmel",
-      "c": "Mount Hermon",
-      "d": "Mount Gerizim",
-      "e": "Mount Gilboa"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 38,
-    "question": "According to Galatians 2:10, what was the one thing the pillars at Jerusalem asked Paul and Barnabas to remember?",
-    "options": {
-      "a": "The Sabbath",
-      "b": "The feast days",
-      "c": "The prophets",
-      "d": "The poor",
-      "e": "The temple tax"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 39,
-    "question": "In Judges 4:17-19, whose wife was Jael, and what did she give Sisera to drink when he asked for a little water?",
-    "options": {
-      "a": "Wife of Heber the Kenite; milk",
-      "b": "Wife of Abinoam; honey",
-      "c": "Wife of Barak; vinegar",
-      "d": "Wife of Joash; water",
-      "e": "Wife of Lapidoth; wine"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 40,
-    "question": "In Galatians 2:12, why did Peter withdraw and separate himself from eating with the Gentiles at Antioch?",
-    "options": {
-      "a": "Fearing them which were of the circumcision when certain came from James",
-      "b": "Because Paul instructed him to do so",
-      "c": "Because he was leaving for Jerusalem",
-      "d": "Because he had taken a Nazarite vow",
-      "e": "Because the Gentiles refused to keep the feast"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 41,
-    "question": "According to the song of Deborah and Barak in Judges 5:20, what fought from heaven in their courses against Sisera?",
-    "options": {
-      "a": "The stars",
-      "b": "The hailstones",
-      "c": "The clouds",
-      "d": "The winds",
-      "e": "The angels"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 42,
-    "question": "According to Galatians 2:13, which close companion of Paul was also carried away with the dissimulation of Peter and the other Jews at Antioch?",
-    "options": {
-      "a": "Luke",
-      "b": "Timothy",
-      "c": "Barnabas",
-      "d": "Silas",
-      "e": "Titus"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 43,
-    "question": "In Judges 5:21, which ancient river swept away the host of Sisera?",
-    "options": {
-      "a": "The river Euphrates",
-      "b": "The river Arnon",
-      "c": "The river Jabbok",
-      "d": "The river Jordan",
-      "e": "The river of Kishon"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 44,
-    "question": "In Galatians 2:16, Paul states that a man is not justified by the works of the law, but by what?",
-    "options": {
-      "a": "Good deeds toward all men",
-      "b": "Keeping the ordinances",
-      "c": "The faith of Jesus Christ",
-      "d": "The sacrifices of the temple",
-      "e": "Alms and fasting"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 45,
-    "question": "In Judges 5:23, which place did the angel of the LORD say to curse bitterly because they came not to the help of the LORD against the mighty?",
-    "options": {
-      "a": "Gibeah",
-      "b": "Laish",
-      "c": "Meroz",
-      "d": "Succoth",
-      "e": "Penuel"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 46,
-    "question": "According to Galatians 2:19, Paul writes, 'For I through the law am dead to the law, that I might' do what?",
-    "options": {
-      "a": "Teach the nations",
-      "b": "Walk in wisdom",
-      "c": "Preach in Jerusalem",
-      "d": "Live unto God",
-      "e": "Keep the commandments"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 47,
-    "question": "In Judges 5:28, who looked out at a window and cried through the lattice, 'Why is his chariot so long in coming?'",
-    "options": {
-      "a": "The wife of Jabin",
-      "b": "The daughter of Jephthah",
-      "c": "The sister of Barak",
-      "d": "The mother of Micah",
-      "e": "The mother of Sisera"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 48,
-    "question": "In Galatians 2:21, Paul declares, 'I do not frustrate the grace of God: for if righteousness come by the law, then' what?",
-    "options": {
-      "a": "The Gentiles have no hope",
-      "b": "Faith is without reward",
-      "c": "Christ is dead in vain",
-      "d": "The prophets spoke falsely",
-      "e": "Abraham had no promise"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 49,
-    "question": "For how many years did the LORD deliver Israel into the hand of Midian before raising up Gideon in Judges 6:1?",
-    "options": {
-      "a": "Ten years",
-      "b": "Twelve years",
-      "c": "Eighteen years",
-      "d": "Seven years",
-      "e": "Fourteen years"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 50,
-    "question": "According to Galatians 3:1, how had Jesus Christ been evidently set forth before the eyes of the Galatians?",
-    "options": {
-      "a": "Teaching in the temple",
-      "b": "Seated in glory",
-      "c": "Walking on the sea",
-      "d": "Risen from the dead",
-      "e": "Crucified among you"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 51,
-    "question": "Who was Gideon's father, the Abiezrite of Ophrah, in Judges 6:11?",
-    "options": {
-      "a": "Joash",
-      "b": "Gilead",
-      "c": "Kenaz",
-      "d": "Manoah",
-      "e": "Abinoam"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 52,
-    "question": "In Galatians 3:2, Paul asks the Galatians whether they received the Spirit by the works of the law, or by what?",
-    "options": {
-      "a": "Fasting and prayer",
-      "b": "The washing of water",
-      "c": "The laying on of hands",
-      "d": "Keeping the feasts",
-      "e": "The hearing of faith"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 53,
-    "question": "In Judges 6:21, what happened when the angel of the LORD put forth the end of his staff and touched the flesh and unleavened cakes Gideon brought?",
-    "options": {
-      "a": "The ground shook beneath them",
-      "b": "Water gushed out of the rock",
-      "c": "The cakes turned to manna",
-      "d": "Rain fell from heaven",
-      "e": "Fire rose up out of the rock and consumed them"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 54,
-    "question": "According to Galatians 3:3, Paul asks, 'Are ye so foolish? having begun in the Spirit, are ye now made perfect by' what?",
-    "options": {
-      "a": "Wisdom",
-      "b": "Circumcision",
-      "c": "The law",
-      "d": "The flesh",
-      "e": "Tradition"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 55,
-    "question": "What did Gideon name the altar he built unto the LORD in Ophrah in Judges 6:24?",
-    "options": {
-      "a": "El-bethel",
-      "b": "Ebenezer",
-      "c": "Jehovah-shalom",
-      "d": "Jehovah-jireh",
-      "e": "Jehovah-nissi"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 56,
-    "question": "In Galatians 3:6, 'Even as Abraham believed God, and it was accounted to him for' what?",
-    "options": {
-      "a": "Righteousness",
-      "b": "Obedience",
-      "c": "Wisdom",
-      "d": "A covenant",
-      "e": "Salvation"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 57,
-    "question": "Why was Gideon called Jerubbaal in Judges 6:32?",
-    "options": {
-      "a": "Because he threw down Baal's altar and his father said, 'Let Baal plead against him'",
-      "b": "Because he defeated the Midianites",
-      "c": "Because he tested God with a fleece of wool",
-      "d": "Because he made a golden ephod in Ophrah",
-      "e": "Because he built an altar on the rock"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 58,
-    "question": "According to Galatians 3:7, 'Know ye therefore that they which are of faith, the same are' whom?",
-    "options": {
-      "a": "The priests of the new covenant",
-      "b": "The prophets of the Lord",
-      "c": "The tribes of Israel",
-      "d": "The children of Abraham",
-      "e": "The pillars of the church"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 59,
-    "question": "In Judges 6:37-40, what object did Gideon put on the floor twice to test the sign from God with dew?",
-    "options": {
-      "a": "A bundle of wheat",
-      "b": "A fleece of wool",
-      "c": "A linen garment",
-      "d": "A clay pitcher",
-      "e": "A goatskin bottle"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 60,
-    "question": "In Galatians 3:8, the Scripture preached before the gospel unto Abraham, saying what?",
-    "options": {
-      "a": "Thy seed shall be as the stars of heaven",
-      "b": "Kings shall come out of thee",
-      "c": "Walk before me, and be thou perfect",
-      "d": "I will give unto thee the land of Canaan",
-      "e": "In thee shall all nations be blessed"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 61,
-    "question": "In Judges 7:1, beside what well did Gideon and all the people with him pitch before the battle with Midian?",
-    "options": {
-      "a": "The well of Marah",
-      "b": "The well of Beersheba",
-      "c": "The well of Harod",
-      "d": "The well of En-hakkore",
-      "e": "The well of Jacob"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 62,
-    "question": "According to Galatians 3:10, it is written, 'Cursed is every one that continueth not in all things which are written in' what?",
-    "options": {
-      "a": "The book of the law to do them",
-      "b": "The prophets",
-      "c": "The psalms of David",
-      "d": "The covenant of Sinai",
-      "e": "The tables of stone"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 63,
-    "question": "How many fearful and afraid men returned from Mount Gilead when Gideon proclaimed that they could depart in Judges 7:3?",
+    "id": 15,
+    "book": "Judges",
+    "reference": "Judges 7:3",
+    "question": "How many fearful and afraid men returned from Mount Gilead when Gideon proclaimed that they could depart?",
     "options": {
       "a": "Fifteen thousand",
       "b": "Thirty thousand",
@@ -756,272 +210,38 @@
     "answer": "d"
   },
   {
-    "id": 64,
-    "question": "In Galatians 3:13, Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, 'Cursed is every one that' does what?",
+    "id": 16,
+    "book": "Galatians",
+    "reference": "Galatians 1:4",
+    "question": "Christ gave himself for our sins that he might deliver us from what?",
     "options": {
-      "a": "Turneth back to Egypt",
-      "b": "Trusteth in the flesh",
-      "c": "Hangeth on a tree",
-      "d": "Breaketh one commandment",
-      "e": "Forsaketh the covenant"
+      "a": "The fear of death",
+      "b": "The bondage of Egypt",
+      "c": "This present evil world",
+      "d": "The power of darkness",
+      "e": "The wrath of men"
     },
     "answer": "c"
   },
   {
-    "id": 65,
-    "question": "In Judges 7:5-6, how did the three hundred men chosen by the LORD drink water at the brook?",
+    "id": 17,
+    "book": "Judges",
+    "reference": "Judges 3:29",
+    "question": "How many lusty men of valour of Moab did Israel slay at the fords of Jordan under Ehud?",
     "options": {
-      "a": "They lapped, putting their hand to their mouth",
-      "b": "They refused to drink at all",
-      "c": "They used clay bowls",
-      "d": "They drank from leather bottles",
-      "e": "They bowed down upon their knees to drink"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 66,
-    "question": "According to Galatians 3:16, to Abraham and his seed were the promises made; Paul emphasizes it says not 'seeds,' as of many, but as of one, which is whom?",
-    "options": {
-      "a": "Isaac",
-      "b": "Israel",
-      "c": "David",
-      "d": "Christ",
-      "e": "Jacob"
+      "a": "Three thousand",
+      "b": "Forty thousand",
+      "c": "Twenty thousand",
+      "d": "About ten thousand",
+      "e": "Five thousand"
     },
     "answer": "d"
   },
   {
-    "id": 67,
-    "question": "In Judges 7:10-13, who went down with Gideon to the Midianite camp where they heard a man tell a dream of a cake of barley bread tumbling into the host of Midian?",
-    "options": {
-      "a": "Joash his father",
-      "b": "Jotham his son",
-      "c": "Phurah his servant",
-      "d": "Jether his firstborn",
-      "e": "Barak his captain"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 68,
-    "question": "According to Galatians 3:17, how many years after the covenant confirmed of God in Christ was the law given?",
-    "options": {
-      "a": "Four hundred and thirty years",
-      "b": "Two hundred years",
-      "c": "Four hundred years",
-      "d": "Five hundred years",
-      "e": "Forty years"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 69,
-    "question": "What three items did Gideon put into the hands of his three hundred men in Judges 7:16?",
-    "options": {
-      "a": "Trumpets, empty pitchers, and lamps within the pitchers",
-      "b": "Swords, shields, and spears",
-      "c": "Bows, arrows, and slings",
-      "d": "Torches, cymbals, and daggers",
-      "e": "Staves, banners, and horns"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 70,
-    "question": "In Galatians 3:19, Paul asks, 'Wherefore then serveth the law?' and answers that it was added because of what?",
-    "options": {
-      "a": "The hardness of Pharaoh",
-      "b": "The unbelief of the Gentiles",
-      "c": "The prayers of Moses",
-      "d": "The wandering in the wilderness",
-      "e": "Transgressions, till the seed should come"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 71,
-    "question": "What were the names of the two princes of the Midianites taken and slain by the men of Ephraim in Judges 7:25?",
-    "options": {
-      "a": "Sihon and Og",
-      "b": "Bera and Birsha",
-      "c": "Zebah and Zalmunna",
-      "d": "Oreb and Zeeb",
-      "e": "Jabin and Sisera"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 72,
-    "question": "According to Galatians 3:19, by whom was the law ordained in the hand of a mediator?",
-    "options": {
-      "a": "By angels",
-      "b": "By the patriarchs",
-      "c": "By the prophets",
-      "d": "By the elders",
-      "e": "By the priests"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 73,
-    "question": "In Judges 8:5-8, the men of which two cities refused to give loaves of bread to Gideon's faint men pursuing the kings of Midian?",
-    "options": {
-      "a": "Succoth and Penuel",
-      "b": "Shechem and Thebez",
-      "c": "Gaza and Ashkelon",
-      "d": "Hebron and Debir",
-      "e": "Bethel and Ai"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 74,
-    "question": "In Galatians 3:27, 'For as many of you as have been baptized into Christ have' done what?",
-    "options": {
-      "a": "Entered the kingdom",
-      "b": "Received a crown",
-      "c": "Overcome the world",
-      "d": "Put on Christ",
-      "e": "Fulfilled the law"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 75,
-    "question": "Who were the two kings of Midian whom Gideon captured and slew in Judges 8:12,21?",
-    "options": {
-      "a": "Oreb and Zeeb",
-      "b": "Zebah and Zalmunna",
-      "c": "Jabin and Adoni-bezek",
-      "d": "Chushan and Sisera",
-      "e": "Eglon and Balak"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 76,
-    "question": "According to Galatians 3:29, 'And if ye be Christ's, then are ye Abraham's seed, and' what?",
-    "options": {
-      "a": "Servants of righteousness",
-      "b": "Heirs according to the promise",
-      "c": "Citizens of Jerusalem",
-      "d": "Kings and priests unto God",
-      "e": "Keepers of the law"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 77,
-    "question": "In Judges 8:22-23, how did Gideon reply when the men of Israel asked him and his sons to rule over them?",
-    "options": {
-      "a": "I will reign for forty years",
-      "b": "I will not rule over you, neither shall my son rule over you: the LORD shall rule over you",
-      "c": "Cast lots before the ark at Shiloh",
-      "d": "Only my firstborn shall rule after me",
-      "e": "Let Ephraim choose a king"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 78,
-    "question": "According to Galatians 4:2, the heir, as long as he is a child, is under whom until the time appointed of the father?",
-    "options": {
-      "a": "Priests and Levites",
-      "b": "Kings and judges",
-      "c": "Tutors and governors",
-      "d": "Prophets and teachers",
-      "e": "Elders and scribes"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 79,
-    "question": "What did Gideon make from the 1,700 shekels of golden earrings of the prey, which became a snare unto him and his house in Judges 8:27?",
-    "options": {
-      "a": "A golden crown",
-      "b": "A molten pillar",
-      "c": "A golden altar",
-      "d": "An ephod",
-      "e": "A golden calf"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 80,
-    "question": "In Galatians 4:5, God sent forth his Son to redeem them that were under the law, that we might receive what?",
-    "options": {
-      "a": "The land of promise",
-      "b": "The seal of circumcision",
-      "c": "The wisdom of heaven",
-      "d": "The adoption of sons",
-      "e": "The crown of life"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 81,
-    "question": "How many sons of his body did Gideon have according to Judges 8:30?",
-    "options": {
-      "a": "Thirty",
-      "b": "Forty",
-      "c": "Fifty",
-      "d": "Twelve",
-      "e": "Threescore and ten"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 82,
-    "question": "According to Galatians 4:7, 'Wherefore thou art no more a servant, but a son; and if a son, then' what?",
-    "options": {
-      "a": "A ruler in Israel",
-      "b": "An heir of God through Christ",
-      "c": "A pillar of the truth",
-      "d": "A teacher of the Gentiles",
-      "e": "A witness of the law"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 83,
-    "question": "From what temple did the men of Shechem give Abimelech threescore and ten pieces of silver to hire vain and light persons in Judges 9:4?",
-    "options": {
-      "a": "The house of Baal-berith",
-      "b": "The house of Dagon",
-      "c": "The house of Chemosh",
-      "d": "The house of Ashtaroth",
-      "e": "The house of Molech"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 84,
-    "question": "In Galatians 4:9, Paul asks how the Galatians turn again to what kind of elements, whereunto they desire again to be in bondage?",
-    "options": {
-      "a": "Dark and hidden elements",
-      "b": "Vain and earthly elements",
-      "c": "Weak and beggarly elements",
-      "d": "Foolish and carnal elements",
-      "e": "Old and broken elements"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 85,
-    "question": "Which youngest son of Jerubbaal hid himself and escaped when Abimelech slew his seventy brethren upon one stone in Judges 9:5?",
-    "options": {
-      "a": "Jether",
-      "b": "Phurah",
-      "c": "Gaal",
-      "d": "Zebul",
-      "e": "Jotham"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 86,
-    "question": "According to Galatians 4:10, what four things does Paul rebuke the Galatians for observing?",
+    "id": 18,
+    "book": "Galatians",
+    "reference": "Galatians 4:10",
+    "question": "What four things does Paul rebuke the Galatians for observing?",
     "options": {
       "a": "Days, and months, and times, and years",
       "b": "Sabbaths, and new moons, and jubilees, and vows",
@@ -1032,176 +252,38 @@
     "answer": "a"
   },
   {
-    "id": 87,
-    "question": "What did Abimelech sow the city of Shechem with after he took it and beat it down in Judges 9:45?",
+    "id": 19,
+    "book": "Judges",
+    "reference": "Judges 4:6",
+    "question": "From what city did Deborah send and call Barak the son of Abinoam?",
     "options": {
-      "a": "Stones",
-      "b": "Ashes",
-      "c": "Salt",
-      "d": "Brimstone",
-      "e": "Thorns"
+      "a": "Zorah",
+      "b": "Kedesh-naphtali",
+      "c": "Bethel",
+      "d": "Ophrah",
+      "e": "Ramah"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 20,
+    "book": "Galatians",
+    "reference": "Galatians 4:9",
+    "question": "Paul asks how the Galatians turn again to what kind of elements, whereunto they desire again to be in bondage?",
+    "options": {
+      "a": "Dark and hidden elements",
+      "b": "Vain and earthly elements",
+      "c": "Weak and beggarly elements",
+      "d": "Foolish and carnal elements",
+      "e": "Old and broken elements"
     },
     "answer": "c"
   },
   {
-    "id": 88,
-    "question": "In Galatians 4:13, through what did Paul preach the gospel unto the Galatians at the first?",
-    "options": {
-      "a": "Through signs and wonders",
-      "b": "Through infirmity of the flesh",
-      "c": "Through visions in the night",
-      "d": "Through letters from Antioch",
-      "e": "Through the hands of Barnabas"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 89,
-    "question": "At the tower of Thebez in Judges 9:53, what did a certain woman cast upon Abimelech's head to break his skull?",
-    "options": {
-      "a": "A burning beam",
-      "b": "A boiling cauldron",
-      "c": "A piece of a millstone",
-      "d": "A brass shield",
-      "e": "An iron spear"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 90,
-    "question": "According to Galatians 4:14, how did the Galatians originally receive Paul despite his temptation in the flesh?",
-    "options": {
-      "a": "As a prophet from Jerusalem",
-      "b": "As a father in Israel",
-      "c": "As a messenger of peace",
-      "d": "As a teacher of the law",
-      "e": "As an angel of God, even as Christ Jesus"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 91,
-    "question": "Which judge of the tribe of Issachar arose after Abimelech and judged Israel twenty and three years in Judges 10:1-2?",
-    "options": {
-      "a": "Tola",
-      "b": "Jair",
-      "c": "Ibzan",
-      "d": "Elon",
-      "e": "Abdon"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 92,
-    "question": "In Galatians 4:15, Paul bears record that if it had been possible, the Galatians would have plucked out what and given them to him?",
-    "options": {
-      "a": "Their own treasures",
-      "b": "Their own eyes",
-      "c": "Their own hair",
-      "d": "Their own garments",
-      "e": "Their own hearts"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 93,
-    "question": "In Judges 10:3-4, which Gileadite judge had thirty sons who rode on thirty ass colts and possessed thirty cities called Havoth-jair?",
-    "options": {
-      "a": "Ibzan",
-      "b": "Abdon",
-      "c": "Jephthah",
-      "d": "Tola",
-      "e": "Jair"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 94,
-    "question": "According to Galatians 4:16, what poignant question does Paul ask the Galatians?",
-    "options": {
-      "a": "Who shall separate us from the love of Christ?",
-      "b": "Why have ye forsaken Barnabas?",
-      "c": "Have ye forgotten my chains in Rome?",
-      "d": "Am I therefore become your enemy, because I tell you the truth?",
-      "e": "Will ye also turn away from Peter?"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 95,
-    "question": "In Judges 10:7-8, into the hands of which two nations did the LORD sell Israel for eighteen years before raising up Jephthah?",
-    "options": {
-      "a": "Syria and Edom",
-      "b": "Moab and Midian",
-      "c": "The Philistines and the children of Ammon",
-      "d": "Canaan and Tyre",
-      "e": "Egypt and Amalek"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 96,
-    "question": "In Galatians 4:19, Paul addresses the Galatians as 'My little children, of whom I travail in birth again until' what?",
-    "options": {
-      "a": "All nations hear the gospel",
-      "b": "The day of redemption come",
-      "c": "Your faith be made strong",
-      "d": "Christ be formed in you",
-      "e": "Ye stand in Jerusalem"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 97,
-    "question": "To what land did Jephthah flee from his brethren after they thrust him out in Judges 11:3?",
-    "options": {
-      "a": "The land of Moab",
-      "b": "The land of Tob",
-      "c": "The land of Midian",
-      "d": "The land of Uz",
-      "e": "The land of Bashan"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 98,
-    "question": "According to Galatians 4:22-24, Abraham's two sons—one by a bondmaid and one by a freewoman—are an allegory representing what?",
-    "options": {
-      "a": "Two nations of war",
-      "b": "The two covenants",
-      "c": "Two generations of priests",
-      "d": "Two kingdoms",
-      "e": "Two books of Scripture"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 99,
-    "question": "In Judges 11:26, how many years did Jephthah tell the king of Ammon that Israel had already dwelt in Heshbon, Aroer, and the coasts of Arnon?",
-    "options": {
-      "a": "Two hundred years",
-      "b": "One hundred years",
-      "c": "Four hundred years",
-      "d": "Fifty years",
-      "e": "Three hundred years"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 100,
-    "question": "In Galatians 4:25, Agar (Hagar) is said to be which mountain in Arabia, answering to Jerusalem which now is and is in bondage?",
-    "options": {
-      "a": "Mount Moriah",
-      "b": "Mount Sinai",
-      "c": "Mount Carmel",
-      "d": "Mount Zion",
-      "e": "Mount Nebo"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 101,
-    "question": "In Judges 11:34, with what did Jephthah's daughter come out to meet him when he returned to Mizpeh?",
+    "id": 21,
+    "book": "Judges",
+    "reference": "Judges 11:34",
+    "question": "With what did Jephthah's daughter come out to meet him when he returned to Mizpeh?",
     "options": {
       "a": "With bread and wine",
       "b": "With cymbals and songs",
@@ -1212,140 +294,24 @@
     "answer": "d"
   },
   {
-    "id": 102,
-    "question": "According to Galatians 4:26, 'Jerusalem which is above is free, which is' what?",
+    "id": 22,
+    "book": "Galatians",
+    "reference": "Galatians 3:3",
+    "question": "Paul asks, 'Are ye so foolish? having begun in the Spirit, are ye now made perfect by' what?",
     "options": {
-      "a": "The house of the law",
-      "b": "The city of David",
-      "c": "The throne of Israel",
-      "d": "The mother of us all",
-      "e": "The mountain of fire"
+      "a": "Wisdom",
+      "b": "Circumcision",
+      "c": "The law",
+      "d": "The flesh",
+      "e": "Tradition"
     },
     "answer": "d"
   },
   {
-    "id": 103,
-    "question": "How long did Jephthah's daughter ask to go up and down upon the mountains to bewail her virginity in Judges 11:37?",
-    "options": {
-      "a": "Three months",
-      "b": "Seven weeks",
-      "c": "Two months",
-      "d": "One month",
-      "e": "Forty days"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 104,
-    "question": "According to Galatians 4:28, 'Now we, brethren, as Isaac was, are' what?",
-    "options": {
-      "a": "The tribes of Judah",
-      "b": "The heirs of Sinai",
-      "c": "The children of promise",
-      "d": "The servants of the law",
-      "e": "The keepers of the temple"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 105,
-    "question": "How many men of Ephraim fell at the passages of Jordan in Judges 12:6?",
-    "options": {
-      "a": "Twenty thousand",
-      "b": "Ten thousand",
-      "c": "Forty and two thousand",
-      "d": "Twelve thousand",
-      "e": "Thirty thousand"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 106,
-    "question": "In Galatians 4:30, what does the Scripture say concerning the bondwoman and her son?",
-    "options": {
-      "a": "Cast out the bondwoman and her son",
-      "b": "Send her into Egypt",
-      "c": "Divide the inheritance between both sons",
-      "d": "Keep the bondwoman under the law",
-      "e": "Let both sons dwell in the house together"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 107,
-    "question": "In Judges 12:8-9, which judge from Bethlehem had thirty sons and thirty daughters?",
-    "options": {
-      "a": "Tola",
-      "b": "Elon",
-      "c": "Jair",
-      "d": "Abdon",
-      "e": "Ibzan"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 108,
-    "question": "According to Galatians 5:1, after standing fast in liberty, we are warned not to be entangled again with what?",
-    "options": {
-      "a": "The snares of the world",
-      "b": "The cares of this life",
-      "c": "The yoke of bondage",
-      "d": "The traditions of men",
-      "e": "The deceitfulness of riches"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 109,
-    "question": "Which judge of Israel had forty sons and thirty nephews that rode on threescore and ten ass colts in Judges 12:13-14?",
-    "options": {
-      "a": "Tola the son of Puah",
-      "b": "Jair",
-      "c": "Ibzan",
-      "d": "Elon",
-      "e": "Abdon the son of Hillel"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 110,
-    "question": "In Galatians 5:2, Paul solemnly declares, 'Behold, I Paul say unto you, that if ye be circumcised,' what?",
-    "options": {
-      "a": "Christ shall profit you nothing",
-      "b": "Ye shall keep the feast of Passover",
-      "c": "Ye shall be blessed in Jerusalem",
-      "d": "Ye shall be called children of Moses",
-      "e": "Ye shall gain favor with the elders"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 111,
-    "question": "For how many years did the LORD deliver Israel into the hand of the Philistines in Judges 13:1 before Samson's birth?",
-    "options": {
-      "a": "Twelve years",
-      "b": "Eighteen years",
-      "c": "Forty years",
-      "d": "Seven years",
-      "e": "Twenty years"
-    },
-    "answer": "c"
-  },
-  {
-    "id": 112,
-    "question": "According to Galatians 5:3, every man that is circumcised is a debtor to do what?",
-    "options": {
-      "a": "Dwell in Jerusalem",
-      "b": "Do the whole law",
-      "c": "Pay the temple tribute",
-      "d": "Offer daily sacrifices",
-      "e": "Fast twice a week"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 113,
-    "question": "According to Judges 13:5, what was Samson to be unto God from the womb, meaning no razor was to come on his head?",
+    "id": 23,
+    "book": "Judges",
+    "reference": "Judges 13:5",
+    "question": "What was Samson to be unto God from the womb, meaning no razor was to come on his head?",
     "options": {
       "a": "A scribe",
       "b": "A priest",
@@ -1356,164 +322,164 @@
     "answer": "c"
   },
   {
-    "id": 114,
-    "question": "In Galatians 5:4, Paul warns that whosoever of you are justified by the law are become of no effect from Christ, and have done what?",
+    "id": 24,
+    "book": "Galatians",
+    "reference": "Galatians 1:10",
+    "question": "Paul writes, 'for if I yet pleased men, I should not be' what?",
     "options": {
-      "a": "Lost their citizenship",
-      "b": "Returned to the wilderness",
-      "c": "Grieved the prophets",
-      "d": "Fallen from grace",
-      "e": "Broken the promise"
+      "a": "An apostle of truth",
+      "b": "A witness of the resurrection",
+      "c": "A faithful steward",
+      "d": "The servant of Christ",
+      "e": "A preacher to the Gentiles"
     },
     "answer": "d"
   },
   {
-    "id": 115,
-    "question": "When Manoah asked the angel of the LORD his name in Judges 13:18, how did the angel describe his name?",
+    "id": 25,
+    "book": "Judges",
+    "reference": "Judges 11:3",
+    "question": "To what land did Jephthah flee from his brethren after they thrust him out?",
     "options": {
-      "a": "Holy",
-      "b": "Faithful",
-      "c": "Mighty",
-      "d": "Everlasting",
-      "e": "Secret"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 116,
-    "question": "According to Galatians 5:6, in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but what?",
-    "options": {
-      "a": "Faith which worketh by love",
-      "b": "Knowledge of the scriptures",
-      "c": "Zeal for the law",
-      "d": "Obedience to the elders",
-      "e": "Fasting and almsgiving"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 117,
-    "question": "In Judges 14:1, to what Philistine town did Samson go down and see a woman whom he desired to marry?",
-    "options": {
-      "a": "Ekron",
-      "b": "Gaza",
-      "c": "Gath",
-      "d": "Ashkelon",
-      "e": "Timnath"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 118,
-    "question": "In Galatians 5:7, Paul writes, 'Ye did run well; who did hinder you that ye should not' do what?",
-    "options": {
-      "a": "Finish the race",
-      "b": "Obey the truth",
-      "c": "Love the brethren",
-      "d": "Receive the prize",
-      "e": "Keep the faith"
+      "a": "The land of Moab",
+      "b": "The land of Tob",
+      "c": "The land of Midian",
+      "d": "The land of Uz",
+      "e": "The land of Bashan"
     },
     "answer": "b"
   },
   {
-    "id": 119,
-    "question": "In Judges 14:5-6, what wild animal roared against Samson in the vineyards of Timnath, which he rent with nothing in his hand?",
+    "id": 26,
+    "book": "Galatians",
+    "reference": "Galatians 2:21",
+    "question": "Paul declares, 'I do not frustrate the grace of God: for if righteousness come by the law, then' what?",
     "options": {
-      "a": "A leopard",
-      "b": "A wild boar",
-      "c": "A wolf",
-      "d": "A bear",
-      "e": "A young lion"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 120,
-    "question": "According to Galatians 5:13, we are called unto liberty, only use not liberty for an occasion to the flesh, but do what?",
-    "options": {
-      "a": "Fast and pray continually",
-      "b": "By love serve one another",
-      "c": "Keep the whole law",
-      "d": "Separate from the Gentiles",
-      "e": "Study the prophets"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 121,
-    "question": "What wager did Samson set on his riddle before the thirty Philistine companions in Judges 14:12?",
-    "options": {
-      "a": "Thirty oxen and thirty sheep",
-      "b": "Thirty measures of wheat",
-      "c": "Thirty pieces of silver",
-      "d": "Thirty sheets and thirty change of garments",
-      "e": "Thirty talents of gold"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 122,
-    "question": "In Galatians 5:14, all the law is fulfilled in one word, even in this: what?",
-    "options": {
-      "a": "Thou shalt love thy neighbour as thyself",
-      "b": "Honour thy father and thy mother",
-      "c": "Thou shalt not covet",
-      "d": "Fear God and keep his commandments",
-      "e": "Remember the sabbath day"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 123,
-    "question": "How many foxes did Samson catch and tie tail to tail with a firebrand between them to burn the Philistines' corn in Judges 15:4-5?",
-    "options": {
-      "a": "Three hundred",
-      "b": "Five hundred",
-      "c": "Fifty",
-      "d": "Two hundred",
-      "e": "One hundred"
-    },
-    "answer": "a"
-  },
-  {
-    "id": 124,
-    "question": "According to Galatians 5:15, 'But if ye bite and devour one another, take heed that ye be not' what?",
-    "options": {
-      "a": "Judged by the elders",
-      "b": "Cast out of the church",
-      "c": "Scattered among the nations",
-      "d": "Consumed one of another",
-      "e": "Ashamed before Christ"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 125,
-    "question": "At the top of what rock did three thousand men of Judah find Samson and bind him with two new cords in Judges 15:8-13?",
-    "options": {
-      "a": "The rock of Horeb",
-      "b": "The rock Oreb",
-      "c": "The rock Etam",
-      "d": "The rock Rimmon",
-      "e": "The rock of En-gedi"
+      "a": "The Gentiles have no hope",
+      "b": "Faith is without reward",
+      "c": "Christ is dead in vain",
+      "d": "The prophets spoke falsely",
+      "e": "Abraham had no promise"
     },
     "answer": "c"
   },
   {
-    "id": 126,
-    "question": "In Galatians 5:17, 'For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are' what?",
+    "id": 27,
+    "book": "Judges",
+    "reference": "Judges 7:10-13",
+    "question": "Who went down with Gideon to the Midianite camp where they heard a man tell a dream of a cake of barley bread tumbling into the host of Midian?",
     "options": {
-      "a": "Equal in strength",
-      "b": "Given for our testing",
-      "c": "Joined under the law",
-      "d": "Separated by circumcision",
-      "e": "Contrary the one to the other"
+      "a": "Joash his father",
+      "b": "Jotham his son",
+      "c": "Phurah his servant",
+      "d": "Jether his firstborn",
+      "e": "Barak his captain"
     },
-    "answer": "e"
+    "answer": "c"
   },
   {
-    "id": 127,
-    "question": "What did Samson call the spring of water that God clave out of an hollow place in Lehi when he was sore athirst in Judges 15:19?",
+    "id": 28,
+    "book": "Galatians",
+    "reference": "Galatians 6:2",
+    "question": "In Galatians, 'Bear ye one another's burdens, and so fulfil' what?",
+    "options": {
+      "a": "The law of Christ",
+      "b": "The covenant of Sinai",
+      "c": "The duty of the elders",
+      "d": "The sayings of the prophets",
+      "e": "The promise to Abraham"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 29,
+    "book": "Judges",
+    "reference": "Judges 16:7",
+    "question": "What was Samson's first false answer to Delilah about how he could be bound and made weak?",
+    "options": {
+      "a": "By binding his feet in fetters of brass",
+      "b": "By weaving his seven locks with the web",
+      "c": "With seven green withs that were never dried",
+      "d": "With chains of iron",
+      "e": "With new ropes never occupied"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 30,
+    "book": "Galatians",
+    "reference": "Galatians 6:9",
+    "question": "In Galatians, 'And let us not be weary in well doing: for in due season we shall reap,' under what condition?",
+    "options": {
+      "a": "If we dwell in Jerusalem",
+      "b": "If we remember the poor",
+      "c": "If we keep the law",
+      "d": "If we faint not",
+      "e": "If we fast and pray"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 31,
+    "book": "Judges",
+    "reference": "Judges 6:32",
+    "question": "Why was Gideon called Jerubbaal?",
+    "options": {
+      "a": "Because he threw down Baal's altar and his father said, 'Let Baal plead against him'",
+      "b": "Because he defeated the Midianites at the well of Harod with only three hundred men",
+      "c": "Because he tested the word of God twice on the threshing floor with a fleece of wool",
+      "d": "Because he made a golden ephod in Ophrah from the earrings taken from the Ishmaelites",
+      "e": "Because he built an altar unto the LORD on the rock and named it Jehovah-shalom"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 32,
+    "book": "Galatians",
+    "reference": "Galatians 4:2",
+    "question": "The heir, as long as he is a child, is under whom until the time appointed of the father?",
+    "options": {
+      "a": "Priests and Levites",
+      "b": "Kings and judges",
+      "c": "Tutors and governors",
+      "d": "Prophets and teachers",
+      "e": "Elders and scribes"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 33,
+    "book": "Judges",
+    "reference": "Judges 3:9",
+    "question": "Who was the father of Othniel, the younger brother of Caleb?",
+    "options": {
+      "a": "Kenaz",
+      "b": "Gera",
+      "c": "Anath",
+      "d": "Jephunneh",
+      "e": "Joash"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 34,
+    "book": "Galatians",
+    "reference": "Galatians 2:13",
+    "question": "Which close companion of Paul was also carried away with the dissimulation of Peter and the other Jews at Antioch?",
+    "options": {
+      "a": "Luke",
+      "b": "Timothy",
+      "c": "Barnabas",
+      "d": "Silas",
+      "e": "Titus"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 35,
+    "book": "Judges",
+    "reference": "Judges 15:19",
+    "question": "What did Samson call the spring of water that God clave out of an hollow place in Lehi when he was sore athirst?",
     "options": {
       "a": "Jehovah-shalom",
       "b": "En-hakkore",
@@ -1524,32 +490,66 @@
     "answer": "b"
   },
   {
-    "id": 128,
-    "question": "According to Galatians 5:21, what will happen to them which do the works of the flesh (such as idolatry, witchcraft, hatred, strife, envyings, and drunkenness)?",
+    "id": 36,
+    "book": "Galatians",
+    "reference": "Galatians 4:16",
+    "question": "What poignant question does Paul ask the Galatians?",
     "options": {
-      "a": "They shall not inherit the kingdom of God",
-      "b": "They shall be bound under the law",
-      "c": "They shall lose their earthly goods",
-      "d": "They shall wander in darkness",
-      "e": "They shall be sent out of the city"
+      "a": "Who shall separate us from the love of Christ?",
+      "b": "Why have ye forsaken Barnabas?",
+      "c": "Have ye forgotten my chains in Rome?",
+      "d": "Am I therefore become your enemy, because I tell you the truth?",
+      "e": "Will ye also turn away from Peter?"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 37,
+    "book": "Judges",
+    "reference": "Judges 21:25",
+    "question": "With what verse does the book of Judges conclude?",
+    "options": {
+      "a": "And all Israel gathered together and wept bitterly before the ark of the covenant at Shiloh",
+      "b": "And every tribe of Israel returned unto its own inheritance in peace and served the LORD",
+      "c": "And the land of Israel had rest for forty years under the hand of the elders at Mizpeh",
+      "d": "And the LORD raised up Samuel the prophet to judge Israel all the days of his life",
+      "e": "In those days there was no king in Israel: every man did that which was right in his own eyes"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 38,
+    "book": "Galatians",
+    "reference": "Galatians 5:6",
+    "question": "In Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but what?",
+    "options": {
+      "a": "Faith which worketh by love",
+      "b": "Knowledge of the scriptures",
+      "c": "Zeal for the law",
+      "d": "Obedience to the elders",
+      "e": "Fasting and almsgiving"
     },
     "answer": "a"
   },
   {
-    "id": 129,
-    "question": "In Judges 16:3, what did Samson carry upon his shoulders at midnight from Gaza to the top of an hill before Hebron?",
+    "id": 39,
+    "book": "Judges",
+    "reference": "Judges 5:28",
+    "question": "Who looked out at a window and cried through the lattice, 'Why is his chariot so long in coming?'",
     "options": {
-      "a": "A Philistine chariot",
-      "b": "The doors of the gate of the city, and the two posts, bar and all",
-      "c": "Two stone pillars",
-      "d": "A brazen altar",
-      "e": "The treasure chest of Dagon"
+      "a": "The wife of Jabin",
+      "b": "The daughter of Jephthah",
+      "c": "The sister of Barak",
+      "d": "The mother of Micah",
+      "e": "The mother of Sisera"
     },
-    "answer": "b"
+    "answer": "e"
   },
   {
-    "id": 130,
-    "question": "In Galatians 5:22-23, which of the following is NOT listed among the nine qualities of the fruit of the Spirit?",
+    "id": 40,
+    "book": "Galatians",
+    "reference": "Galatians 5:22-23",
+    "question": "Which of the following is NOT listed among the nine qualities of the fruit of the Spirit?",
     "options": {
       "a": "Temperance",
       "b": "Gentleness",
@@ -1560,8 +560,1270 @@
     "answer": "d"
   },
   {
+    "id": 41,
+    "book": "Judges",
+    "reference": "Judges 8:12,21",
+    "question": "Who were the two kings of Midian whom Gideon captured and slew?",
+    "options": {
+      "a": "Oreb and Zeeb",
+      "b": "Zebah and Zalmunna",
+      "c": "Jabin and Adoni-bezek",
+      "d": "Chushan and Sisera",
+      "e": "Eglon and Balak"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 42,
+    "book": "Galatians",
+    "reference": "Galatians 3:7",
+    "question": "In Galatians, 'Know ye therefore that they which are of faith, the same are' whom?",
+    "options": {
+      "a": "The priests of the new covenant",
+      "b": "The prophets of the Lord",
+      "c": "The tribes of Israel",
+      "d": "The children of Abraham",
+      "e": "The pillars of the church"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 43,
+    "book": "Judges",
+    "reference": "Judges 8:5-8",
+    "question": "The men of which two cities refused to give loaves of bread to Gideon's faint men pursuing the kings of Midian?",
+    "options": {
+      "a": "Succoth and Penuel",
+      "b": "Shechem and Thebez",
+      "c": "Gaza and Ashkelon",
+      "d": "Hebron and Debir",
+      "e": "Bethel and Ai"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 44,
+    "book": "Galatians",
+    "reference": "Galatians 3:6",
+    "question": "In Galatians, 'Even as Abraham believed God, and it was accounted to him for' what?",
+    "options": {
+      "a": "Righteousness",
+      "b": "Obedience",
+      "c": "Wisdom",
+      "d": "A covenant",
+      "e": "Salvation"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 45,
+    "book": "Judges",
+    "reference": "Judges 16:23",
+    "question": "To which Philistine god did the lords gather to offer a great sacrifice when they brought Samson out of prison to make sport?",
+    "options": {
+      "a": "Molech",
+      "b": "Ashtaroth",
+      "c": "Dagon",
+      "d": "Baal",
+      "e": "Chemosh"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 46,
+    "book": "Galatians",
+    "reference": "Galatians 3:16",
+    "question": "To Abraham and his seed were the promises made; Paul emphasizes it says not 'seeds,' as of many, but as of one, which is whom?",
+    "options": {
+      "a": "Isaac",
+      "b": "Israel",
+      "c": "David",
+      "d": "Christ",
+      "e": "Jacob"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 47,
+    "book": "Judges",
+    "reference": "Judges 12:8-9",
+    "question": "Which judge from Bethlehem had thirty sons and thirty daughters?",
+    "options": {
+      "a": "Tola",
+      "b": "Elon",
+      "c": "Jair",
+      "d": "Abdon",
+      "e": "Ibzan"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 48,
+    "book": "Galatians",
+    "reference": "Galatians 1:6",
+    "question": "Paul marvelled that the Galatians were so soon removed from him that called them into the grace of Christ unto what?",
+    "options": {
+      "a": "Another gospel",
+      "b": "Vain philosophy",
+      "c": "The traditions of the elders",
+      "d": "Old fables",
+      "e": "The rudiments of Rome"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 49,
+    "book": "Judges",
+    "reference": "Judges 14:5-6",
+    "question": "What wild animal roared against Samson in the vineyards of Timnath, which he rent with nothing in his hand?",
+    "options": {
+      "a": "A leopard",
+      "b": "A wild boar",
+      "c": "A wolf",
+      "d": "A bear",
+      "e": "A young lion"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 50,
+    "book": "Galatians",
+    "reference": "Galatians 3:13",
+    "question": "Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, 'Cursed is every one that' does what?",
+    "options": {
+      "a": "Turneth back to Egypt",
+      "b": "Trusteth in the flesh",
+      "c": "Hangeth on a tree",
+      "d": "Breaketh one commandment",
+      "e": "Forsaketh the covenant"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 51,
+    "book": "Judges",
+    "reference": "Judges 4:2",
+    "question": "In what city did Jabin king of Canaan reign?",
+    "options": {
+      "a": "Gaza",
+      "b": "Megiddo",
+      "c": "Shechem",
+      "d": "Jericho",
+      "e": "Hazor"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 52,
+    "book": "Galatians",
+    "reference": "Galatians 4:15",
+    "question": "Paul bears record that if it had been possible, the Galatians would have plucked out what and given them to him?",
+    "options": {
+      "a": "Their own treasures",
+      "b": "Their own eyes",
+      "c": "Their own hair",
+      "d": "Their own garments",
+      "e": "Their own hearts"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 53,
+    "book": "Judges",
+    "reference": "Judges 10:7-8",
+    "question": "Into the hands of which two nations did the LORD sell Israel for eighteen years before raising up Jephthah?",
+    "options": {
+      "a": "The Syrians and the children of Edom",
+      "b": "The Moabites and the host of Midian",
+      "c": "The Philistines and the children of Ammon",
+      "d": "The Canaanites and the kings of Tyre",
+      "e": "The Egyptians and the children of Amalek"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 54,
+    "book": "Galatians",
+    "reference": "Galatians 6:1",
+    "question": "If a man be overtaken in a fault, how should ye which are spiritual restore such an one?",
+    "options": {
+      "a": "With stern rebuke before the church",
+      "b": "In the spirit of meekness",
+      "c": "By putting him out of the assembly",
+      "d": "With the rod of the law",
+      "e": "With fasting and sackcloth"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 55,
+    "book": "Judges",
+    "reference": "Judges 2:1-5",
+    "question": "To what place did the angel of the LORD come up from Gilgal, where the people lifted up their voice and wept?",
+    "options": {
+      "a": "Hebron",
+      "b": "Bochim",
+      "c": "Shiloh",
+      "d": "Ophrah",
+      "e": "Mizpeh"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 56,
+    "book": "Galatians",
+    "reference": "Galatians 4:19",
+    "question": "Paul addresses the Galatians as 'My little children, of whom I travail in birth again until' what?",
+    "options": {
+      "a": "All nations hear the gospel",
+      "b": "The day of redemption come",
+      "c": "Your faith be made strong",
+      "d": "Christ be formed in you",
+      "e": "Ye stand in Jerusalem"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 57,
+    "book": "Judges",
+    "reference": "Judges 3:31",
+    "question": "Who slew six hundred Philistines with an ox goad and delivered Israel?",
+    "options": {
+      "a": "Jair",
+      "b": "Shamgar the son of Anath",
+      "c": "Othniel",
+      "d": "Tola",
+      "e": "Elon the Zebulonite"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 58,
+    "book": "Galatians",
+    "reference": "Galatians 1:21",
+    "question": "Into what two regions did Paul come after leaving Jerusalem?",
+    "options": {
+      "a": "Macedonia and Achaia",
+      "b": "Asia and Bithynia",
+      "c": "Syria and Cilicia",
+      "d": "Samaria and Galilee",
+      "e": "Pamphylia and Lycia"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 59,
+    "book": "Judges",
+    "reference": "Judges 6:21",
+    "question": "What happened when the angel of the LORD put forth the end of his staff and touched the flesh and unleavened cakes Gideon brought?",
+    "options": {
+      "a": "The ground shook beneath them and the altar split in two",
+      "b": "Water gushed out of the rock and filled the valley around",
+      "c": "The unleavened cakes multiplied until they filled the basket",
+      "d": "A sudden rain fell from heaven and drenched the sacrifice",
+      "e": "Fire rose up out of the rock and consumed them"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 60,
+    "book": "Galatians",
+    "reference": "Galatians 3:19",
+    "question": "By whom was the law ordained in the hand of a mediator?",
+    "options": {
+      "a": "By angels",
+      "b": "By the patriarchs",
+      "c": "By the prophets",
+      "d": "By the elders",
+      "e": "By the priests"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 61,
+    "book": "Judges",
+    "reference": "Judges 8:22-23",
+    "question": "How did Gideon reply when the men of Israel asked him and his sons to rule over them?",
+    "options": {
+      "a": "I will reign over you for forty years, and after me my firstborn son shall judge Israel",
+      "b": "I will not rule over you, neither shall my son rule over you: the LORD shall rule over you",
+      "c": "Gather the elders of all the tribes and cast lots before the ark of God at Shiloh",
+      "d": "I am too old to reign, therefore let my firstborn son Jether rule over the people",
+      "e": "Let the men of Ephraim choose a king from among their princes to lead the nation"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 62,
+    "book": "Galatians",
+    "reference": "Galatians 6:14",
+    "question": "Paul writes, 'But God forbid that I should glory, save in' what?",
+    "options": {
+      "a": "My calling as an apostle",
+      "b": "The cross of our Lord Jesus Christ",
+      "c": "The churches of Galatia",
+      "d": "The righteousness of the law",
+      "e": "The wisdom of the scriptures"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 63,
+    "book": "Judges",
+    "reference": "Judges 10:1-2",
+    "question": "Which judge of the tribe of Issachar arose after Abimelech and judged Israel twenty and three years?",
+    "options": {
+      "a": "Tola",
+      "b": "Jair",
+      "c": "Ibzan",
+      "d": "Elon",
+      "e": "Abdon"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 64,
+    "book": "Galatians",
+    "reference": "Galatians 5:14",
+    "question": "All the law is fulfilled in one word, even in this: what?",
+    "options": {
+      "a": "Thou shalt love thy neighbour as thyself",
+      "b": "Honour thy father and thy mother",
+      "c": "Thou shalt not covet",
+      "d": "Fear God and keep his commandments",
+      "e": "Remember the sabbath day"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 65,
+    "book": "Judges",
+    "reference": "Judges 20:16",
+    "question": "How many chosen left-handed men among the Benjamites could sling stones at an hair breadth and not miss?",
+    "options": {
+      "a": "Seven hundred",
+      "b": "Three hundred",
+      "c": "One thousand",
+      "d": "Four hundred",
+      "e": "Six hundred"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 66,
+    "book": "Galatians",
+    "reference": "Galatians 1:12",
+    "question": "Paul states that he neither received the gospel of man, neither was he taught it, but by what?",
+    "options": {
+      "a": "The preaching of Peter",
+      "b": "The writings of Moses",
+      "c": "The revelation of Jesus Christ",
+      "d": "The counsel of Barnabas",
+      "e": "The elders at Damascus"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 67,
+    "book": "Judges",
+    "reference": "Judges 7:5-6",
+    "question": "How did the three hundred men chosen by the LORD drink water at the brook?",
+    "options": {
+      "a": "They lapped, putting their hand to their mouth",
+      "b": "They refused to drink at all",
+      "c": "They used clay bowls",
+      "d": "They drank from leather bottles",
+      "e": "They bowed down upon their knees to drink"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 68,
+    "book": "Galatians",
+    "reference": "Galatians 6:5",
+    "question": "In Galatians, 'For every man shall bear' what?",
+    "options": {
+      "a": "His own cross",
+      "b": "His own reward",
+      "c": "His own testimony",
+      "d": "His own reproach",
+      "e": "His own burden"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 69,
+    "book": "Judges",
+    "reference": "Judges 6:11",
+    "question": "Who was Gideon's father, the Abiezrite of Ophrah?",
+    "options": {
+      "a": "Joash",
+      "b": "Gilead",
+      "c": "Kenaz",
+      "d": "Manoah",
+      "e": "Abinoam"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 70,
+    "book": "Galatians",
+    "reference": "Galatians 1:19",
+    "question": "Other than Peter, which apostle alone did Paul see during his first visit to Jerusalem?",
+    "options": {
+      "a": "Matthew",
+      "b": "Andrew",
+      "c": "Barnabas",
+      "d": "James the Lord's brother",
+      "e": "John the son of Zebedee"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 71,
+    "book": "Judges",
+    "reference": "Judges 14:12",
+    "question": "What wager did Samson set on his riddle before the thirty Philistine companions?",
+    "options": {
+      "a": "Thirty yoke of oxen and thirty fat sheep",
+      "b": "Thirty measures of fine wheat and barley",
+      "c": "Thirty pieces of silver and thirty cups",
+      "d": "Thirty sheets and thirty change of garments",
+      "e": "Thirty talents of gold and thirty rings"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 72,
+    "book": "Galatians",
+    "reference": "Galatians 2:12",
+    "question": "Why did Peter withdraw and separate himself from eating with the Gentiles at Antioch?",
+    "options": {
+      "a": "Fearing them which were of the circumcision when certain came from James",
+      "b": "Because Paul and Barnabas instructed him to sit apart during the feast",
+      "c": "Because he was preparing to depart immediately for the church at Jerusalem",
+      "d": "Because he had taken a Nazarite vow and could not eat until it was ended",
+      "e": "Because the Gentile believers refused to keep the ordinances of the law"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 73,
+    "book": "Judges",
+    "reference": "Judges 3:16",
+    "question": "How long was the two-edged dagger that Ehud made and girded under his raiment upon his right thigh?",
+    "options": {
+      "a": "Two cubits",
+      "b": "A span",
+      "c": "Half a cubit",
+      "d": "Three cubits",
+      "e": "A cubit length"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 74,
+    "book": "Galatians",
+    "reference": "Galatians 2:10",
+    "question": "What was the one thing the pillars at Jerusalem asked Paul and Barnabas to remember?",
+    "options": {
+      "a": "The Sabbath",
+      "b": "The feast days",
+      "c": "The prophets",
+      "d": "The poor",
+      "e": "The temple tax"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 75,
+    "book": "Judges",
+    "reference": "Judges 17:1-3",
+    "question": "How many shekels of silver had Micah of mount Ephraim taken and then restored to his mother?",
+    "options": {
+      "a": "Five hundred shekels",
+      "b": "Three thousand shekels",
+      "c": "Seven hundred shekels",
+      "d": "Eleven hundred shekels",
+      "e": "Two hundred shekels"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 76,
+    "book": "Galatians",
+    "reference": "Galatians 4:13",
+    "question": "Through what did Paul preach the gospel unto the Galatians at the first?",
+    "options": {
+      "a": "Through signs and wonders",
+      "b": "Through infirmity of the flesh",
+      "c": "Through visions in the night",
+      "d": "Through letters from Antioch",
+      "e": "Through the hands of Barnabas"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 77,
+    "book": "Judges",
+    "reference": "Judges 6:1",
+    "question": "For how many years did the LORD deliver Israel into the hand of Midian before raising up Gideon?",
+    "options": {
+      "a": "Ten years",
+      "b": "Twelve years",
+      "c": "Eighteen years",
+      "d": "Seven years",
+      "e": "Fourteen years"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 78,
+    "book": "Galatians",
+    "reference": "Galatians 2:16",
+    "question": "Paul states that a man is not justified by the works of the law, but by what?",
+    "options": {
+      "a": "Good deeds toward all men",
+      "b": "Keeping the ordinances",
+      "c": "The faith of Jesus Christ",
+      "d": "The sacrifices of the temple",
+      "e": "Alms and fasting"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 79,
+    "book": "Judges",
+    "reference": "Judges 16:21",
+    "question": "After the Philistines put out Samson's eyes and brought him down to Gaza, what labor did he perform in the prison house?",
+    "options": {
+      "a": "He wove linen garments",
+      "b": "He forged weapons of iron",
+      "c": "He did grind in the prison house",
+      "d": "He carried stones for the wall",
+      "e": "He drew water from a well"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 80,
+    "book": "Galatians",
+    "reference": "Galatians 2:4",
+    "question": "Why did false brethren unawares brought in come in privily?",
+    "options": {
+      "a": "To accuse Barnabas and Titus before the elders at Jerusalem concerning the customs of Moses",
+      "b": "To divide the elders at Antioch and persuade the Gentile believers to keep the feast days",
+      "c": "To dispute about the resurrection of the dead and trouble the minds of the new converts",
+      "d": "To collect tribute money from the churches of Galatia and carry it back unto the temple",
+      "e": "To spy out our liberty which we have in Christ Jesus, that they might bring us into bondage"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 81,
+    "book": "Judges",
+    "reference": "Judges 17:7-10",
+    "question": "From what city did the young Levite come who became Micah's priest?",
+    "options": {
+      "a": "Bethel",
+      "b": "Shiloh",
+      "c": "Jericho",
+      "d": "Hebron",
+      "e": "Bethlehem-judah"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 82,
+    "book": "Galatians",
+    "reference": "Galatians 1:16",
+    "question": "When it pleased God to reveal his Son in Paul, with whom did Paul immediately confer not?",
+    "options": {
+      "a": "The rulers of the synagogue",
+      "b": "The scribes and Pharisees",
+      "c": "The elders of Syria",
+      "d": "The chief priests",
+      "e": "Flesh and blood"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 83,
+    "book": "Judges",
+    "reference": "Judges 1:12-13",
+    "question": "To whom did Caleb give his daughter Achsah to wife for smiting Kirjath-sepher?",
+    "options": {
+      "a": "Shamgar",
+      "b": "Othniel",
+      "c": "Barak",
+      "d": "Gideon",
+      "e": "Ehud"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 84,
+    "book": "Galatians",
+    "reference": "Galatians 5:24",
+    "question": "In Galatians, 'And they that are Christ's have crucified the flesh with' what?",
+    "options": {
+      "a": "The works of the law",
+      "b": "The affections and lusts",
+      "c": "The fear of death",
+      "d": "The pride of life",
+      "e": "The traditions of men"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 85,
+    "book": "Judges",
+    "reference": "Judges 2:9",
+    "question": "Where was Joshua buried?",
+    "options": {
+      "a": "In the plains of Moab",
+      "b": "In Timnath-heres, in the mount of Ephraim",
+      "c": "In the cave of Machpelah",
+      "d": "In Shiloh by the tabernacle",
+      "e": "In Bethlehem-judah"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 86,
+    "book": "Galatians",
+    "reference": "Galatians 4:26",
+    "question": "In Galatians, 'Jerusalem which is above is free, which is' what?",
+    "options": {
+      "a": "The house of the law",
+      "b": "The city of David",
+      "c": "The throne of Israel",
+      "d": "The mother of us all",
+      "e": "The mountain of fire"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 87,
+    "book": "Judges",
+    "reference": "Judges 5:23",
+    "question": "Which place did the angel of the LORD say to curse bitterly because they came not to the help of the LORD against the mighty?",
+    "options": {
+      "a": "Gibeah",
+      "b": "Laish",
+      "c": "Meroz",
+      "d": "Succoth",
+      "e": "Penuel"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 88,
+    "book": "Galatians",
+    "reference": "Galatians 3:2",
+    "question": "Paul asks the Galatians whether they received the Spirit by the works of the law, or by what?",
+    "options": {
+      "a": "Fasting and prayer",
+      "b": "The washing of water",
+      "c": "The laying on of hands",
+      "d": "Keeping the feasts",
+      "e": "The hearing of faith"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 89,
+    "book": "Judges",
+    "reference": "Judges 10:3-4",
+    "question": "Which Gileadite judge judged Israel twenty and two years and had thirty sons who rode on thirty ass colts and possessed thirty cities?",
+    "options": {
+      "a": "Ibzan",
+      "b": "Abdon",
+      "c": "Jephthah",
+      "d": "Tola",
+      "e": "Jair"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 90,
+    "book": "Galatians",
+    "reference": "Galatians 3:8",
+    "question": "The Scripture preached before the gospel unto Abraham, saying what?",
+    "options": {
+      "a": "Thy seed shall be as the stars of heaven",
+      "b": "Kings shall come out of thee",
+      "c": "Walk before me, and be thou perfect",
+      "d": "I will give unto thee the land of Canaan",
+      "e": "In thee shall all nations be blessed"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 91,
+    "book": "Judges",
+    "reference": "Judges 19:11-12",
+    "question": "When the traveling Levite refused to lodge in Jebus (Jerusalem) because it was a city of strangers, to what city did he decide to pass over instead?",
+    "options": {
+      "a": "Shiloh",
+      "b": "Hebron",
+      "c": "Bethel",
+      "d": "Mizpeh",
+      "e": "Gibeah"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 92,
+    "book": "Galatians",
+    "reference": "Galatians 5:4",
+    "question": "Paul warns that Christ is become of no effect unto whosoever is justified by the law, and that such have done what?",
+    "options": {
+      "a": "Lost their citizenship",
+      "b": "Returned to the wilderness",
+      "c": "Grieved the prophets",
+      "d": "Fallen from grace",
+      "e": "Broken the promise"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 93,
+    "book": "Judges",
+    "reference": "Judges 13:1",
+    "question": "For how many years did the LORD deliver Israel into the hand of the Philistines before Samson's birth?",
+    "options": {
+      "a": "Twelve years",
+      "b": "Eighteen years",
+      "c": "Forty years",
+      "d": "Seven years",
+      "e": "Twenty years"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 94,
+    "book": "Galatians",
+    "reference": "Galatians 6:10",
+    "question": "As we have therefore opportunity, let us do good unto all men, especially unto whom?",
+    "options": {
+      "a": "Them who are of the household of faith",
+      "b": "The poor at Jerusalem",
+      "c": "The elders of the city",
+      "d": "The widows and orphans",
+      "e": "The strangers within our gates"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 95,
+    "book": "Judges",
+    "reference": "Judges 1:6",
+    "question": "What did the men of Judah cut off from Adoni-bezek after capturing him?",
+    "options": {
+      "a": "His thumbs and his great toes",
+      "b": "His ears and his nose",
+      "c": "His hair and his beard",
+      "d": "His right hand",
+      "e": "His right eye"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 96,
+    "book": "Galatians",
+    "reference": "Galatians 4:28",
+    "question": "In Galatians, 'Now we, brethren, as Isaac was, are' what?",
+    "options": {
+      "a": "The tribes of Judah",
+      "b": "The heirs of Sinai",
+      "c": "The children of promise",
+      "d": "The servants of the law",
+      "e": "The keepers of the temple"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 97,
+    "book": "Judges",
+    "reference": "Judges 8:26-27",
+    "question": "What did Gideon make from the 1,700 shekels of golden earrings of the prey, which became a snare unto him and his house?",
+    "options": {
+      "a": "A golden crown",
+      "b": "A molten pillar",
+      "c": "A golden altar",
+      "d": "An ephod",
+      "e": "A golden calf"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 98,
+    "book": "Galatians",
+    "reference": "Galatians 3:1",
+    "question": "How had Jesus Christ been evidently set forth before the eyes of the Galatians?",
+    "options": {
+      "a": "Teaching in the temple",
+      "b": "Seated in glory",
+      "c": "Walking on the sea",
+      "d": "Risen from the dead",
+      "e": "Crucified among you"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 99,
+    "book": "Judges",
+    "reference": "Judges 7:16",
+    "question": "What three items did Gideon put into the hands of his three hundred men?",
+    "options": {
+      "a": "Trumpets, empty pitchers, and lamps within the pitchers",
+      "b": "Swords of iron, brazen shields, and long wooden spears",
+      "c": "Bows of steel, quivers of arrows, and leather slings",
+      "d": "Burning torches, loud cymbals, and two-edged daggers",
+      "e": "Wooden staves, tribal banners, and rams' horn trumpets"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 100,
+    "book": "Galatians",
+    "reference": "Galatians 3:17",
+    "question": "How many years after the covenant confirmed of God in Christ was the law given?",
+    "options": {
+      "a": "Four hundred and thirty years",
+      "b": "Two hundred years",
+      "c": "Four hundred years",
+      "d": "Five hundred years",
+      "e": "Forty years"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 101,
+    "book": "Judges",
+    "reference": "Judges 15:4-5",
+    "question": "How many foxes did Samson catch and tie tail to tail with a firebrand between them to burn the Philistines' corn?",
+    "options": {
+      "a": "Three hundred",
+      "b": "Five hundred",
+      "c": "Fifty",
+      "d": "Two hundred",
+      "e": "One hundred"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 102,
+    "book": "Galatians",
+    "reference": "Galatians 5:7",
+    "question": "Paul writes, 'Ye did run well; who did hinder you that ye should not' do what?",
+    "options": {
+      "a": "Finish the race",
+      "b": "Obey the truth",
+      "c": "Love the brethren",
+      "d": "Receive the prize",
+      "e": "Keep the faith"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 103,
+    "book": "Judges",
+    "reference": "Judges 14:1",
+    "question": "To what Philistine town did Samson go down and see a woman whom he desired to marry?",
+    "options": {
+      "a": "Ekron",
+      "b": "Gaza",
+      "c": "Gath",
+      "d": "Ashkelon",
+      "e": "Timnath"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 104,
+    "book": "Galatians",
+    "reference": "Galatians 5:13",
+    "question": "We are called unto liberty, only use not liberty for an occasion to the flesh, but do what?",
+    "options": {
+      "a": "Fast and pray continually",
+      "b": "By love serve one another",
+      "c": "Keep the whole law",
+      "d": "Separate from the Gentiles",
+      "e": "Study the prophets"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 105,
+    "book": "Judges",
+    "reference": "Judges 9:53",
+    "question": "At the tower of Thebez, what did a certain woman cast upon Abimelech's head to break his skull?",
+    "options": {
+      "a": "A burning beam",
+      "b": "A boiling cauldron",
+      "c": "A piece of a millstone",
+      "d": "A brass shield",
+      "e": "An iron spear"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 106,
+    "book": "Galatians",
+    "reference": "Galatians 5:1",
+    "question": "After standing fast in liberty, we are warned not to be entangled again with what?",
+    "options": {
+      "a": "The snares of the world",
+      "b": "The cares of this life",
+      "c": "The yoke of bondage",
+      "d": "The traditions of men",
+      "e": "The deceitfulness of riches"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 107,
+    "book": "Judges",
+    "reference": "Judges 5:20",
+    "question": "According to the song of Deborah and Barak, what fought from heaven in their courses against Sisera?",
+    "options": {
+      "a": "The stars",
+      "b": "The hailstones",
+      "c": "The clouds",
+      "d": "The winds",
+      "e": "The angels"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 108,
+    "book": "Galatians",
+    "reference": "Galatians 6:8",
+    "question": "He that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap what?",
+    "options": {
+      "a": "An hundredfold",
+      "b": "Life everlasting",
+      "c": "Peace and joy",
+      "d": "A crown of glory",
+      "e": "Righteousness"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 109,
+    "book": "Judges",
+    "reference": "Judges 16:3",
+    "question": "What did Samson carry upon his shoulders at midnight from Gaza to the top of an hill before Hebron?",
+    "options": {
+      "a": "A captured Philistine war chariot together with its iron wheels",
+      "b": "The doors of the gate of the city, and the two posts, bar and all",
+      "c": "Two great carved stone pillars from the entrance of the temple",
+      "d": "A massive brazen altar and the vessels belonging to the priests",
+      "e": "The heavy treasure chest of silver from the house of Dagon"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 110,
+    "book": "Galatians",
+    "reference": "Galatians 4:30",
+    "question": "What does the Scripture say concerning the bondwoman and her son?",
+    "options": {
+      "a": "Cast out the bondwoman and her son",
+      "b": "Send her into Egypt",
+      "c": "Divide the inheritance between both sons",
+      "d": "Keep the bondwoman under the law",
+      "e": "Let both sons dwell in the house together"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 111,
+    "book": "Judges",
+    "reference": "Judges 7:25",
+    "question": "What were the names of the two princes of the Midianites taken and slain by the men of Ephraim?",
+    "options": {
+      "a": "Sihon and Og",
+      "b": "Bera and Birsha",
+      "c": "Zebah and Zalmunna",
+      "d": "Oreb and Zeeb",
+      "e": "Jabin and Sisera"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 112,
+    "book": "Galatians",
+    "reference": "Galatians 1:15",
+    "question": "Paul writes that God separated him from when, and called him by his grace?",
+    "options": {
+      "a": "From his youth in Tarsus",
+      "b": "From the stoning of Stephen",
+      "c": "From the day of Pentecost",
+      "d": "From his mother's womb",
+      "e": "From his journey to Antioch"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 113,
+    "book": "Judges",
+    "reference": "Judges 3:8",
+    "question": "Into the hand of which king of Mesopotamia did the LORD sell Israel for eight years?",
+    "options": {
+      "a": "Jabin",
+      "b": "Chushan-rishathaim",
+      "c": "Eglon",
+      "d": "Sihon",
+      "e": "Balak"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 114,
+    "book": "Galatians",
+    "reference": "Galatians 1:18",
+    "question": "After three years Paul went up to Jerusalem to see Peter and abode with him how many days?",
+    "options": {
+      "a": "Seven days",
+      "b": "Thirty days",
+      "c": "Forty days",
+      "d": "Ten days",
+      "e": "Fifteen days"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 115,
+    "book": "Judges",
+    "reference": "Judges 4:17-19",
+    "question": "Whose wife was Jael, and what did she give Sisera to drink when he asked for a little water?",
+    "options": {
+      "a": "Wife of Heber the Kenite; milk",
+      "b": "Wife of Abinoam; honey",
+      "c": "Wife of Barak; vinegar",
+      "d": "Wife of Joash; water",
+      "e": "Wife of Lapidoth; wine"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 116,
+    "book": "Galatians",
+    "reference": "Galatians 2:9",
+    "question": "When the pillars of the church at Jerusalem perceived the grace given unto Paul, what did they give to Paul and Barnabas?",
+    "options": {
+      "a": "A solemn charge",
+      "b": "The right hands of fellowship",
+      "c": "The kiss of peace",
+      "d": "Silver and gold for the journey",
+      "e": "Letters of commendation"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 117,
+    "book": "Judges",
+    "reference": "Judges 11:37",
+    "question": "How long did Jephthah's daughter ask to go up and down upon the mountains to bewail her virginity?",
+    "options": {
+      "a": "Three months",
+      "b": "Seven weeks",
+      "c": "Two months",
+      "d": "One month",
+      "e": "Forty days"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 118,
+    "book": "Galatians",
+    "reference": "Galatians 6:3",
+    "question": "In Galatians, 'For if a man think himself to be something, when he is nothing,' what does he do?",
+    "options": {
+      "a": "He offends the church",
+      "b": "He breaks the law",
+      "c": "He deceiveth himself",
+      "d": "He falls into temptation",
+      "e": "He grieves the Spirit"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 119,
+    "book": "Judges",
+    "reference": "Judges 11:26",
+    "question": "How many years did Jephthah tell the king of Ammon that Israel had already dwelt in Heshbon, Aroer, and the coasts of Arnon?",
+    "options": {
+      "a": "Two hundred years",
+      "b": "One hundred years",
+      "c": "Four hundred years",
+      "d": "Fifty years",
+      "e": "Three hundred years"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 120,
+    "book": "Galatians",
+    "reference": "Galatians 5:17",
+    "question": "In Galatians, 'For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are' what?",
+    "options": {
+      "a": "Equal in strength",
+      "b": "Given for our testing",
+      "c": "Joined under the law",
+      "d": "Separated by circumcision",
+      "e": "Contrary the one to the other"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 121,
+    "book": "Judges",
+    "reference": "Judges 12:13-14",
+    "question": "Which judge of Israel had forty sons and thirty nephews that rode on threescore and ten ass colts?",
+    "options": {
+      "a": "Tola the son of Puah",
+      "b": "Jair",
+      "c": "Ibzan",
+      "d": "Elon",
+      "e": "Abdon the son of Hillel"
+    },
+    "answer": "e"
+  },
+  {
+    "id": 122,
+    "book": "Galatians",
+    "reference": "Galatians 2:3",
+    "question": "Which companion of Paul, being a Greek, was not compelled to be circumcised?",
+    "options": {
+      "a": "Apollos",
+      "b": "Titus",
+      "c": "Timothy",
+      "d": "Luke",
+      "e": "Silas"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 123,
+    "book": "Judges",
+    "reference": "Judges 3:20",
+    "question": "Where was Eglon sitting by himself when Ehud said, 'I have a message from God unto thee'?",
+    "options": {
+      "a": "In his chariot",
+      "b": "In a summer parlour",
+      "c": "In the city gate",
+      "d": "In the courtyard",
+      "e": "Upon the roof"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 124,
+    "book": "Galatians",
+    "reference": "Galatians 5:3",
+    "question": "Every man that is circumcised is a debtor to do what?",
+    "options": {
+      "a": "Dwell in Jerusalem",
+      "b": "Do the whole law",
+      "c": "Pay the temple tribute",
+      "d": "Offer daily sacrifices",
+      "e": "Fast twice a week"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 125,
+    "book": "Judges",
+    "reference": "Judges 3:14",
+    "question": "How many years did the children of Israel serve Eglon the king of Moab?",
+    "options": {
+      "a": "Twenty years",
+      "b": "Seven years",
+      "c": "Eighteen years",
+      "d": "Twelve years",
+      "e": "Eight years"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 126,
+    "book": "Galatians",
+    "reference": "Galatians 6:6",
+    "question": "In Galatians, 'Let him that is taught in the word communicate unto him that teacheth in' what?",
+    "options": {
+      "a": "Letters of peace",
+      "b": "Tithes and firstfruits",
+      "c": "Psalms and hymns",
+      "d": "All good things",
+      "e": "Prayers and fastings"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 127,
+    "book": "Judges",
+    "reference": "Judges 1:7",
+    "question": "How many kings did Adoni-bezek confess had gathered their meat under his table after he had maimed them?",
+    "options": {
+      "a": "Twelve",
+      "b": "Forty",
+      "c": "Fifty",
+      "d": "Threescore and ten",
+      "e": "Thirty"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 128,
+    "book": "Galatians",
+    "reference": "Galatians 3:27",
+    "question": "In Galatians, 'For as many of you as have been baptized into Christ have' done what?",
+    "options": {
+      "a": "Entered the kingdom",
+      "b": "Received a crown",
+      "c": "Overcome the world",
+      "d": "Put on Christ",
+      "e": "Fulfilled the law"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 129,
+    "book": "Judges",
+    "reference": "Judges 15:8-13",
+    "question": "At the top of what rock did three thousand men of Judah find Samson and bind him with two new cords?",
+    "options": {
+      "a": "The rock of Horeb",
+      "b": "The rock Oreb",
+      "c": "The rock Etam",
+      "d": "The rock Rimmon",
+      "e": "The rock of En-gedi"
+    },
+    "answer": "c"
+  },
+  {
+    "id": 130,
+    "book": "Galatians",
+    "reference": "Galatians 2:1",
+    "question": "How many years later did Paul go up again to Jerusalem with Barnabas and take Titus with him?",
+    "options": {
+      "a": "Ten years",
+      "b": "Fourteen years",
+      "c": "Three years",
+      "d": "Twelve years",
+      "e": "Seven years"
+    },
+    "answer": "b"
+  },
+  {
     "id": 131,
-    "question": "How many pieces of silver did each of the lords of the Philistines promise to give Delilah if she discovered the secret of Samson's great strength in Judges 16:5?",
+    "book": "Judges",
+    "reference": "Judges 16:5",
+    "question": "How many pieces of silver did each of the lords of the Philistines promise to give Delilah if she discovered the secret of Samson's great strength?",
     "options": {
       "a": "Three hundred pieces of silver",
       "b": "Five hundred pieces of silver",
@@ -1573,230 +1835,268 @@
   },
   {
     "id": 132,
-    "question": "According to Galatians 5:24, 'And they that are Christ's have crucified the flesh with' what?",
+    "book": "Galatians",
+    "reference": "Galatians 1:23",
+    "question": "What had the churches of Judaea heard concerning Paul?",
     "options": {
-      "a": "The works of the law",
-      "b": "The affections and lusts",
-      "c": "The fear of death",
-      "d": "The pride of life",
-      "e": "The traditions of men"
+      "a": "That he which persecuted us in times past now preacheth the faith which once he destroyed",
+      "b": "That he had been imprisoned in Damascus by the governor and rescued by the brethren at night",
+      "c": "That he had written epistles to the churches in Rome and was preparing to sail into Spain",
+      "d": "That he had been ordained by James and the elders at Jerusalem to preach to the circumcision",
+      "e": "That he had disputed publicly with the philosophers in Athens and turned many unto the Lord"
     },
-    "answer": "b"
+    "answer": "a"
   },
   {
     "id": 133,
-    "question": "In Judges 16:7, what was Samson's first false answer to Delilah about how he could be bound and made weak?",
+    "book": "Judges",
+    "reference": "Judges 8:30",
+    "question": "How many sons of his body did Gideon have?",
     "options": {
-      "a": "By binding his feet in fetters of brass",
-      "b": "By weaving his seven locks with the web",
-      "c": "With seven green withs that were never dried",
-      "d": "With chains of iron",
-      "e": "With new ropes never occupied"
+      "a": "Thirty",
+      "b": "Forty",
+      "c": "Fifty",
+      "d": "Twelve",
+      "e": "Threescore and ten"
     },
-    "answer": "c"
+    "answer": "e"
   },
   {
     "id": 134,
-    "question": "In Galatians 6:1, if a man be overtaken in a fault, how should ye which are spiritual restore such an one?",
+    "book": "Galatians",
+    "reference": "Galatians 4:22-24",
+    "question": "Abraham's two sons—one by a bondmaid and one by a freewoman—are an allegory representing what?",
     "options": {
-      "a": "With stern rebuke before the church",
-      "b": "In the spirit of meekness",
-      "c": "By putting him out of the assembly",
-      "d": "With the rod of the law",
-      "e": "With fasting and sackcloth"
+      "a": "Two nations of war",
+      "b": "The two covenants",
+      "c": "Two generations of priests",
+      "d": "Two kingdoms",
+      "e": "Two books of Scripture"
     },
     "answer": "b"
   },
   {
     "id": 135,
-    "question": "After the Philistines put out Samson's eyes and brought him down to Gaza in Judges 16:21, what labor did he perform in the prison house?",
+    "book": "Judges",
+    "reference": "Judges 6:24",
+    "question": "What did Gideon name the altar he built unto the LORD in Ophrah?",
     "options": {
-      "a": "He wove linen garments",
-      "b": "He forged weapons of iron",
-      "c": "He did grind in the prison house",
-      "d": "He carried stones for the wall",
-      "e": "He drew water from a well"
+      "a": "El-bethel",
+      "b": "Ebenezer",
+      "c": "Jehovah-shalom",
+      "d": "Jehovah-jireh",
+      "e": "Jehovah-nissi"
     },
     "answer": "c"
   },
   {
     "id": 136,
-    "question": "According to Galatians 6:2, 'Bear ye one another's burdens, and so fulfil' what?",
+    "book": "Galatians",
+    "reference": "Galatians 3:29",
+    "question": "In Galatians, 'And if ye be Christ's, then are ye Abraham's seed, and' what?",
     "options": {
-      "a": "The law of Christ",
-      "b": "The covenant of Sinai",
-      "c": "The duty of the elders",
-      "d": "The sayings of the prophets",
-      "e": "The promise to Abraham"
+      "a": "Servants of righteousness",
+      "b": "Heirs according to the promise",
+      "c": "Citizens of Jerusalem",
+      "d": "Kings and priests unto God",
+      "e": "Keepers of the law"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 137,
+    "book": "Judges",
+    "reference": "Judges 1:15",
+    "question": "What blessing did Achsah ask of her father Caleb after he had given her a south land?",
+    "options": {
+      "a": "Springs of water",
+      "b": "Flocks and herds",
+      "c": "Servants and handmaids",
+      "d": "A walled city",
+      "e": "Vineyards and oliveyards"
     },
     "answer": "a"
   },
   {
-    "id": 137,
-    "question": "To which Philistine god did the lords gather to offer a great sacrifice when they brought Samson out of prison to make sport in Judges 16:23?",
-    "options": {
-      "a": "Molech",
-      "b": "Ashtaroth",
-      "c": "Dagon",
-      "d": "Baal",
-      "e": "Chemosh"
-    },
-    "answer": "c"
-  },
-  {
     "id": 138,
-    "question": "In Galatians 6:3, 'For if a man think himself to be something, when he is nothing,' what does he do?",
+    "book": "Galatians",
+    "reference": "Galatians 4:7",
+    "question": "In Galatians, 'Wherefore thou art no more a servant, but a son; and if a son, then' what?",
     "options": {
-      "a": "He offends the church",
-      "b": "He breaks the law",
-      "c": "He deceiveth himself",
-      "d": "He falls into temptation",
-      "e": "He grieves the Spirit"
+      "a": "A ruler in Israel",
+      "b": "An heir of God through Christ",
+      "c": "A pillar of the truth",
+      "d": "A teacher of the Gentiles",
+      "e": "A witness of the law"
     },
-    "answer": "c"
+    "answer": "b"
   },
   {
     "id": 139,
-    "question": "In Judges 17:1-4, how many shekels of silver did Micah of mount Ephraim restore to his mother, out of which she had a graven image and a molten image made?",
+    "book": "Judges",
+    "reference": "Judges 13:18",
+    "question": "When Manoah asked the angel of the LORD his name, how did the angel describe his name?",
     "options": {
-      "a": "Five hundred shekels",
-      "b": "Three thousand shekels",
-      "c": "Seven hundred shekels",
-      "d": "Eleven hundred shekels",
-      "e": "Two hundred shekels"
+      "a": "Holy",
+      "b": "Faithful",
+      "c": "Mighty",
+      "d": "Everlasting",
+      "e": "Secret"
     },
-    "answer": "d"
+    "answer": "e"
   },
   {
     "id": 140,
-    "question": "According to Galatians 6:5, 'For every man shall bear' what?",
+    "book": "Galatians",
+    "reference": "Galatians 4:14",
+    "question": "How did the Galatians originally receive Paul despite his temptation in the flesh?",
     "options": {
-      "a": "His own cross",
-      "b": "His own reward",
-      "c": "His own testimony",
-      "d": "His own reproach",
-      "e": "His own burden"
+      "a": "As a prophet from Jerusalem",
+      "b": "As a father in Israel",
+      "c": "As a messenger of peace",
+      "d": "As a teacher of the law",
+      "e": "As an angel of God, even as Christ Jesus"
     },
     "answer": "e"
   },
   {
     "id": 141,
-    "question": "From what city did the young Levite come who became Micah's priest in Judges 17:7-10?",
+    "book": "Judges",
+    "reference": "Judges 9:45",
+    "question": "What did Abimelech sow the city of Shechem with after he took it and beat it down?",
     "options": {
-      "a": "Bethel",
-      "b": "Shiloh",
-      "c": "Jericho",
-      "d": "Hebron",
-      "e": "Bethlehem-judah"
-    },
-    "answer": "e"
-  },
-  {
-    "id": 142,
-    "question": "In Galatians 6:6, 'Let him that is taught in the word communicate unto him that teacheth in' what?",
-    "options": {
-      "a": "Letters of peace",
-      "b": "Tithes and firstfruits",
-      "c": "Psalms and hymns",
-      "d": "All good things",
-      "e": "Prayers and fastings"
-    },
-    "answer": "d"
-  },
-  {
-    "id": 143,
-    "question": "What was the former name of the quiet and secure city that six hundred men of Dan captured and renamed Dan in Judges 18:27-29?",
-    "options": {
-      "a": "Jebus",
-      "b": "Luz",
-      "c": "Laish",
-      "d": "Kirjath-arba",
-      "e": "Hazor"
+      "a": "Stones",
+      "b": "Ashes",
+      "c": "Salt",
+      "d": "Brimstone",
+      "e": "Thorns"
     },
     "answer": "c"
   },
   {
-    "id": 144,
-    "question": "According to Galatians 6:8, he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap what?",
+    "id": 142,
+    "book": "Galatians",
+    "reference": "Galatians 3:19",
+    "question": "Paul asks, 'Wherefore then serveth the law?' and answers that it was added because of what?",
     "options": {
-      "a": "An hundredfold",
-      "b": "Life everlasting",
-      "c": "Peace and joy",
-      "d": "A crown of glory",
-      "e": "Righteousness"
-    },
-    "answer": "b"
-  },
-  {
-    "id": 145,
-    "question": "Into how many pieces did the Levite divide his concubine and send her throughout all the coasts of Israel in Judges 19:29?",
-    "options": {
-      "a": "Two pieces",
-      "b": "Twenty pieces",
-      "c": "Seven pieces",
-      "d": "Ten pieces",
-      "e": "Twelve pieces"
+      "a": "The hardness of Pharaoh",
+      "b": "The unbelief of the Gentiles",
+      "c": "The prayers of Moses",
+      "d": "The wandering in the wilderness",
+      "e": "Transgressions, till the seed should come"
     },
     "answer": "e"
   },
   {
-    "id": 146,
-    "question": "In Galatians 6:9, 'And let us not be weary in well doing: for in due season we shall reap,' under what condition?",
+    "id": 143,
+    "book": "Judges",
+    "reference": "Judges 6:37-40",
+    "question": "What object did Gideon put on the floor twice to test the sign from God with dew?",
     "options": {
-      "a": "If we dwell in Jerusalem",
-      "b": "If we remember the poor",
-      "c": "If we keep the law",
-      "d": "If we faint not",
-      "e": "If we fast and pray"
+      "a": "A bundle of wheat",
+      "b": "A fleece of wool",
+      "c": "A linen garment",
+      "d": "A clay pitcher",
+      "e": "A goatskin bottle"
+    },
+    "answer": "b"
+  },
+  {
+    "id": 144,
+    "book": "Galatians",
+    "reference": "Galatians 1:17",
+    "question": "Instead of going up to Jerusalem to them which were apostles before him, where did Paul go before returning to Damascus?",
+    "options": {
+      "a": "Crete",
+      "b": "Macedonia",
+      "c": "Cyprus",
+      "d": "Arabia",
+      "e": "Egypt"
+    },
+    "answer": "d"
+  },
+  {
+    "id": 145,
+    "book": "Judges",
+    "reference": "Judges 4:6",
+    "question": "To what mountain did Deborah instruct Barak to draw ten thousand men of Naphtali and Zebulun?",
+    "options": {
+      "a": "Mount Tabor",
+      "b": "Mount Carmel",
+      "c": "Mount Hermon",
+      "d": "Mount Gerizim",
+      "e": "Mount Gilboa"
+    },
+    "answer": "a"
+  },
+  {
+    "id": 146,
+    "book": "Galatians",
+    "reference": "Galatians 4:5",
+    "question": "God sent forth his Son to redeem them that were under the law, that we might receive what?",
+    "options": {
+      "a": "The land of promise",
+      "b": "The seal of circumcision",
+      "c": "The wisdom of heaven",
+      "d": "The adoption of sons",
+      "e": "The crown of life"
     },
     "answer": "d"
   },
   {
     "id": 147,
-    "question": "In Judges 20:16, how many chosen left-handed men among the Benjamites could sling stones at an hair breadth and not miss?",
+    "book": "Judges",
+    "reference": "Judges 12:6",
+    "question": "How many men of Ephraim fell at the passages of Jordan?",
     "options": {
-      "a": "Seven hundred",
-      "b": "Three hundred",
-      "c": "One thousand",
-      "d": "Four hundred",
-      "e": "Six hundred"
+      "a": "Twenty thousand",
+      "b": "Ten thousand",
+      "c": "Forty and two thousand",
+      "d": "Twelve thousand",
+      "e": "Thirty thousand"
     },
-    "answer": "a"
+    "answer": "c"
   },
   {
     "id": 148,
-    "question": "According to Galatians 6:10, as we have therefore opportunity, let us do good unto all men, especially unto whom?",
+    "book": "Galatians",
+    "reference": "Galatians 5:2",
+    "question": "Paul solemnly declares, 'Behold, I Paul say unto you, that if ye be circumcised,' what?",
     "options": {
-      "a": "Them who are of the household of faith",
-      "b": "The poor at Jerusalem",
-      "c": "The elders of the city",
-      "d": "The widows and orphans",
-      "e": "The strangers within our gates"
+      "a": "Christ shall profit you nothing",
+      "b": "Ye shall keep the feast of Passover",
+      "c": "Ye shall be blessed in Jerusalem",
+      "d": "Ye shall be called children of Moses",
+      "e": "Ye shall gain favor with the elders"
     },
     "answer": "a"
   },
   {
     "id": 149,
-    "question": "How does the book of Judges conclude in Judges 21:25?",
+    "book": "Judges",
+    "reference": "Judges 7:1",
+    "question": "Beside what well did Gideon and all the people with him pitch before the battle with Midian?",
     "options": {
-      "a": "And all Israel wept before the ark at Shiloh",
-      "b": "And every tribe returned unto its inheritance in peace",
-      "c": "And the land had rest forty years",
-      "d": "And the LORD raised up Samuel to judge Israel",
-      "e": "In those days there was no king in Israel: every man did that which was right in his own eyes"
+      "a": "The well of Marah",
+      "b": "The well of Beersheba",
+      "c": "The well of Harod",
+      "d": "The well of En-hakkore",
+      "e": "The well of Jacob"
     },
-    "answer": "e"
+    "answer": "c"
   },
   {
     "id": 150,
-    "question": "According to Galatians 6:14, Paul writes, 'But God forbid that I should glory, save in' what?",
+    "book": "Galatians",
+    "reference": "Galatians 5:15",
+    "question": "In Galatians, 'But if ye bite and devour one another, take heed that ye be not' what?",
     "options": {
-      "a": "My calling as an apostle",
-      "b": "The cross of our Lord Jesus Christ",
-      "c": "The churches of Galatia",
-      "d": "The righteousness of the law",
-      "e": "The wisdom of the scriptures"
+      "a": "Judged by the elders",
+      "b": "Cast out of the church",
+      "c": "Scattered among the nations",
+      "d": "Consumed one of another",
+      "e": "Ashamed before Christ"
     },
-    "answer": "b"
+    "answer": "d"
   }
 ]

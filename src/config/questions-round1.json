@@ -1,6 +1,8 @@
 [
   {
     "id": 1,
+    "book": "Judges",
+    "reference": "Judges 1:1-2",
     "question": "After the death of Joshua, which tribe did the LORD appoint to go up first against the Canaanites?",
     "options": {
       "a": "Benjamin",
@@ -13,7 +15,9 @@
   },
   {
     "id": 2,
-    "question": "According to Galatians 1:1, Paul declares himself an apostle not of men, neither by man, but by whom?",
+    "book": "Galatians",
+    "reference": "Galatians 1:1",
+    "question": "Paul declares himself an apostle not of men, neither by man, but by whom?",
     "options": {
       "a": "Jesus Christ, and God the Father",
       "b": "The elders at Jerusalem",
@@ -25,6 +29,8 @@
   },
   {
     "id": 3,
+    "book": "Judges",
+    "reference": "Judges 3:9",
     "question": "Who was the first judge the LORD raised up to deliver the children of Israel in the book of Judges?",
     "options": {
       "a": "Ehud",
@@ -37,7 +43,9 @@
   },
   {
     "id": 4,
-    "question": "In Galatians 1:8, what does Paul say should happen to anyone—even an angel from heaven—who preaches any other gospel?",
+    "book": "Galatians",
+    "reference": "Galatians 1:8",
+    "question": "What does Paul say should happen to anyone—even an angel from heaven—who preaches any other gospel?",
     "options": {
       "a": "Let him be silenced",
       "b": "Let him be accursed",
@@ -49,6 +57,8 @@
   },
   {
     "id": 5,
+    "book": "Judges",
+    "reference": "Judges 3:15",
     "question": "Which judge of Israel was a left-handed man of the tribe of Benjamin?",
     "options": {
       "a": "Othniel",
@@ -61,7 +71,9 @@
   },
   {
     "id": 6,
-    "question": "In Galatians 2:11, where did Paul withstand Peter to the face because he was to be blamed?",
+    "book": "Galatians",
+    "reference": "Galatians 2:11",
+    "question": "Where did Paul withstand Peter to the face because he was to be blamed?",
     "options": {
       "a": "Jerusalem",
       "b": "Damascus",
@@ -73,6 +85,8 @@
   },
   {
     "id": 7,
+    "book": "Judges",
+    "reference": "Judges 4:4-5",
     "question": "Who was the prophetess, the wife of Lapidoth, who judged Israel under a palm tree?",
     "options": {
       "a": "Deborah",
@@ -85,7 +99,9 @@
   },
   {
     "id": 8,
-    "question": "According to Galatians 2:20, Paul says, 'I am crucified with Christ: nevertheless I live; yet not I, but' who liveth in him?",
+    "book": "Galatians",
+    "reference": "Galatians 2:20",
+    "question": "Paul says, 'I am crucified with Christ: nevertheless I live; yet not I, but' who liveth in him?",
     "options": {
       "a": "The Father",
       "b": "Grace",
@@ -97,6 +113,8 @@
   },
   {
     "id": 9,
+    "book": "Judges",
+    "reference": "Judges 4:21",
     "question": "Who drove a nail of the tent into Sisera's temples while he slept?",
     "options": {
       "a": "Deborah",
@@ -109,7 +127,9 @@
   },
   {
     "id": 10,
-    "question": "How does Paul open Galatians 3:1 when addressing the believers in Galatia?",
+    "book": "Galatians",
+    "reference": "Galatians 3:1",
+    "question": "With what three words does Paul address the believers in Galatia right before asking, 'who hath bewitched you'?",
     "options": {
       "a": "O beloved brethren",
       "b": "O faithful saints",
@@ -121,6 +141,8 @@
   },
   {
     "id": 11,
+    "book": "Judges",
+    "reference": "Judges 6:11",
     "question": "What was Gideon doing by the winepress when the angel of the LORD appeared to him?",
     "options": {
       "a": "Tending sheep",
@@ -133,7 +155,9 @@
   },
   {
     "id": 12,
-    "question": "Galatians 3:11 quotes Scripture stating that 'The just shall live by' what?",
+    "book": "Galatians",
+    "reference": "Galatians 3:11",
+    "question": "In Galatians, Paul quotes Scripture stating that 'The just shall live by' what?",
     "options": {
       "a": "Faith",
       "b": "The law",
@@ -145,6 +169,8 @@
   },
   {
     "id": 13,
+    "book": "Judges",
+    "reference": "Judges 7:7",
     "question": "How many men did the LORD choose to go with Gideon to defeat the Midianites?",
     "options": {
       "a": "One thousand",
@@ -157,7 +183,9 @@
   },
   {
     "id": 14,
-    "question": "According to Galatians 3:24, the law was our what to bring us unto Christ?",
+    "book": "Galatians",
+    "reference": "Galatians 3:24",
+    "question": "The law was our what to bring us unto Christ?",
     "options": {
       "a": "Foundation",
       "b": "Schoolmaster",
@@ -169,6 +197,8 @@
   },
   {
     "id": 15,
+    "book": "Judges",
+    "reference": "Judges 9:7-15",
     "question": "In Jotham's parable on Mount Gerizim, which plant agreed to reign over the trees?",
     "options": {
       "a": "The olive tree",
@@ -181,7 +211,9 @@
   },
   {
     "id": 16,
-    "question": "According to Galatians 3:28, there is neither Jew nor Greek, bond nor free, male nor female, for ye are all what in Christ Jesus?",
+    "book": "Galatians",
+    "reference": "Galatians 3:28",
+    "question": "There is neither Jew nor Greek, bond nor free, male nor female, for ye are all what in Christ Jesus?",
     "options": {
       "a": "Equal",
       "b": "Saved",
@@ -193,6 +225,8 @@
   },
   {
     "id": 17,
+    "book": "Judges",
+    "reference": "Judges 11:30-34",
     "question": "Which judge made a rash vow to the LORD that resulted in his only daughter coming out to meet him?",
     "options": {
       "a": "Jephthah",
@@ -205,7 +239,9 @@
   },
   {
     "id": 18,
-    "question": "According to Galatians 4:4, when did God send forth his Son, made of a woman, made under the law?",
+    "book": "Galatians",
+    "reference": "Galatians 4:4",
+    "question": "When did God send forth his Son, made of a woman, made under the law?",
     "options": {
       "a": "At the appointed feast",
       "b": "At the end of the prophets",
@@ -217,6 +253,8 @@
   },
   {
     "id": 19,
+    "book": "Judges",
+    "reference": "Judges 12:5-6",
     "question": "What word were the Ephraimites unable to pronounce correctly at the passages of Jordan?",
     "options": {
       "a": "Bethel",
@@ -229,7 +267,9 @@
   },
   {
     "id": 20,
-    "question": "In Galatians 4:6, God hath sent forth the Spirit of his Son into your hearts, crying what?",
+    "book": "Galatians",
+    "reference": "Galatians 4:6",
+    "question": "God hath sent forth the Spirit of his Son into your hearts, crying what?",
     "options": {
       "a": "Holy, Holy",
       "b": "Abba, Father",
@@ -241,6 +281,8 @@
   },
   {
     "id": 21,
+    "book": "Judges",
+    "reference": "Judges 13:2",
     "question": "Who was Samson's father, of the family of the Danites?",
     "options": {
       "a": "Joash",
@@ -253,7 +295,9 @@
   },
   {
     "id": 22,
-    "question": "According to Galatians 5:1, 'Stand fast therefore in the' what 'wherewith Christ hath made us free'?",
+    "book": "Galatians",
+    "reference": "Galatians 5:1",
+    "question": "In Galatians, 'Stand fast therefore in the' what 'wherewith Christ hath made us free'?",
     "options": {
       "a": "Liberty",
       "b": "Grace",
@@ -265,6 +309,8 @@
   },
   {
     "id": 23,
+    "book": "Judges",
+    "reference": "Judges 14:14, 18",
     "question": "What was the answer to Samson's riddle, 'Out of the eater came forth meat, and out of the strong came forth sweetness'?",
     "options": {
       "a": "Grapes and a bear",
@@ -277,7 +323,9 @@
   },
   {
     "id": 24,
-    "question": "Galatians 5:9 states, 'A little leaven leaveneth' what?",
+    "book": "Galatians",
+    "reference": "Galatians 5:9",
+    "question": "In Galatians, Paul states, 'A little leaven leaveneth' what?",
     "options": {
       "a": "The whole house",
       "b": "The bread of life",
@@ -289,6 +337,8 @@
   },
   {
     "id": 25,
+    "book": "Judges",
+    "reference": "Judges 15:15",
     "question": "With what weapon did Samson slay a thousand Philistines at Lehi?",
     "options": {
       "a": "An ox goad",
@@ -301,7 +351,9 @@
   },
   {
     "id": 26,
-    "question": "According to Galatians 5:16, 'Walk in the Spirit, and ye shall not fulfil' what?",
+    "book": "Galatians",
+    "reference": "Galatians 5:16",
+    "question": "In Galatians, 'Walk in the Spirit, and ye shall not fulfil' what?",
     "options": {
       "a": "The curse of the law",
       "b": "The deeds of darkness",
@@ -313,6 +365,8 @@
   },
   {
     "id": 27,
+    "book": "Judges",
+    "reference": "Judges 16:4",
     "question": "What was the name of the woman in the valley of Sorek whom Samson loved and who betrayed the secret of his strength?",
     "options": {
       "a": "Delilah",
@@ -325,7 +379,9 @@
   },
   {
     "id": 28,
-    "question": "How many qualities are listed as the fruit of the Spirit in Galatians 5:22-23?",
+    "book": "Galatians",
+    "reference": "Galatians 5:22-23",
+    "question": "How many qualities are listed as the fruit of the Spirit in Galatians?",
     "options": {
       "a": "Seven",
       "b": "Eight",
@@ -337,6 +393,8 @@
   },
   {
     "id": 29,
+    "book": "Judges",
+    "reference": "Judges 15:20; 16:31",
     "question": "How many years did Samson judge Israel?",
     "options": {
       "a": "Forty years",
@@ -349,7 +407,9 @@
   },
   {
     "id": 30,
-    "question": "According to Galatians 6:7, 'Be not deceived; God is not mocked: for whatsoever a man soweth,' what shall he also do?",
+    "book": "Galatians",
+    "reference": "Galatians 6:7",
+    "question": "In Galatians, 'Be not deceived; God is not mocked: for whatsoever a man soweth,' what shall he also do?",
     "options": {
       "a": "He shall also lose",
       "b": "He shall also answer for",

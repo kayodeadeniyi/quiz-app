@@ -1,8 +1,8 @@
 {
   "name": "quiz-app",
-  "productName": "quiz-app",
+  "productName": "Bible Quiz",
   "version": "1.0.0",
-  "description": "My Electron application description",
+  "description": "Pastor T.J. Odedele Annual Bible Quiz — Judges & Galatians",
   "main": ".webpack/main",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 43123",
@@ -12,13 +12,13 @@
     "package": "electron-forge package",
     "make": "electron-forge make",
     "make:mac": "electron-forge make --platform darwin",
-    "make:win": "electron-forge make --platform win32",
+    "make:mac:x64": "electron-forge make --platform darwin --arch x64",
+    "make:win": "electron-forge make --platform win32 --arch x64",
     "make:linux": "electron-forge make --platform linux",
     "make:all": "electron-forge make --platform all",
     "publish": "electron-forge publish",
     "lint": "tsc --noEmit",
-    "check-sounds": "node setup-sounds.js",
-    "setup-sounds": "node create-test-sounds.js"
+    "validate-questions": "node scripts/validate-questions.js"
   },
   "keywords": [],
   "author": {

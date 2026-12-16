@@ -22,7 +22,7 @@ import { useBranding } from '../utils/useBranding';
 const MotionBox = motion(Box);
 const MotionButton = motion(Button);
 
-const PASSCODE = 'Majesty2025'; // Easy to customize
+const PASSCODE = 'Z10N2026'; // Easy to customize
 
 export default function LoginScreen({ onLogin }: { onLogin: () => void }) {
   const [input, setInput] = useState('');
@@ -122,8 +122,12 @@ export default function LoginScreen({ onLogin }: { onLogin: () => void }) {
                     type={showPassword ? 'text' : 'password'}
                     placeholder="Enter passcode"
                     value={input}
-                    onChange={(e) => setInput(e.target.value)}
+                    onChange={(e) => {
+                      setInput(e.target.value);
+                      if (error) setError('');
+                    }}
                     onKeyDown={handleKeyDown}
+                    autoFocus
                     fontSize="xl"
                     textAlign="center"
                     borderRadius="xl"

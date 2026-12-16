@@ -14,5 +14,5 @@
     "allowSyntheticDefaultImports": true
   },
   "include": ["src/**/*"],
-  "exclude": ["node_modules", ".webpack"]
+  "exclude": ["node_modules", ".webpack", "archive"]
 }

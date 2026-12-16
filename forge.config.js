@@ -4,9 +4,12 @@ const { FuseV1Options, FuseVersion } = require('@electron/fuses');
 module.exports = {
   packagerConfig: {
     asar: true,
-    // Enable cross-platform building
-    platform: process.env.PLATFORM || 'all',
-    arch: process.env.ARCH || 'all',
+    // Default to current platform/arch so `npm run package` & `npm run make` work locally;
+    // override via PLATFORM / ARCH env vars or --platform / --arch flags.
+    // Note: @electron-forge/plugin-webpack automatically sets packagerConfig.ignore
+    // to exclude everything outside `.webpack/`, keeping `archive/` out of the bundle.
+    platform: process.env.PLATFORM || process.platform,
+    arch: process.env.ARCH || process.arch,
   },
   rebuildConfig: {},
   makers: [
